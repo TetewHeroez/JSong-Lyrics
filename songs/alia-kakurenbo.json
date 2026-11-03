@@ -1,0 +1,726 @@
+{
+    "id": "alia-kakurenbo",
+    "title": "kakurenbo",
+    "artist": "AliA",
+    "lines": [
+        {
+            "segments": [
+                { "text": "「いっせーのー」で" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "り" },
+                { "text": "響", "ruby": "ひび" },
+                { "text": "いたスタートの" },
+                { "text": "合", "ruby": "あい" },
+                { "text": "図", "ruby": "ず" }
+            ],
+            "translation": "\"Siap, mulai!\" — tanda start yang bergema"
+        },
+        {
+            "segments": [
+                { "text": "なぞった" },
+                { "text": "線", "ruby": "せん" },
+                { "text": "で" },
+                { "text": "結", "ruby": "むす" },
+                { "text": "んだ" },
+                { "text": "世", "ruby": "せ" },
+                { "text": "界", "ruby": "かい" }
+            ],
+            "translation": "Dunia yang terhubung oleh garis-garis yang kujiplak"
+        },
+        {
+            "segments": [
+                { "text": "色", "ruby": "いろ" },
+                { "text": "付", "ruby": "づ" },
+                { "text": "けていく　ここから" }
+            ],
+            "translation": "Mulai dari sini, aku akan mewarnainya"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "物", "ruby": "もの" },
+                { "text": "心", "ruby": "ごころ" },
+                { "text": "がつく" },
+                { "text": "頃", "ruby": "ころ" },
+                { "text": "　すでに" },
+                { "text": "此", "ruby": "こ" },
+                { "text": "処", "ruby": "こ" },
+                { "text": "にあった" }
+            ],
+            "translation": "Sejak aku mulai mengenal dunia, semuanya sudah ada di sini"
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "じゃない" },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かの" },
+                { "text": "記", "ruby": "き" },
+                { "text": "憶", "ruby": "おく" },
+                { "text": "は" }
+            ],
+            "translation": "Kenangan milik seseorang yang bukan diriku"
+        },
+        {
+            "segments": [
+                { "text": "夕", "ruby": "ゆう" },
+                { "text": "陽", "ruby": "ひ" },
+                { "text": "とともに" },
+                { "text": "蘇", "ruby": "よみがえ" },
+                { "text": "る" }
+            ],
+            "translation": "Hidup kembali bersama matahari terbenam"
+        },
+        {
+            "segments": [
+                { "text": "古", "ruby": "ふる" },
+                { "text": "ぼけた" },
+                { "text": "絵", "ruby": "え" },
+                { "text": "本", "ruby": "ほん" },
+                { "text": "を" },
+                { "text": "取", "ruby": "と" },
+                { "text": "り" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "して" }
+            ],
+            "translation": "Kukeluarkan buku bergambar yang sudah usang"
+        },
+        {
+            "segments": [
+                { "text": "落", "ruby": "らく" },
+                { "text": "書", "ruby": "が" },
+                { "text": "きの" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "に1つの" },
+                { "text": "答", "ruby": "こた" },
+                { "text": "えを" },
+                { "text": "見", "ruby": "み" },
+                { "text": "つけた" }
+            ],
+            "translation": "Di antara coretan-coretan itu, kutemukan satu jawaban"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "自", "ruby": "じ" },
+                { "text": "分", "ruby": "ぶん" },
+                { "text": "の" },
+                { "text": "価", "ruby": "か" },
+                { "text": "値", "ruby": "ち" },
+                { "text": "に　" },
+                { "text": "目", "ruby": "め" },
+                { "text": "を" },
+                { "text": "疑", "ruby": "うたが" },
+                { "text": "って" }
+            ],
+            "translation": "Meragukan nilai diriku sendiri"
+        },
+        {
+            "segments": [
+                { "text": "どこまでだって　" },
+                { "text": "堕", "ruby": "お" },
+                { "text": "ちていけるの" }
+            ],
+            "translation": "Sampai sejauh mana pun aku bisa terus terjatuh"
+        },
+        {
+            "segments": [
+                { "text": "どこか" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "くに　" },
+                { "text": "消", "ruby": "き" },
+                { "text": "えてしまいたい" }
+            ],
+            "translation": "Ingin menghilang ke suatu tempat yang jauh"
+        },
+        {
+            "segments": [
+                { "text": "こんな" },
+                { "text": "世", "ruby": "せ" },
+                { "text": "界", "ruby": "かい" },
+                { "text": "じゃ　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "はいらない" }
+            ],
+            "translation": "Di dunia seperti ini, aku tidak dibutuhkan"
+        },
+        {
+            "segments": [
+                { "text": "カウントダウンは" },
+                { "text": "始", "ruby": "はじ" },
+                { "text": "まっているよ" }
+            ],
+            "translation": "Hitungan mundur sudah dimulai"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "「いっせーのー」で" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "を" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "げて" }
+            ],
+            "translation": "Angkat suaramu saat aba-aba \"siap, mulai!\""
+        },
+        {
+            "segments": [
+                { "text": "聴", "ruby": "き" },
+                { "text": "こえてくるんだ" }
+            ],
+            "translation": "Aku bisa mendengarnya"
+        },
+        {
+            "segments": [
+                { "text": "自", "ruby": "じ" },
+                { "text": "分", "ruby": "ぶん" },
+                { "text": "の" },
+                { "text": "影", "ruby": "かげ" },
+                { "text": "の" },
+                { "text": "長", "ruby": "なが" },
+                { "text": "さに" },
+                { "text": "気", "ruby": "き" },
+                { "text": "付", "ruby": "づ" },
+                { "text": "く" }
+            ],
+            "translation": "Menyadari betapa panjangnya bayanganku"
+        },
+        {
+            "segments": [
+                { "text": "もうこんな" },
+                { "text": "時", "ruby": "じ" },
+                { "text": "間", "ruby": "かん" },
+                { "text": "だ" }
+            ],
+            "translation": "Ternyata sudah selarut ini"
+        },
+        {
+            "segments": [
+                { "text": "一", "ruby": "いっ" },
+                { "text": "等", "ruby": "とう" },
+                { "text": "星", "ruby": "せい" },
+                { "text": "が" },
+                { "text": "顔", "ruby": "かお" },
+                { "text": "を" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "した" }
+            ],
+            "translation": "Bintang paling terang telah menampakkan dirinya"
+        },
+        {
+            "segments": [
+                { "text": "届", "ruby": "とど" },
+                { "text": "きそうで" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を" },
+                { "text": "伸", "ruby": "の" },
+                { "text": "ばした" }
+            ],
+            "translation": "Seolah bisa kuraih, kuulurkan tanganku"
+        },
+        {
+            "segments": [
+                { "text": "次", "ruby": "つぎ" },
+                { "text": "は" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "に" },
+                { "text": "着", "ruby": "つ" },
+                { "text": "いてきなよ" }
+            ],
+            "translation": "Selanjutnya, ikutlah denganku"
+        },
+        {
+            "segments": [
+                { "text": "どんな" },
+                { "text": "暗", "ruby": "くら" },
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "でも" }
+            ],
+            "translation": "Di kegelapan seperti apa pun"
+        },
+        {
+            "segments": [
+                { "text": "(もういいかい？まーだだよ)" }
+            ],
+            "translation": "(Sudah siap? Belum!)"
+        },
+        {
+            "segments": [
+                { "text": "幕", "ruby": "まく" },
+                { "text": "は" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "がりだした" }
+            ],
+            "translation": "Tirainya mulai terangkat"
+        },
+        {
+            "segments": [
+                { "text": "(もういいかい？まーだだよ)" }
+            ],
+            "translation": "(Sudah siap? Belum!)"
+        },
+        {
+            "segments": [
+                { "text": "色", "ruby": "いろ" },
+                { "text": "付", "ruby": "づ" },
+                { "text": "けていく　ここから" }
+            ],
+            "translation": "Mulai dari sini, aku akan mewarnainya"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "10" },
+                { "text": "年", "ruby": "ねん" },
+                { "text": "後", "ruby": "ご" },
+                { "text": "の" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らはすれ" },
+                { "text": "違", "ruby": "ちが" },
+                { "text": "いばかりで" }
+            ],
+            "translation": "10 tahun kemudian, kita hanya berpapasan saja"
+        },
+        {
+            "segments": [
+                { "text": "幻", "ruby": "げん" },
+                { "text": "想", "ruby": "そう" },
+                { "text": "に" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "いを" },
+                { "text": "馳", "ruby": "は" },
+                { "text": "せては" }
+            ],
+            "translation": "Melarutkan pikiran dalam khayalan"
+        },
+        {
+            "segments": [
+                { "text": "「" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "れない」そう" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "いこんだ" }
+            ],
+            "translation": "\"Tidak bisa kembali\" — begitulah yang kuyakini"
+        },
+        {
+            "segments": [
+                { "text": "くたびれた" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "に" },
+                { "text": "追", "ruby": "お" },
+                { "text": "い" },
+                { "text": "討", "ruby": "う" },
+                { "text": "ちを" }
+            ],
+            "translation": "Menambah beban pada hati yang sudah lelah"
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "頃", "ruby": "ころ" },
+                { "text": "と" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わらない" },
+                { "text": "夕", "ruby": "ゆう" },
+                { "text": "陽", "ruby": "ひ" },
+                { "text": "も" }
+            ],
+            "translation": "Bahkan matahari terbenam yang tak berubah dari masa itu"
+        },
+        {
+            "segments": [
+                { "text": "なんとも" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "わない" }
+            ],
+            "translation": "Tak membuatku merasakan apa-apa"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "自", "ruby": "じ" },
+                { "text": "分", "ruby": "ぶん" },
+                { "text": "を" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じ　" },
+                { "text": "歩", "ruby": "ある" },
+                { "text": "いていければ" }
+            ],
+            "translation": "Jika aku bisa terus berjalan sambil percaya pada diriku"
+        },
+        {
+            "segments": [
+                { "text": "どこまでだって　" },
+                { "text": "昇", "ruby": "のぼ" },
+                { "text": "れるのにな" }
+            ],
+            "translation": "Seharusnya bisa mendaki setinggi apa pun"
+        },
+        {
+            "segments": [
+                { "text": "カットを" },
+                { "text": "跨", "ruby": "また" },
+                { "text": "ぐ　その" },
+                { "text": "空", "ruby": "くう" },
+                { "text": "白", "ruby": "はく" },
+                { "text": "に" }
+            ],
+            "translation": "Di kekosongan yang melintasi setiap potongan adegan"
+        },
+        {
+            "segments": [
+                { "text": "大", "ruby": "たい" },
+                { "text": "切", "ruby": "せつ" },
+                { "text": "なモノ　" },
+                { "text": "見", "ruby": "み" },
+                { "text": "落", "ruby": "お" },
+                { "text": "としている" }
+            ],
+            "translation": "Aku melewatkan hal-hal yang berharga"
+        },
+        {
+            "segments": [
+                { "text": "見", "ruby": "み" },
+                { "text": "つけられないと" },
+                { "text": "泣", "ruby": "な" },
+                { "text": "きわめく" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "へ" }
+            ],
+            "translation": "Untuk dirimu yang menangis meraung karena tak bisa menemukannya"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "「いっせーのー」で" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "を" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "げて" }
+            ],
+            "translation": "Angkat suaramu saat aba-aba \"siap, mulai!\""
+        },
+        {
+            "segments": [
+                { "text": "聴", "ruby": "き" },
+                { "text": "こえてくるんだ" }
+            ],
+            "translation": "Aku bisa mendengarnya"
+        },
+        {
+            "segments": [
+                { "text": "自", "ruby": "じ" },
+                { "text": "分", "ruby": "ぶん" },
+                { "text": "の" },
+                { "text": "影", "ruby": "かげ" },
+                { "text": "の" },
+                { "text": "長", "ruby": "なが" },
+                { "text": "さに" },
+                { "text": "気", "ruby": "き" },
+                { "text": "付", "ruby": "づ" },
+                { "text": "く" }
+            ],
+            "translation": "Menyadari betapa panjangnya bayanganku"
+        },
+        {
+            "segments": [
+                { "text": "もうこんな" },
+                { "text": "時", "ruby": "じ" },
+                { "text": "間", "ruby": "かん" },
+                { "text": "だ" }
+            ],
+            "translation": "Ternyata sudah selarut ini"
+        },
+        {
+            "segments": [
+                { "text": "一", "ruby": "いっ" },
+                { "text": "等", "ruby": "とう" },
+                { "text": "賞", "ruby": "しょう" },
+                { "text": "で" },
+                { "text": "駆", "ruby": "か" },
+                { "text": "け" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "ける" },
+                { "text": "君", "ruby": "きみ" }
+            ],
+            "translation": "Kau yang melesat meraih juara pertama"
+        },
+        {
+            "segments": [
+                { "text": "くっついていただけの" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "でも" }
+            ],
+            "translation": "Walau aku yang hanya bisa menempel mengikutimu"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "を" },
+                { "text": "歩", "ruby": "ある" },
+                { "text": "けるかな？" }
+            ],
+            "translation": "Bisakah aku berjalan di depanmu?"
+        },
+        {
+            "segments": [
+                { "text": "こんな" },
+                { "text": "頼", "ruby": "たよ" },
+                { "text": "りない" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "でも" }
+            ],
+            "translation": "Walau aku yang tidak bisa diandalkan ini"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "宝", "ruby": "たから" },
+                { "text": "箱", "ruby": "ばこ" },
+                { "text": "はホコリをかぶったまま" }
+            ],
+            "translation": "Peti harta masih tertutup debu"
+        },
+        {
+            "segments": [
+                { "text": "無", "ruby": "な" },
+                { "text": "くした" },
+                { "text": "鍵", "ruby": "かぎ" },
+                { "text": "はずっと" }
+            ],
+            "translation": "Kunci yang hilang itu, selama ini"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "のポケットの" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "にあった" }
+            ],
+            "translation": "Ternyata ada di dalam sakumu"
+        },
+        {
+            "segments": [
+                { "text": "散", "ruby": "ち" },
+                { "text": "らばっていた" },
+                { "text": "全", "ruby": "すべ" },
+                { "text": "てが" }
+            ],
+            "translation": "Semua yang tercerai-berai"
+        },
+        {
+            "segments": [
+                { "text": "今", "ruby": "いま" },
+                { "text": "ひとつに" },
+                { "text": "重", "ruby": "かさ" },
+                { "text": "なる" }
+            ],
+            "translation": "Kini menyatu menjadi satu"
+        },
+        {
+            "segments": [
+                { "text": "手", "ruby": "て" },
+                { "text": "を" },
+                { "text": "取", "ruby": "と" },
+                { "text": "り　" },
+                { "text": "始", "ruby": "はじ" },
+                { "text": "めよう" }
+            ],
+            "translation": "Berpegangan tangan, mari kita mulai"
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "たちの" },
+                { "text": "物", "ruby": "もの" },
+                { "text": "語", "ruby": "がたり" }
+            ],
+            "translation": "Kisah kita"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "一", "ruby": "いち" },
+                { "text": "度", "ruby": "ど" },
+                { "text": "はいらないと" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "った" }
+            ],
+            "translation": "Pernah kukira semua ini tak kubutuhkan"
+        },
+        {
+            "segments": [
+                { "text": "今", "ruby": "いま" },
+                { "text": "なら" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "を" },
+                { "text": "張", "ruby": "は" },
+                { "text": "れる" },
+                { "text": "気", "ruby": "き" },
+                { "text": "がしたんだ" }
+            ],
+            "translation": "Tapi sekarang, aku merasa bisa membanggakan diriku"
+        },
+        {
+            "segments": [
+                { "text": "愛", "ruby": "いと" },
+                { "text": "おしくて　" },
+                { "text": "掛", "ruby": "か" },
+                { "text": "け" },
+                { "text": "声", "ruby": "ごえ" },
+                { "text": "はいつも" }
+            ],
+            "translation": "Begitu berharga dan penuh kasih, aba-aba itu selalu..."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "「いっせーのー」で" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "を" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "げて" }
+            ],
+            "translation": "Angkat suaramu saat aba-aba \"siap, mulai!\""
+        },
+        {
+            "segments": [
+                { "text": "聴", "ruby": "き" },
+                { "text": "こえてくるんだ" }
+            ],
+            "translation": "Aku bisa mendengarnya"
+        },
+        {
+            "segments": [
+                { "text": "自", "ruby": "じ" },
+                { "text": "分", "ruby": "ぶん" },
+                { "text": "の" },
+                { "text": "影", "ruby": "かげ" },
+                { "text": "の" },
+                { "text": "長", "ruby": "なが" },
+                { "text": "さに" },
+                { "text": "気", "ruby": "き" },
+                { "text": "付", "ruby": "づ" },
+                { "text": "く" }
+            ],
+            "translation": "Menyadari betapa panjangnya bayanganku"
+        },
+        {
+            "segments": [
+                { "text": "もうこんな" },
+                { "text": "時", "ruby": "じ" },
+                { "text": "間", "ruby": "かん" },
+                { "text": "だ" }
+            ],
+            "translation": "Ternyata sudah selarut ini"
+        },
+        {
+            "segments": [
+                { "text": "一", "ruby": "いっ" },
+                { "text": "等", "ruby": "とう" },
+                { "text": "星", "ruby": "せい" },
+                { "text": "が" },
+                { "text": "顔", "ruby": "かお" },
+                { "text": "を" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "した" }
+            ],
+            "translation": "Bintang paling terang telah menampakkan dirinya"
+        },
+        {
+            "segments": [
+                { "text": "届", "ruby": "とど" },
+                { "text": "きそうで" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を" },
+                { "text": "伸", "ruby": "の" },
+                { "text": "ばした" }
+            ],
+            "translation": "Seolah bisa kuraih, kuulurkan tanganku"
+        },
+        {
+            "segments": [
+                { "text": "次", "ruby": "つぎ" },
+                { "text": "は" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "に" },
+                { "text": "着", "ruby": "つ" },
+                { "text": "いてきなよ" }
+            ],
+            "translation": "Selanjutnya, ikutlah denganku"
+        },
+        {
+            "segments": [
+                { "text": "どんな" },
+                { "text": "暗", "ruby": "くら" },
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "でも" }
+            ],
+            "translation": "Di kegelapan seperti apa pun"
+        },
+        {
+            "segments": [
+                { "text": "(もういいかい？まーだだよ)" }
+            ],
+            "translation": "(Sudah siap? Belum!)"
+        },
+        {
+            "segments": [
+                { "text": "泣", "ruby": "な" },
+                { "text": "きじゃくった" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "で" }
+            ],
+            "translation": "Dengan suara yang terisak-isak"
+        },
+        {
+            "segments": [
+                { "text": "(もういいかい？まーだだよ)" }
+            ],
+            "translation": "(Sudah siap? Belum!)"
+        },
+        {
+            "segments": [
+                { "text": "笑", "ruby": "わら" },
+                { "text": "う" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "が" },
+                { "text": "見", "ruby": "み" },
+                { "text": "えた" }
+            ],
+            "translation": "Aku bisa melihatmu yang tersenyum"
+        },
+        {
+            "segments": [
+                { "text": "(もういいかい？まーだだよ)" }
+            ],
+            "translation": "(Sudah siap? Belum!)"
+        },
+        {
+            "segments": [
+                { "text": "幕", "ruby": "まく" },
+                { "text": "は" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "がりだした" }
+            ],
+            "translation": "Tirainya mulai terangkat"
+        },
+        {
+            "segments": [
+                { "text": "(もういいかい？もういいよ)" }
+            ],
+            "translation": "(Sudah siap? Sudah siap!)"
+        },
+        {
+            "segments": [
+                { "text": "色", "ruby": "いろ" },
+                { "text": "付", "ruby": "づ" },
+                { "text": "けていく　ここから" }
+            ],
+            "translation": "Mulai dari sini, aku akan mewarnainya"
+        }
+    ]
+}
