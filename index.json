@@ -1,5 +1,17 @@
 [
     {
+        "id": "alia-kakurenbo",
+        "title": "kakurenbo",
+        "artist": "AliA",
+        "file": "songs/alia-kakurenbo.json",
+        "spotifyId": "4Zhuv5znO4SFdhPBVKoOs1",
+        "stats": {
+            "album": "AliVe",
+            "releaseDate": "2019-02-20",
+            "durationMs": 297000
+        }
+    },
+    {
         "id": "alia-limit",
         "title": "limit",
         "artist": "AliA",
@@ -213,18 +225,6 @@
             "album": "Namae wo Yobu yo",
             "releaseDate": "2016-05-11",
             "durationMs": 282000
-        }
-    },
-    {
-        "id": "alia-kakurenbo",
-        "title": "kakurenbo",
-        "artist": "AliA",
-        "file": "songs/alia-kakurenbo.json",
-        "spotifyId": "4Zhuv5znO4SFdhPBVKoOs1",
-        "stats": {
-            "album": "AliVe",
-            "releaseDate": "2019-02-20",
-            "durationMs": 297000
         }
     }
 ]
