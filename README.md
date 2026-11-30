@@ -10,6 +10,7 @@ Saya membuat proyek ini sebagai media belajar **bahasa Jepang** — terutama **k
 
 - 📖 Lirik asli dalam bahasa Jepang
 - 🔤 Furigana (cara baca) di setiap kanji — bisa ditampilkan per kata atau sekaligus
+- 🎨 Tombol **JLPT** untuk mewarnai kanji, kotoba, atau bunpou menurut perkiraan level N5–N1. [Sumber data dan cara memperbarui anotasi](data/README.md)
 - 🇮🇩 Terjemahan bahasa Indonesia di setiap baris
 - 🎧 Pemutar Spotify / YouTube terintegrasi
 - 📱 Tampilan responsif untuk desktop dan mobile

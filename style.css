@@ -29,6 +29,11 @@
     --translation-color: #8b95a8;
     --kanji-hover-bg: rgba(139, 92, 246, 0.12);
     --kanji-active-bg: rgba(139, 92, 246, 0.22);
+    --jlpt-n5: #86efac;
+    --jlpt-n4: #7fc5ff;
+    --jlpt-n3: #fde68a;
+    --jlpt-n2: #fdba74;
+    --jlpt-n1: #d8a6fa;
     --border: rgba(139, 92, 246, 0.12);
     --border-strong: rgba(139, 92, 246, 0.25);
 
@@ -231,6 +236,7 @@ body::before {
     margin-left: var(--sidebar-w);
     display: flex;
     flex-direction: column;
+    min-width: 0;
     min-height: 100vh;
     position: relative;
     z-index: 1;
@@ -368,6 +374,7 @@ body::before {
     align-items: center;
     gap: 8px;
     flex-shrink: 0;
+    position: relative;
 }
 
 .font-slider {
@@ -432,6 +439,50 @@ body::before {
     box-shadow: 0 0 12px var(--accent-glow);
 }
 
+.jlpt-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    width: 160px;
+    padding: 4px;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--r-md);
+    background: var(--bg-secondary);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+}
+
+.jlpt-menu:not([hidden]) {
+    display: grid;
+    gap: 4px;
+}
+
+.jlpt-option {
+    min-height: 40px;
+    padding: 4px 10px;
+    border: 1px solid transparent;
+    border-radius: var(--r-sm);
+    background: transparent;
+    color: var(--text-secondary);
+}
+
+.jlpt-option:hover {
+    background: var(--bg-hover);
+    color: var(--text-primary);
+}
+
+.jlpt-option[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--bg-active);
+    color: var(--furigana-color);
+    font-weight: 600;
+}
+
+#jlpt-button:focus-visible,
+.jlpt-option:focus-visible {
+    outline: 2px solid var(--furigana-color);
+    outline-offset: 2px;
+}
+
 .btn-icon {
     font-family: 'Noto Sans JP', sans-serif;
     font-weight: 700;
@@ -466,6 +517,36 @@ body::before {
    Lyrics Container
    ======================================== */
 
+.lyrics-pane {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.jlpt-legend:not([hidden]),
+.jlpt-status:not(:empty) {
+    position: sticky;
+    top: var(--topbar-h);
+    z-index: 40;
+    padding: 8px 24px;
+    background: var(--bg-primary);
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.jlpt-legend:not([hidden]) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+}
+
+.jlpt-legend [data-level] {
+    font-weight: 600;
+}
+
 .lyrics-container {
     flex: 1;
     padding: 32px 24px 80px;
@@ -495,6 +576,41 @@ body::before {
     line-height: 2.2;
     letter-spacing: 0.02em;
     color: var(--text-primary);
+}
+
+.jlpt-legend [data-level="N5"],
+.lyrics-container[data-jlpt-mode="kanji"] [data-jlpt-kanji="N5"],
+.lyrics-container[data-jlpt-mode="word"] [data-jlpt-word="N5"],
+.lyrics-container[data-jlpt-mode="grammar"] [data-jlpt-grammar="N5"] {
+    color: var(--jlpt-n5);
+}
+
+.jlpt-legend [data-level="N4"],
+.lyrics-container[data-jlpt-mode="kanji"] [data-jlpt-kanji="N4"],
+.lyrics-container[data-jlpt-mode="word"] [data-jlpt-word="N4"],
+.lyrics-container[data-jlpt-mode="grammar"] [data-jlpt-grammar="N4"] {
+    color: var(--jlpt-n4);
+}
+
+.jlpt-legend [data-level="N3"],
+.lyrics-container[data-jlpt-mode="kanji"] [data-jlpt-kanji="N3"],
+.lyrics-container[data-jlpt-mode="word"] [data-jlpt-word="N3"],
+.lyrics-container[data-jlpt-mode="grammar"] [data-jlpt-grammar="N3"] {
+    color: var(--jlpt-n3);
+}
+
+.jlpt-legend [data-level="N2"],
+.lyrics-container[data-jlpt-mode="kanji"] [data-jlpt-kanji="N2"],
+.lyrics-container[data-jlpt-mode="word"] [data-jlpt-word="N2"],
+.lyrics-container[data-jlpt-mode="grammar"] [data-jlpt-grammar="N2"] {
+    color: var(--jlpt-n2);
+}
+
+.jlpt-legend [data-level="N1"],
+.lyrics-container[data-jlpt-mode="kanji"] [data-jlpt-kanji="N1"],
+.lyrics-container[data-jlpt-mode="word"] [data-jlpt-word="N1"],
+.lyrics-container[data-jlpt-mode="grammar"] [data-jlpt-grammar="N1"] {
+    color: var(--jlpt-n1);
 }
 
 /* Plain text spans */
@@ -653,6 +769,16 @@ body::before {
    Responsive
    ======================================== */
 
+@media (min-width: 769px) and (max-width: 900px) {
+    .btn-control {
+        padding-inline: 10px;
+    }
+
+    .font-slider {
+        width: 60px;
+    }
+}
+
 @media (max-width: 768px) {
     .sidebar {
         transform: translateX(-100%);
@@ -693,6 +819,11 @@ body::before {
         padding: 8px 10px;
     }
 
+    .jlpt-legend:not([hidden]),
+    .jlpt-status:not(:empty) {
+        padding-inline: 16px;
+    }
+
     .lyrics-container {
         padding: 20px 16px 60px;
     }
@@ -715,12 +846,21 @@ body::before {
 }
 
 @media (max-width: 480px) {
+    .top-bar {
+        gap: 10px;
+    }
+
     .japanese-line {
         font-size: calc(1.5rem * var(--font-scale, 1));
     }
 
     .controls {
         gap: 6px;
+    }
+
+    .font-slider {
+        width: 46px;
+        margin-right: 4px;
     }
 }
 

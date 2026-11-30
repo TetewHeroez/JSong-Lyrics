@@ -11,6 +11,9 @@
     let currentSongId = null;
     let showAllFurigana = false;
     let showTranslation = false;
+    let jlptMode = 'off';
+    let jlptData = null;
+    let jlptLoading = false;
 
     // ── DOM References ──
     const $ = (sel) => document.querySelector(sel);
@@ -21,6 +24,11 @@
     const songArtist = $('#song-artist');
     const toggleFuriganaBtn = $('#toggle-furigana');
     const toggleTranslationBtn = $('#toggle-translation');
+    const jlptButton = $('#jlpt-button');
+    const jlptMenu = $('#jlpt-menu');
+    const jlptChoices = jlptMenu.querySelectorAll('[data-jlpt-choice]');
+    const jlptLegend = $('#jlpt-legend');
+    const jlptStatus = $('#jlpt-status');
     const sidebar = $('#sidebar');
     const sidebarOverlay = $('#sidebar-overlay');
     const menuBtn = $('#menu-btn');
@@ -153,7 +161,7 @@
         // (global toggle state persists across songs)
 
         welcomeScreen.style.display = 'none';
-        renderLyrics(song);
+        renderLyrics(song, songId);
         renderSongList();
         closeSidebar();
 
@@ -169,7 +177,7 @@
         }
     }
 
-    function renderLyrics(song) {
+    function renderLyrics(song, songId) {
         const linesHtml = song.lines.map((line, li) => {
             if (line.empty) {
                 return '<div class="lyrics-line lyrics-empty"></div>';
@@ -199,10 +207,106 @@
 
         // Wrap in lyrics-wrapper for max-width centering
         lyricsContainer.innerHTML = `<div class="lyrics-wrapper">${linesHtml}</div>`;
+        if (jlptData) annotateJlptLyrics(songId);
 
         // Re-apply global toggle classes
         lyricsContainer.classList.toggle('show-all-furigana', showAllFurigana);
         lyricsContainer.classList.toggle('show-translation', showTranslation);
+    }
+
+    // ── JLPT ──
+    function setJlptMenuOpen(open) {
+        jlptMenu.hidden = !open;
+        jlptButton.setAttribute('aria-expanded', String(open));
+        if (open) {
+            const selected = jlptMenu.querySelector('[aria-pressed="true"]');
+            (selected ?? jlptChoices[0]).focus();
+        }
+    }
+
+    function updateJlptDisplay() {
+        const active = jlptMode !== 'off' && Boolean(jlptData);
+        lyricsContainer.dataset.jlptMode = active ? jlptMode : 'off';
+        jlptLegend.hidden = !active;
+        jlptButton.classList.toggle('active', active);
+        for (const choice of jlptChoices) {
+            choice.setAttribute('aria-pressed', String(choice.dataset.jlptChoice === jlptMode));
+        }
+    }
+
+    async function loadJlptData() {
+        jlptLoading = true;
+        try {
+            const response = await fetch('data/jlpt.json');
+            if (!response.ok) throw new Error('Gagal memuat data JLPT');
+            const data = await response.json();
+            if (!data?.kanji || !data?.words) throw new Error('Format data JLPT tidak valid');
+
+            jlptData = data;
+            annotateJlptLyrics(currentSongId);
+            jlptStatus.textContent = '';
+        } catch (error) {
+            console.error('Failed to load JLPT data:', error);
+            jlptData = null;
+            if (jlptMode !== 'off') {
+                jlptMode = 'off';
+                jlptStatus.textContent = 'Data JLPT gagal dimuat. Pilih kembali mode JLPT untuk mencoba lagi.';
+            }
+        } finally {
+            jlptLoading = false;
+            updateJlptDisplay();
+        }
+    }
+
+    function levelsByPosition(text, ranges = []) {
+        const levels = new Array(text.length);
+        for (const [start, end, level, surface] of ranges) {
+            if (text.slice(start, end) === surface) levels.fill(level, start, end);
+        }
+        return levels;
+    }
+
+    function annotateJlptLyrics(songId) {
+        const songWords = jlptData.words[songId];
+        const songGrammar = jlptData.grammar?.[songId];
+        lyricsContainer.querySelectorAll('.lyrics-line').forEach((line, lineIndex) => {
+            const segments = [...line.querySelectorAll('.japanese-line .base, .japanese-line .text')];
+            if (segments.length === 0) return;
+
+            // Ranges refer to the full line and can span multiple furigana segments.
+            const lineText = segments.map(segment => segment.textContent).join('');
+            const wordLevels = levelsByPosition(lineText, songWords?.[lineIndex]);
+            const grammarLevels = levelsByPosition(lineText, songGrammar?.[lineIndex]);
+
+            let offset = 0;
+            for (const segment of segments) {
+                const pieces = [];
+                for (const character of segment.textContent) {
+                    const kanji = jlptData.kanji[character];
+                    const word = wordLevels[offset];
+                    const grammar = grammarLevels[offset];
+                    offset += character.length;
+
+                    const last = pieces.at(-1);
+                    if (last && last.kanji === kanji && last.word === word && last.grammar === grammar) {
+                        last.text += character;
+                    } else {
+                        pieces.push({ text: character, kanji, word, grammar });
+                    }
+                }
+
+                if (!pieces.some(piece => piece.kanji || piece.word || piece.grammar)) continue;
+                segment.replaceChildren(...pieces.map(({ text, kanji, word, grammar }) => {
+                    if (!kanji && !word && !grammar) return text;
+                    const span = document.createElement('span');
+                    span.textContent = text;
+                    if (kanji) span.dataset.jlptKanji = kanji;
+                    if (word) span.dataset.jlptWord = word;
+                    if (grammar) span.dataset.jlptGrammar = grammar;
+                    return span;
+                }));
+            }
+        });
     }
 
     // ── Event Binding ──
@@ -227,6 +331,26 @@
             lyricsContainer.classList.toggle('show-translation', showTranslation);
             toggleTranslationBtn.classList.toggle('active', showTranslation);
         });
+
+        jlptButton.addEventListener('click', () => setJlptMenuOpen(jlptMenu.hidden));
+        for (const choice of jlptChoices) {
+            choice.addEventListener('click', () => {
+                const mode = choice.dataset.jlptChoice;
+                jlptMode = jlptMode === mode ? 'off' : mode;
+                const needsData = jlptMode !== 'off' && !jlptData;
+                jlptStatus.textContent = needsData ? 'Memuat data JLPT…' : '';
+                updateJlptDisplay();
+                if (needsData && !jlptLoading) loadJlptData();
+            });
+        }
+
+        function closeJlptMenuOutside(event) {
+            if (!jlptMenu.hidden && !jlptButton.contains(event.target) && !jlptMenu.contains(event.target)) {
+                setJlptMenuOpen(false);
+            }
+        }
+        document.addEventListener('click', closeJlptMenuOutside);
+        document.addEventListener('focusin', closeJlptMenuOutside);
 
         // Per-word furigana toggle (event delegation)
         lyricsContainer.addEventListener('click', (e) => {
@@ -284,6 +408,11 @@
         // Keyboard shortcut: Escape to close sidebar
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
+                if (!jlptMenu.hidden) {
+                    setJlptMenuOpen(false);
+                    jlptButton.focus();
+                    return;
+                }
                 closeSidebar();
             }
         });

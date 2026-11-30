@@ -47,6 +47,12 @@
                     <span class="btn-icon">振</span>
                     <span class="btn-label">Furigana</span>
                 </button>
+                <button type="button" id="jlpt-button" class="btn btn-control" aria-controls="jlpt-menu" aria-expanded="false">JLPT</button>
+                <div id="jlpt-menu" class="jlpt-menu" role="group" aria-label="Warna JLPT" lang="id" hidden>
+                    <button type="button" class="btn jlpt-option" data-jlpt-choice="kanji" aria-pressed="false">Kanji</button>
+                    <button type="button" class="btn jlpt-option" data-jlpt-choice="word" aria-pressed="false">Kotoba</button>
+                    <button type="button" class="btn jlpt-option" data-jlpt-choice="grammar" aria-pressed="false">Bunpou</button>
+                </div>
                 <button id="toggle-translation" class="btn btn-control" title="Toggle terjemahan">
                     <span class="btn-icon">訳</span>
                     <span class="btn-label">Terjemahan</span>
@@ -55,11 +61,22 @@
         </header>
 
         <div class="content-wrapper">
-            <div class="lyrics-container" id="lyrics-container">
-                <div class="welcome-screen" id="welcome-screen">
-                    <div class="welcome-icon">🎶</div>
-                    <h2>Selamat datang di JSong Lyrics</h2>
-                    <p>Pilih lagu dari sidebar untuk mulai membaca.<br>Klik kanji untuk melihat furigana, atau gunakan tombol di atas.</p>
+            <div class="lyrics-pane">
+                <div id="jlpt-legend" class="jlpt-legend" lang="id" hidden>
+                    <span>Perkiraan level JLPT</span>
+                    <span data-level="N5">N5</span>
+                    <span data-level="N4">N4</span>
+                    <span data-level="N3">N3</span>
+                    <span data-level="N2">N2</span>
+                    <span data-level="N1">N1</span>
+                </div>
+                <p id="jlpt-status" class="jlpt-status" role="status" lang="id"></p>
+                <div class="lyrics-container" id="lyrics-container" data-jlpt-mode="off">
+                    <div class="welcome-screen" id="welcome-screen">
+                        <div class="welcome-icon">🎶</div>
+                        <h2>Selamat datang di JSong Lyrics</h2>
+                        <p>Pilih lagu dari sidebar untuk mulai membaca.<br>Klik kanji untuk melihat furigana, atau gunakan tombol di atas.</p>
+                    </div>
                 </div>
             </div>
             
