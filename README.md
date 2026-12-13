@@ -24,7 +24,7 @@ Album **Naruto OP** memuat 9 opening Naruto dan 20 opening Naruto Shippuden dala
 
 Tambahkan lagu ke `index.json` dengan `albumId` yang terdaftar di `data/albums.json`. Isi `spotifyId` atau `youtubeId` untuk pemutar. Entri bisa memakai `lyricsUrl` untuk membuka lirik di sumbernya. Untuk menampilkan furigana dan terjemahan di JSong, simpan JSON lirik dengan nama `penyanyi-judul.json` di `songs/`, isi `file` dengan path-nya, lalu buat ulang anotasi JLPT. [Format contoh](songs/anly-kara-no-kokoro.json) · [Panduan anotasi JLPT](data/README.md)
 
-Sampul AliA memakai logo dari situs band. Sampul Naruto OP memakai visual utama Naruto 2002. Sampul Other menggabungkan empat sampul lagu dari Spotify. [AliA](https://www.alialive.jp/) · [Galeri resmi Naruto](https://naruto-official.com/en/special/anime-gallery) · [Spica](https://open.spotify.com/track/1cek46u96NSWBTwqOTayTO) · [Mela!](https://open.spotify.com/track/6IO5nn84TKArsi3cjpIqaD) · [Hana no Tou](https://open.spotify.com/track/1yt4wO7dKCwsfjch8SN9aU) · [Tada Kimi ni Hare](https://open.spotify.com/track/3wJHCry960drNlAUGrJLmz)
+Sampul AliA memakai logo dari situs band. Sampul Naruto OP memakai visual utama Naruto 2002. Sampul Other menggabungkan empat sampul lagu dari Spotify. Browser memuat sampul langsung dari URL di `data/albums.json`. [AliA](https://www.alialive.jp/) · [Galeri resmi Naruto](https://naruto-official.com/en/special/anime-gallery) · [Spica](https://open.spotify.com/track/1cek46u96NSWBTwqOTayTO) · [Mela!](https://open.spotify.com/track/6IO5nn84TKArsi3cjpIqaD) · [Hana no Tou](https://open.spotify.com/track/1yt4wO7dKCwsfjch8SN9aU) · [Tada Kimi ni Hare](https://open.spotify.com/track/3wJHCry960drNlAUGrJLmz)
 
 ## 🌐 Live Demo
 

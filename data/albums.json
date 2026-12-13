@@ -2,21 +2,21 @@
     {
         "id": "alia",
         "title": "AliA",
-        "cover": "assets/covers/alia-logo.jpg"
+        "cover": "https://www.alialive.jp/artist-photo-sets/2026/04/6a5e93fc-4818-44b8-bda6-d30cfa6c1392.jpg"
     },
     {
         "id": "other",
         "title": "Other",
         "cover": [
-            "assets/covers/spica.jpg",
-            "assets/covers/mela.jpg",
-            "assets/covers/hana-no-tou.jpg",
-            "assets/covers/tada-kimi-ni-hare.jpg"
+            "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd26512b77aea6c5e6732252",
+            "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c753d46683786eed63d41a90",
+            "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02242fcba70f5b65bd68ddece6",
+            "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0228b535c92629e3c8d20ec242"
         ]
     },
     {
         "id": "naruto-op",
         "title": "Naruto OP",
-        "cover": "assets/covers/naruto-2002.webp"
+        "cover": "https://naruto-official.com/special/anime_gallery/anime-gallery1.webp"
     }
 ]
