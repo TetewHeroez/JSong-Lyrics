@@ -1,0 +1,334 @@
+{
+    "id": "naruto-shippuden-op-15",
+    "title": "Guren",
+    "artist": "DOES",
+    "lines": [
+        {
+            "segments": [
+                { "text": "明", "ruby": "あ" },
+                { "text": "かりがあれば" },
+                { "text": "影", "ruby": "かげ" },
+                { "text": "ができると" },
+                { "text": "言", "ruby": "い" },
+                { "text": "った" }
+            ],
+            "translation": "Katamu, jika ada cahaya, bayangan akan terbentuk."
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "が" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れられずに" }
+            ],
+            "translation": "Suaramu hari itu tak bisa kulupakan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "強", "ruby": "つよ" },
+                { "text": "くありたいと" },
+                { "text": "願", "ruby": "ねが" },
+                { "text": "い" }
+            ],
+            "translation": "Berharap menjadi kuat,"
+        },
+        {
+            "segments": [
+                { "text": "蝋燭", "ruby": "ろうそく" },
+                { "text": "を" },
+                { "text": "消", "ruby": "け" },
+                { "text": "した" },
+                { "text": "指", "ruby": "ゆび" }
+            ],
+            "translation": "jemariku memadamkan lilin."
+        },
+        {
+            "segments": [
+                { "text": "火", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "熱", "ruby": "あつ" },
+                { "text": "さに" },
+                { "text": "命", "ruby": "いのち" },
+                { "text": "を" },
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えて" }
+            ],
+            "translation": "Di panasnya api, kurasakan hidup."
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "のコアが" },
+                { "text": "弾", "ruby": "はじ" },
+                { "text": "ける" }
+            ],
+            "translation": "Inti diriku meletup."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "紅蓮", "ruby": "ぐれん" },
+                { "text": "の" },
+                { "text": "愛", "ruby": "あい" },
+                { "text": "が" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "を" },
+                { "text": "焼", "ruby": "や" },
+                { "text": "いて" }
+            ],
+            "translation": "Cinta semerah bara membakar hati,"
+        },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "に" },
+                { "text": "迷", "ruby": "まよ" },
+                { "text": "えば" },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "が" },
+                { "text": "落", "ruby": "お" },
+                { "text": "ちる" }
+            ],
+            "translation": "saat tersesat di tengah angin, air mata pun jatuh."
+        },
+        {
+            "segments": [
+                { "text": "傷", "ruby": "きず" },
+                { "text": "つきながら" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じて" }
+            ],
+            "translation": "Meski terluka, aku tetap percaya pada masa depan."
+        },
+        {
+            "segments": [
+                { "text": "また" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "へその" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "へ" },
+                { "text": "行", "ruby": "ゆ" },
+                { "text": "こう" }
+            ],
+            "translation": "Mari maju lagi, terus lebih jauh."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "表", "ruby": "おもて" },
+                { "text": "と" },
+                { "text": "裏", "ruby": "うら" },
+                { "text": "　" },
+                { "text": "善", "ruby": "ぜん" },
+                { "text": "と" },
+                { "text": "悪", "ruby": "あく" },
+                { "text": "　" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "と" },
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "の" }
+            ],
+            "translation": "Di antara yang tampak dan yang tersembunyi, kebaikan dan kejahatan, cahaya dan gelap,"
+        },
+        {
+            "segments": [
+                { "text": "真", "ruby": "ま" },
+                { "text": "ん" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "に" },
+                { "text": "答", "ruby": "こた" },
+                { "text": "えを" },
+                { "text": "探", "ruby": "さが" },
+                { "text": "し" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けて" }
+            ],
+            "translation": "aku terus mencari jawaban di tengah semua itu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "稲妻", "ruby": "いなずま" },
+                { "text": "よりも" },
+                { "text": "速", "ruby": "はや" },
+                { "text": "く" }
+            ],
+            "translation": "Lebih cepat dari kilat,"
+        },
+        {
+            "segments": [
+                { "text": "希望", "ruby": "きぼう" },
+                { "text": "のパルスが" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "ぶ" }
+            ],
+            "translation": "denyut harapan melesat."
+        },
+        {
+            "segments": [
+                { "text": "解", "ruby": "わ" },
+                { "text": "り" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "えた" },
+                { "text": "仲間", "ruby": "なかま" },
+                { "text": "と" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "を" },
+                { "text": "見", "ruby": "み" },
+                { "text": "て" }
+            ],
+            "translation": "Aku bermimpi bersama kawan yang saling memahami,"
+        },
+        {
+            "segments": [
+                { "text": "いばらの" },
+                { "text": "道", "ruby": "みち" },
+                { "text": "を" },
+                { "text": "駆", "ruby": "か" },
+                { "text": "ける" }
+            ],
+            "translation": "lalu berlari di jalan berduri."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "瓦礫", "ruby": "がれき" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "は" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らの" },
+                { "text": "絆", "ruby": "きずな" }
+            ],
+            "translation": "Langit di atas reruntuhan adalah ikatan kita."
+        },
+        {
+            "segments": [
+                { "text": "襲", "ruby": "おそ" },
+                { "text": "うまやかし" },
+                { "text": "蹴", "ruby": "け" },
+                { "text": "散", "ruby": "ち" },
+                { "text": "らしてやる" }
+            ],
+            "translation": "Akan kuhalau tipu daya yang menyerang."
+        },
+        {
+            "segments": [
+                { "text": "戦", "ruby": "たたか" },
+                { "text": "いの" },
+                { "text": "果", "ruby": "は" },
+                { "text": "てに" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "もなくても" }
+            ],
+            "translation": "Meski tak ada apa-apa di akhir pertarungan,"
+        },
+        {
+            "segments": [
+                { "text": "また" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "へその" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "へ" },
+                { "text": "行", "ruby": "ゆ" },
+                { "text": "こう" }
+            ],
+            "translation": "Mari maju lagi, terus lebih jauh."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "失", "ruby": "うしな" },
+                { "text": "われていることすら" },
+                { "text": "当", "ruby": "あ" },
+                { "text": "たり" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "のような" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "で" }
+            ],
+            "translation": "Di dunia tempat kehilangan pun dianggap biasa,"
+        },
+        {
+            "segments": [
+                { "text": "空", "ruby": "うつ" },
+                { "text": "ろな" },
+                { "text": "勝利", "ruby": "しょうり" },
+                { "text": "求", "ruby": "もと" },
+                { "text": "めるのは" },
+                { "text": "優", "ruby": "やさ" },
+                { "text": "しい" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "を" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "るため" }
+            ],
+            "translation": "kukejar kemenangan hampa demi melindungimu yang baik hati."
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" },
+                { "text": "鬼", "ruby": "おに" },
+                { "text": "にでもなれる" }
+            ],
+            "translation": "Aku bahkan sanggup menjadi iblis."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "紅蓮", "ruby": "ぐれん" },
+                { "text": "の" },
+                { "text": "愛", "ruby": "あい" },
+                { "text": "が" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "を" },
+                { "text": "焼", "ruby": "や" },
+                { "text": "いて" }
+            ],
+            "translation": "Cinta semerah bara membakar hati,"
+        },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "に" },
+                { "text": "迷", "ruby": "まよ" },
+                { "text": "えば" },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "が" },
+                { "text": "落", "ruby": "お" },
+                { "text": "ちる" }
+            ],
+            "translation": "saat tersesat di tengah angin, air mata pun jatuh."
+        },
+        {
+            "segments": [
+                { "text": "傷", "ruby": "きず" },
+                { "text": "つきながら" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じて" }
+            ],
+            "translation": "Meski terluka, aku tetap percaya pada masa depan."
+        },
+        {
+            "segments": [
+                { "text": "また" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "へその" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "へ" },
+                { "text": "行", "ruby": "ゆ" },
+                { "text": "こう" }
+            ],
+            "translation": "Mari maju lagi, terus lebih jauh."
+        }
+    ]
+}

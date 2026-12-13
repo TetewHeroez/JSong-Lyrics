@@ -1,0 +1,351 @@
+{
+    "id": "naruto-shippuden-op-03",
+    "title": "Blue Bird",
+    "artist": "Ikimonogakari",
+    "lines": [
+        {
+            "segments": [
+                { "text": "飛翔", "ruby": "はばた" },
+                { "text": "いたら　" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "らないと" },
+                { "text": "言", "ruby": "い" },
+                { "text": "って" }
+            ],
+            "translation": "Katakan bahwa begitu mengepakkan sayap, kau takkan kembali."
+        },
+        {
+            "segments": [
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "したのは　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　あの" },
+                { "text": "空", "ruby": "そら" }
+            ],
+            "translation": "Yang kau tuju adalah langit itu, biru, biru sekali."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "“" },
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみ”はまだ" },
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えられず　“" },
+                { "text": "切", "ruby": "せつ" },
+                { "text": "なさ”は" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "つかみはじめた" }
+            ],
+            "translation": "Aku belum mengenal “kesedihan”, dan baru mulai mengerti “rasa pilu”."
+        },
+        {
+            "segments": [
+                { "text": "あなたへと" },
+                { "text": "抱", "ruby": "いだ" },
+                { "text": "く　この" },
+                { "text": "感情", "ruby": "かんじょう" },
+                { "text": "も　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "“" },
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "”に" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わっていく" }
+            ],
+            "translation": "Perasaan yang kusimpan untukmu kini mulai berubah menjadi “kata-kata”."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "未知", "ruby": "みち" },
+                { "text": "なる" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "の　" },
+                { "text": "遊迷", "ruby": "ゆめ" },
+                { "text": "から" },
+                { "text": "目覚", "ruby": "めざ" },
+                { "text": "めて" }
+            ],
+            "translation": "Terbangun dari mimpi di dunia yang belum kukenal,"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "羽根", "ruby": "はね" },
+                { "text": "を" },
+                { "text": "広", "ruby": "ひろ" },
+                { "text": "げ　" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "び" },
+                { "text": "立", "ruby": "た" },
+                { "text": "つ" }
+            ],
+            "translation": "kubentangkan sayap ini lalu terbang."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "飛翔", "ruby": "はばた" },
+                { "text": "いたら　" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "らないと" },
+                { "text": "言", "ruby": "い" },
+                { "text": "って" }
+            ],
+            "translation": "Katakan bahwa begitu mengepakkan sayap, kau takkan kembali."
+        },
+        {
+            "segments": [
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "したのは　" },
+                { "text": "白", "ruby": "しろ" },
+                { "text": "い　" },
+                { "text": "白", "ruby": "しろ" },
+                { "text": "い　あの" },
+                { "text": "雲", "ruby": "くも" }
+            ],
+            "translation": "Yang kau tuju adalah awan itu, putih, putih sekali."
+        },
+        {
+            "segments": [
+                { "text": "突", "ruby": "つ" },
+                { "text": "き" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "けたら　みつかると" },
+                { "text": "知", "ruby": "し" },
+                { "text": "って" }
+            ],
+            "translation": "Kau tahu akan menemukannya begitu berhasil menembus."
+        },
+        {
+            "segments": [
+                { "text": "振", "ruby": "ふ" },
+                { "text": "り" },
+                { "text": "切", "ruby": "き" },
+                { "text": "るほど　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　あの" },
+                { "text": "空", "ruby": "そら" }
+            ],
+            "translation": "Saat kau lepas dari yang menahanmu, langit itu biru, biru sekali."
+        },
+        {
+            "segments": [
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　あの" },
+                { "text": "空", "ruby": "そら" }
+            ],
+            "translation": "Langit itu, biru, biru sekali."
+        },
+        {
+            "segments": [
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　あの" },
+                { "text": "空", "ruby": "そら" }
+            ],
+            "translation": "Langit itu, biru, biru sekali."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "愛想", "ruby": "あいそ" },
+                { "text": "尽", "ruby": "つ" },
+                { "text": "きたような" },
+                { "text": "音", "ruby": "おと" },
+                { "text": "で　" },
+                { "text": "錆", "ruby": "さ" },
+                { "text": "びれた" },
+                { "text": "古", "ruby": "ふる" },
+                { "text": "い" },
+                { "text": "窓", "ruby": "まど" },
+                { "text": "は" },
+                { "text": "壊", "ruby": "こわ" },
+                { "text": "れた" }
+            ],
+            "translation": "Dengan bunyi seakan sudah muak, jendela tua berkarat itu pecah."
+        },
+        {
+            "segments": [
+                { "text": "見", "ruby": "み" },
+                { "text": "飽", "ruby": "あ" },
+                { "text": "きたカゴは　ほら" },
+                { "text": "捨", "ruby": "す" },
+                { "text": "てていく　" },
+                { "text": "振", "ruby": "ふ" },
+                { "text": "り" },
+                { "text": "返", "ruby": "かえ" },
+                { "text": "ることはもうない" }
+            ],
+            "translation": "Lihat, kutinggalkan sangkar yang sudah bosan kupandangi. Aku tak akan menoleh lagi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "高", "ruby": "たか" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "る" },
+                { "text": "鼓動", "ruby": "こどう" },
+                { "text": "に　" },
+                { "text": "呼吸", "ruby": "こきゅう" },
+                { "text": "を" },
+                { "text": "共鳴", "ruby": "あず" },
+                { "text": "けて" }
+            ],
+            "translation": "Kuserahkan irama napasku pada degup jantung yang berpacu,"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "窓", "ruby": "まど" },
+                { "text": "を" },
+                { "text": "蹴", "ruby": "け" },
+                { "text": "って　" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "び" },
+                { "text": "立", "ruby": "た" },
+                { "text": "つ" }
+            ],
+            "translation": "kutendang jendela ini, lalu terbang."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "駆", "ruby": "か" },
+                { "text": "け" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "したら　" },
+                { "text": "手", "ruby": "て" },
+                { "text": "にできると" },
+                { "text": "言", "ruby": "い" },
+                { "text": "って" }
+            ],
+            "translation": "Katakan bahwa begitu berlari, kau bisa meraihnya."
+        },
+        {
+            "segments": [
+                { "text": "いざなうのは　" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "い　" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "い　あの" },
+                { "text": "声", "ruby": "こえ" }
+            ],
+            "translation": "Yang memanggilmu adalah suara itu, jauh, jauh di sana."
+        },
+        {
+            "segments": [
+                { "text": "眩", "ruby": "まぶ" },
+                { "text": "しすぎた　あなたの" },
+                { "text": "手", "ruby": "て" },
+                { "text": "も" },
+                { "text": "握", "ruby": "にぎ" },
+                { "text": "って" }
+            ],
+            "translation": "Kugenggam juga tanganmu yang begitu menyilaukan."
+        },
+        {
+            "segments": [
+                { "text": "求", "ruby": "もと" },
+                { "text": "めるほど　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　あの" },
+                { "text": "空", "ruby": "そら" }
+            ],
+            "translation": "Semakin kudambakan, langit itu semakin biru, biru sekali."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "墜", "ruby": "お" },
+                { "text": "ちていくと　わかっていた　それでも　" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "を" },
+                { "text": "追", "ruby": "お" },
+                { "text": "い" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けていくよ" }
+            ],
+            "translation": "Aku tahu akan jatuh. Meski begitu, aku akan terus mengejar cahaya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "飛翔", "ruby": "はばた" },
+                { "text": "いたら　" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "れないと" },
+                { "text": "言", "ruby": "い" },
+                { "text": "って" }
+            ],
+            "translation": "Katakan bahwa begitu mengepakkan sayap, kau tak bisa kembali."
+        },
+        {
+            "segments": [
+                { "text": "探", "ruby": "さが" },
+                { "text": "したのは　" },
+                { "text": "白", "ruby": "しろ" },
+                { "text": "い　" },
+                { "text": "白", "ruby": "しろ" },
+                { "text": "い　あの" },
+                { "text": "雲", "ruby": "くも" }
+            ],
+            "translation": "Yang kau cari adalah awan itu, putih, putih sekali."
+        },
+        {
+            "segments": [
+                { "text": "突", "ruby": "つ" },
+                { "text": "き" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "けたら　みつかると" },
+                { "text": "知", "ruby": "し" },
+                { "text": "って" }
+            ],
+            "translation": "Kau tahu akan menemukannya begitu berhasil menembus."
+        },
+        {
+            "segments": [
+                { "text": "振", "ruby": "ふ" },
+                { "text": "り" },
+                { "text": "切", "ruby": "き" },
+                { "text": "るほど　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　あの" },
+                { "text": "空", "ruby": "そら" }
+            ],
+            "translation": "Saat kau lepas dari yang menahanmu, langit itu biru, biru sekali."
+        },
+        {
+            "segments": [
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　あの" },
+                { "text": "空", "ruby": "そら" }
+            ],
+            "translation": "Langit itu, biru, biru sekali."
+        },
+        {
+            "segments": [
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　" },
+                { "text": "蒼", "ruby": "あお" },
+                { "text": "い　あの" },
+                { "text": "空", "ruby": "そら" }
+            ],
+            "translation": "Langit itu, biru, biru sekali."
+        }
+    ]
+}

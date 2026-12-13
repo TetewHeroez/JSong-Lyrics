@@ -1,0 +1,533 @@
+{
+    "id": "naruto-op-05",
+    "title": "Seishun Kyousoukyoku",
+    "artist": "Sambomaster",
+    "lines": [
+        {
+            "segments": [
+                { "text": "ひからびた" },
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "をつないで" }
+            ],
+            "translation": "Kita merangkai kata-kata yang sudah kering."
+        },
+        {
+            "segments": [
+                { "text": "それでも" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "シンプルな" }
+            ],
+            "translation": "Meski begitu, kita hanya ingin"
+        },
+        {
+            "segments": [
+                { "text": "想", "ruby": "おも" },
+                { "text": "いを" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "えたいだけなの" }
+            ],
+            "translation": "menyampaikan perasaan yang sederhana."
+        },
+        {
+            "segments": [
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "き" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "けるくすんだあの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "は" }
+            ],
+            "translation": "Angin kusam dari hari itu yang berembus melintas,"
+        },
+        {
+            "segments": [
+                { "text": "昨日", "ruby": "きのう" },
+                { "text": "の" },
+                { "text": "廃墟", "ruby": "はいきょ" },
+                { "text": "に" },
+                { "text": "打", "ruby": "う" },
+                { "text": "ち" },
+                { "text": "捨", "ruby": "す" },
+                { "text": "てて" }
+            ],
+            "translation": "kita buang ke reruntuhan hari kemarin."
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "と" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "う　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "を" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きるのだ" }
+            ],
+            "translation": "Kita tertawa bersama dan menjalani saat ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "それでもあの" },
+                { "text": "出来事", "ruby": "できごと" },
+                { "text": "が" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "を" },
+                { "text": "苦", "ruby": "くる" },
+                { "text": "しめるだろ？" }
+            ],
+            "translation": "Meski begitu, kejadian itu masih akan menyakitimu, kan?"
+        },
+        {
+            "segments": [
+                { "text": "だからこそサヨナラなんだ" }
+            ],
+            "translation": "Itulah sebabnya kuucapkan selamat tinggal."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "このまま" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "残", "ruby": "のこ" },
+                { "text": "らずに" }
+            ],
+            "translation": "Begini saja, tanpa menyisakan apa pun,"
+        },
+        {
+            "segments": [
+                { "text": "あなたと" },
+                { "text": "分", "ruby": "わ" },
+                { "text": "かち" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うだけ" }
+            ],
+            "translation": "aku hanya berbagi denganmu."
+        },
+        {
+            "segments": [
+                { "text": "やがて" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "は　それが" },
+                { "text": "全", "ruby": "すべ" },
+                { "text": "てだと" },
+                { "text": "気", "ruby": "き" },
+                { "text": "がついて" }
+            ],
+            "translation": "Akhirnya kita sadar, itulah segalanya."
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみは" },
+                { "text": "頬", "ruby": "ほお" },
+                { "text": "を" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "って" }
+            ],
+            "translation": "Duka itu mengalir di pipi"
+        },
+        {
+            "segments": [
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "の" },
+                { "text": "河", "ruby": "かわ" },
+                { "text": "になるだけ" }
+            ],
+            "translation": "dan hanya menjadi sungai air mata."
+        },
+        {
+            "segments": [
+                { "text": "揺", "ruby": "ゆ" },
+                { "text": "れる" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "いは" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "い" },
+                { "text": "渦", "ruby": "うず" },
+                { "text": "になって" }
+            ],
+            "translation": "Perasaan yang bergejolak membentuk pusaran kuat,"
+        },
+        {
+            "segments": [
+                { "text": "溶", "ruby": "と" },
+                { "text": "け" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うのよ" }
+            ],
+            "translation": "Melebur jadi satu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "いらだちとか　" },
+                { "text": "少", "ruby": "すこ" },
+                { "text": "し" },
+                { "text": "位", "ruby": "くらい" },
+                { "text": "の" },
+                { "text": "孤独", "ruby": "こどく" },
+                { "text": "だとかは" }
+            ],
+            "translation": "Rasa kesal, sedikit kesepian, dan semacamnya,"
+        },
+        {
+            "segments": [
+                { "text": "一体", "ruby": "いったい" },
+                { "text": "それが" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "にとって" }
+            ],
+            "translation": "sebetulnya bagi kita,"
+        },
+        {
+            "segments": [
+                { "text": "何", "ruby": "なん" },
+                { "text": "だってんだろ？" }
+            ],
+            "translation": "apa sih artinya?"
+        },
+        {
+            "segments": [
+                { "text": "今", "ruby": "いま" },
+                { "text": "はドラマの" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "じゃないんだぜ" }
+            ],
+            "translation": "Sekarang kita tak sedang ada di dalam drama."
+        },
+        {
+            "segments": [
+                { "text": "「ねぇ、どうだい？」" }
+            ],
+            "translation": "“Hei, gimana?”"
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "に" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "振", "ruby": "ふ" },
+                { "text": "り" },
+                { "text": "返", "ruby": "かえ" },
+                { "text": "っても" }
+            ],
+            "translation": "Meski kita menoleh ke arah suara itu,"
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "もいないだろ？" }
+            ],
+            "translation": "tak ada siapa-siapa, kan?"
+        },
+        {
+            "segments": [
+                { "text": "だからこそ" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "　" },
+                { "text": "高", "ruby": "たか" },
+                { "text": "らかに" },
+                { "text": "叫", "ruby": "さけ" },
+                { "text": "ぶのだ" }
+            ],
+            "translation": "Itulah sebabnya kita berteriak lantang."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "それでも" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "の" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "はどこにも" },
+                { "text": "届", "ruby": "とど" },
+                { "text": "かないだろ？" }
+            ],
+            "translation": "Meski begitu, suara kita tetap tak sampai ke mana pun, kan?"
+        },
+        {
+            "segments": [
+                { "text": "だからこそサヨナラなんだ" }
+            ],
+            "translation": "Itulah sebabnya kuucapkan selamat tinggal."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "そしてまた" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "は" },
+                { "text": "流", "ruby": "なが" },
+                { "text": "れて" }
+            ],
+            "translation": "Lalu waktu kembali mengalir,"
+        },
+        {
+            "segments": [
+                { "text": "あなたと" },
+                { "text": "分", "ruby": "わ" },
+                { "text": "かち" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うだけ" }
+            ],
+            "translation": "aku hanya berbagi denganmu."
+        },
+        {
+            "segments": [
+                { "text": "やがて" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "は　それが" },
+                { "text": "全", "ruby": "すべ" },
+                { "text": "てだと" },
+                { "text": "気", "ruby": "き" },
+                { "text": "がついて" }
+            ],
+            "translation": "Akhirnya kita sadar, itulah segalanya."
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみは" },
+                { "text": "頬", "ruby": "ほお" },
+                { "text": "を" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "って" }
+            ],
+            "translation": "Duka itu mengalir di pipi"
+        },
+        {
+            "segments": [
+                { "text": "ひとすじの" },
+                { "text": "詩", "ruby": "うた" },
+                { "text": "になるだけ" }
+            ],
+            "translation": "dan hanya menjadi seuntai syair."
+        },
+        {
+            "segments": [
+                { "text": "揺", "ruby": "ゆ" },
+                { "text": "れる" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "いは" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "い" },
+                { "text": "渦", "ruby": "うず" },
+                { "text": "になって" }
+            ],
+            "translation": "Perasaan yang bergejolak membentuk pusaran kuat,"
+        },
+        {
+            "segments": [
+                { "text": "溶", "ruby": "と" },
+                { "text": "け" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うのよ" },
+                { "text": "　" },
+                { "text": "溶", "ruby": "と" },
+                { "text": "け" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うのよ" }
+            ],
+            "translation": "Melebur jadi satu, melebur jadi satu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "(セリフ)" }
+            ],
+            "translation": "(Diucapkan)"
+        },
+        {
+            "segments": [
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "き" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "けるくすんだあの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "は" }
+            ],
+            "translation": "Angin kusam dari hari itu yang berembus melintas,"
+        },
+        {
+            "segments": [
+                { "text": "昨日", "ruby": "きのう" },
+                { "text": "の" },
+                { "text": "廃墟", "ruby": "はいきょ" },
+                { "text": "に" },
+                { "text": "打", "ruby": "う" },
+                { "text": "ち" },
+                { "text": "捨", "ruby": "す" },
+                { "text": "てて" },
+                { "text": "　Oh Yeah" }
+            ],
+            "translation": "kita buang ke reruntuhan hari kemarin. Oh yeah."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "このまま" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "残", "ruby": "のこ" },
+                { "text": "らずに" }
+            ],
+            "translation": "Begini saja, tanpa menyisakan apa pun,"
+        },
+        {
+            "segments": [
+                { "text": "あなたと" },
+                { "text": "分", "ruby": "わ" },
+                { "text": "かち" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うだけ" }
+            ],
+            "translation": "aku hanya berbagi denganmu."
+        },
+        {
+            "segments": [
+                { "text": "そしてあなたは　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "が" },
+                { "text": "全", "ruby": "すべ" },
+                { "text": "てだと" },
+                { "text": "気", "ruby": "き" },
+                { "text": "がついて" }
+            ],
+            "translation": "Lalu kau sadar, saat inilah segalanya."
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみは" },
+                { "text": "頬", "ruby": "ほお" },
+                { "text": "を" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "って" }
+            ],
+            "translation": "Duka itu mengalir di pipi"
+        },
+        {
+            "segments": [
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "の" },
+                { "text": "河", "ruby": "かわ" },
+                { "text": "になるだけ" }
+            ],
+            "translation": "dan hanya menjadi sungai air mata."
+        },
+        {
+            "segments": [
+                { "text": "そして" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "は" },
+                { "text": "淡", "ruby": "あわ" },
+                { "text": "い" },
+                { "text": "海", "ruby": "うみ" },
+                { "text": "になって" }
+            ],
+            "translation": "Lalu kita menjadi lautan berwarna lembut,"
+        },
+        {
+            "segments": [
+                { "text": "溶", "ruby": "と" },
+                { "text": "け" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うのよ" }
+            ],
+            "translation": "Melebur jadi satu."
+        },
+        {
+            "segments": [
+                { "text": "溶", "ruby": "と" },
+                { "text": "け" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うのよ" }
+            ],
+            "translation": "Melebur jadi satu."
+        },
+        {
+            "segments": [
+                { "text": "溶", "ruby": "と" },
+                { "text": "け" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うのよ" }
+            ],
+            "translation": "Melebur jadi satu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "(セリフ)" }
+            ],
+            "translation": "(Diucapkan)"
+        },
+        {
+            "segments": [
+                { "text": "やがて" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "はそれが" },
+                { "text": "全", "ruby": "すべ" },
+                { "text": "てだと" },
+                { "text": "気", "ruby": "き" },
+                { "text": "がついて" }
+            ],
+            "translation": "Pada akhirnya kita sadar, itulah segalanya."
+        },
+        {
+            "segments": [
+                { "text": "やがて" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "は" },
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみが" },
+                { "text": "頬", "ruby": "ほお" },
+                { "text": "を" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "うことを" },
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えて" }
+            ],
+            "translation": "Pada akhirnya kita belajar bahwa duka mengalir di pipi."
+        },
+        {
+            "segments": [
+                { "text": "やがて" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "は　やがて" },
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "は" }
+            ],
+            "translation": "Pada akhirnya kita… pada akhirnya kita…"
+        },
+        {
+            "segments": [
+                { "text": "あなたがたと" },
+                { "text": "溶", "ruby": "と" },
+                { "text": "け" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "う" },
+                { "text": "訳", "ruby": "わけ" },
+                { "text": "ですよ" }
+            ],
+            "translation": "akan melebur bersama kalian."
+        },
+        {
+            "segments": [
+                { "text": "溶", "ruby": "と" },
+                { "text": "け" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "う" },
+                { "text": "訳", "ruby": "わけ" },
+                { "text": "です" }
+            ],
+            "translation": "Melebur jadi satu."
+        }
+    ]
+}

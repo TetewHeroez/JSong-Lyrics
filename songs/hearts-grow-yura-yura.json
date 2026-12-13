@@ -1,0 +1,370 @@
+{
+    "id": "naruto-op-09",
+    "title": "Yura Yura",
+    "artist": "Hearts Grow",
+    "lines": [
+        {
+            "segments": [
+                { "text": "ユラユラと　" },
+                { "text": "歪", "ruby": "ゆが" },
+                { "text": "んだ" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "へ" }
+            ],
+            "translation": "Terayun ke arah langit yang meliuk,"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "元", "ruby": "もと" },
+                { "text": "へ" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "んでゆけ" }
+            ],
+            "translation": "terbanglah menuju tempatmu."
+        },
+        {
+            "segments": [
+                { "text": "こんなにも　" },
+                { "text": "近", "ruby": "ちか" },
+                { "text": "くに" },
+                { "text": "感", "ruby": "かん" },
+                { "text": "じてる" }
+            ],
+            "translation": "Begitu dekat terasa"
+        },
+        {
+            "segments": [
+                { "text": "ふたつの" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "い" }
+            ],
+            "translation": "dua perasaan ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ずっと" },
+                { "text": "側", "ruby": "そば" },
+                { "text": "にいたから" }
+            ],
+            "translation": "Karena selama ini kau selalu di sisiku,"
+        },
+        {
+            "segments": [
+                { "text": "空", "ruby": "あ" },
+                { "text": "いた" },
+                { "text": "隙間", "ruby": "すきま" },
+                { "text": "大", "ruby": "おお" },
+                { "text": "きすぎて" }
+            ],
+            "translation": "ruang kosong yang tersisa terasa terlalu besar."
+        },
+        {
+            "segments": [
+                { "text": "生意気", "ruby": "なまいき" },
+                { "text": "な" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "素直", "ruby": "すなお" },
+                { "text": "な" },
+                { "text": "返事", "ruby": "へんじ" }
+            ],
+            "translation": "Jawaban tulus darimu yang biasanya usil,"
+        },
+        {
+            "segments": [
+                { "text": "「またね…」が" },
+                { "text": "淋", "ruby": "さび" },
+                { "text": "しい" }
+            ],
+            "translation": "“Sampai nanti…” membuatku merasa sepi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "見慣", "ruby": "みな" },
+                { "text": "れない" },
+                { "text": "街", "ruby": "まち" },
+                { "text": "で" },
+                { "text": "泣", "ruby": "な" },
+                { "text": "いてるなら" }
+            ],
+            "translation": "Jika kau menangis di kota yang asing,"
+        },
+        {
+            "segments": [
+                { "text": "側", "ruby": "そば" },
+                { "text": "にいなくても" },
+                { "text": "笑顔", "ruby": "えがお" },
+                { "text": "は" },
+                { "text": "届", "ruby": "とど" },
+                { "text": "けたい" }
+            ],
+            "translation": "meski jauh, aku ingin mengirimkan senyumku padamu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ユラユラと　" },
+                { "text": "歪", "ruby": "ゆが" },
+                { "text": "んだ" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "へ" }
+            ],
+            "translation": "Terayun ke arah langit yang meliuk,"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "元", "ruby": "もと" },
+                { "text": "へ" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "んでゆけ" }
+            ],
+            "translation": "terbanglah menuju tempatmu."
+        },
+        {
+            "segments": [
+                { "text": "こんなにも　" },
+                { "text": "近", "ruby": "ちか" },
+                { "text": "くに" },
+                { "text": "感", "ruby": "かん" },
+                { "text": "じてる" }
+            ],
+            "translation": "Begitu dekat terasa"
+        },
+        {
+            "segments": [
+                { "text": "ふたつの" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "い" }
+            ],
+            "translation": "dua perasaan ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ひとり" },
+                { "text": "掛", "ruby": "が" },
+                { "text": "けのソファー" }
+            ],
+            "translation": "Di sofa untuk satu orang,"
+        },
+        {
+            "segments": [
+                { "text": "真", "ruby": "ま" },
+                { "text": "ん" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "を" },
+                { "text": "取", "ruby": "と" },
+                { "text": "りあったね" }
+            ],
+            "translation": "kita pernah berebut tempat di tengah, ya."
+        },
+        {
+            "segments": [
+                { "text": "いつまでも" },
+                { "text": "向", "ruby": "む" },
+                { "text": "き" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "っているために" }
+            ],
+            "translation": "Agar kita tetap bisa saling menatap,"
+        },
+        {
+            "segments": [
+                { "text": "ふたりは" },
+                { "text": "頑張", "ruby": "がんば" },
+                { "text": "れる" }
+            ],
+            "translation": "kita berdua sanggup terus berusaha."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "見上", "ruby": "みあ" },
+                { "text": "げた" },
+                { "text": "夜空", "ruby": "よぞら" },
+                { "text": "は　" },
+                { "text": "雲", "ruby": "くも" },
+                { "text": "が" },
+                { "text": "晴", "ruby": "は" },
+                { "text": "れて" }
+            ],
+            "translation": "Kutengadah ke langit malam. Awannya telah tersibak."
+        },
+        {
+            "segments": [
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "に" },
+                { "text": "向", "ruby": "む" },
+                { "text": "かってる　" },
+                { "text": "瞳", "ruby": "ひとみ" },
+                { "text": "は" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わらない" }
+            ],
+            "translation": "Tatapan yang tertuju pada mimpi itu masih sama."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "キラキラと" },
+                { "text": "輝", "ruby": "かがや" },
+                { "text": "く" },
+                { "text": "星", "ruby": "ほし" },
+                { "text": "は" }
+            ],
+            "translation": "Bintang-bintang yang berkilau"
+        },
+        {
+            "segments": [
+                { "text": "今", "ruby": "いま" },
+                { "text": "も" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "を" },
+                { "text": "照", "ruby": "て" },
+                { "text": "らしてる" }
+            ],
+            "translation": "masih menyinarimu sampai sekarang."
+        },
+        {
+            "segments": [
+                { "text": "出", "ruby": "で" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "った" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "と" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わらぬ" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "の" },
+                { "text": "下", "ruby": "した" }
+            ],
+            "translation": "Di bawah langit yang sama seperti saat kita bertemu,"
+        },
+        {
+            "segments": [
+                { "text": "ひとつの" },
+                { "text": "誓", "ruby": "ちか" },
+                { "text": "い" }
+            ],
+            "translation": "ada satu janji."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "話", "ruby": "はな" },
+                { "text": "すときに" },
+                { "text": "髪", "ruby": "かみ" },
+                { "text": "を" },
+                { "text": "触", "ruby": "さわ" },
+                { "text": "るくせがうつっている" }
+            ],
+            "translation": "Aku ikut punya kebiasaanmu menyentuh rambut saat bicara."
+        },
+        {
+            "segments": [
+                { "text": "ひとりきりで" },
+                { "text": "眠", "ruby": "ねむ" },
+                { "text": "る" }
+            ],
+            "translation": "Saat aku tidur seorang diri,"
+        },
+        {
+            "segments": [
+                { "text": "胸", "ruby": "むね" },
+                { "text": "の" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みさえ　きっと" },
+                { "text": "絆", "ruby": "きずな" }
+            ],
+            "translation": "nyeri di dada ini pun pasti bagian dari ikatan kita."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ユラユラと　" },
+                { "text": "歪", "ruby": "ゆが" },
+                { "text": "んだ" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "へ" }
+            ],
+            "translation": "Terayun ke arah langit yang meliuk,"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "元", "ruby": "もと" },
+                { "text": "へ" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "んでゆけ" }
+            ],
+            "translation": "terbanglah menuju tempatmu."
+        },
+        {
+            "segments": [
+                { "text": "こんなにも　" },
+                { "text": "近", "ruby": "ちか" },
+                { "text": "くに" },
+                { "text": "感", "ruby": "かん" },
+                { "text": "じてる" }
+            ],
+            "translation": "Begitu dekat terasa"
+        },
+        {
+            "segments": [
+                { "text": "ふたつの" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "い" }
+            ],
+            "translation": "dua perasaan ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "キラキラと" },
+                { "text": "輝", "ruby": "かがや" },
+                { "text": "く" },
+                { "text": "星", "ruby": "ほし" },
+                { "text": "が" }
+            ],
+            "translation": "Bintang-bintang yang berkilau"
+        },
+        {
+            "segments": [
+                { "text": "いつもふたり" },
+                { "text": "映", "ruby": "うつ" },
+                { "text": "してる" }
+            ],
+            "translation": "selalu memantulkan bayangan kita berdua."
+        },
+        {
+            "segments": [
+                { "text": "出", "ruby": "で" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "った" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "と" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わらぬ" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "の" },
+                { "text": "下", "ruby": "した" }
+            ],
+            "translation": "Di bawah langit yang sama seperti saat kita bertemu,"
+        },
+        {
+            "segments": [
+                { "text": "ひとつの" },
+                { "text": "誓", "ruby": "ちか" },
+                { "text": "い" }
+            ],
+            "translation": "ada satu janji."
+        }
+    ]
+}

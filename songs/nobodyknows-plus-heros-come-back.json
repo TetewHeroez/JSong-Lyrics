@@ -1,0 +1,844 @@
+{
+    "id": "naruto-shippuden-op-01",
+    "title": "Hero's Come Back!!",
+    "artist": "nobodyknows+",
+    "lines": [
+        {
+            "segments": [
+                { "text": "遠", "ruby": "とお" },
+                { "text": "くで" },
+                { "text": "聞", "ruby": "き" },
+                { "text": "こえる" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "をヒントに" }
+            ],
+            "translation": "Suara yang terdengar dari kejauhan jadi petunjuk."
+        },
+        {
+            "segments": [
+                { "text": "一人", "ruby": "ひとり" },
+                { "text": "また" },
+                { "text": "一人", "ruby": "ひとり" },
+                { "text": "　" },
+                { "text": "立", "ruby": "た" },
+                { "text": "ち" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "がる" },
+                { "text": "同志", "ruby": "どうし" }
+            ],
+            "translation": "Satu demi satu, kawan seperjuangan bangkit."
+        },
+        {
+            "segments": [
+                { "text": "繰", "ruby": "く" },
+                { "text": "り" },
+                { "text": "返", "ruby": "かえ" },
+                { "text": "すだけの" },
+                { "text": "普段", "ruby": "ふだん" },
+                { "text": "どおり　くつがえす" }
+            ],
+            "translation": "Kita jungkirbalikkan rutinitas yang cuma berulang."
+        },
+        {
+            "segments": [
+                { "text": "準備", "ruby": "じゅんび" },
+                { "text": "いいぜ　Are You Ready？" }
+            ],
+            "translation": "Aku sudah siap. Kalian siap?"
+        },
+        {
+            "segments": [
+                { "text": "体中", "ruby": "からだじゅう" },
+                { "text": "振", "ruby": "ふ" },
+                { "text": "るわす" },
+                { "text": "振動", "ruby": "しんどう" },
+                { "text": "に　" },
+                { "text": "激", "ruby": "はげ" },
+                { "text": "しく" },
+                { "text": "打", "ruby": "う" },
+                { "text": "ち" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "らせよ　Stomping" }
+            ],
+            "translation": "Entakkan kakimu keras-keras sampai getarannya mengguncang sekujur tubuh."
+        },
+        {
+            "segments": [
+                { "text": "絶", "ruby": "た" },
+                { "text": "えず" },
+                { "text": "突", "ruby": "つ" },
+                { "text": "き" },
+                { "text": "動", "ruby": "うご" },
+                { "text": "かす　Call Me　" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わらず" },
+                { "text": "揺", "ruby": "ゆ" },
+                { "text": "るがぬ" }
+            ],
+            "translation": "Terus mendorong maju. Panggil aku. Aku tetap teguh."
+        },
+        {
+            "segments": [
+                { "text": "つかむ　Story Come On！！" }
+            ],
+            "translation": "Raih kisahmu. Ayo!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Everybody Stand Up！　あげろ　" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "一番", "ruby": "いちばん" },
+                { "text": "の" },
+                { "text": "時間", "ruby": "じかん" },
+                { "text": "だ" }
+            ],
+            "translation": "Semua berdiri! Kobarkan semangat, ini momen terbaik hari ini."
+        },
+        {
+            "segments": [
+                { "text": "目", "ruby": "め" },
+                { "text": "にも" },
+                { "text": "止", "ruby": "と" },
+                { "text": "まらぬスピードハンター" }
+            ],
+            "translation": "Pemburu melesat begitu cepat sampai mata tak bisa menangkapnya."
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "もが" },
+                { "text": "皆", "ruby": "みな" },
+                { "text": "　" },
+                { "text": "虜", "ruby": "とりこ" },
+                { "text": "　" },
+                { "text": "看板", "ruby": "かんばん" },
+                { "text": "　Yeah！ (Come On！)" }
+            ],
+            "translation": "Semua terpikat oleh sang bintang utama. Yeah! (Ayo!)"
+        },
+        {
+            "segments": [
+                { "text": "Everybody Hands Up！　" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "たしたな　Hero's Come Back！！" }
+            ],
+            "translation": "Semua angkat tangan! Lama menunggu, ya? Sang pahlawan kembali!"
+        },
+        {
+            "segments": [
+                { "text": "頭上", "ruby": "ずじょう" },
+                { "text": "　" },
+                { "text": "数", "ruby": "かぞ" },
+                { "text": "え" },
+                { "text": "指", "ruby": "ゆび" },
+                { "text": "折", "ruby": "お" },
+                { "text": "る　Count Down" }
+            ],
+            "translation": "Angkat tangan ke atas dan hitung mundur dengan jari."
+        },
+        {
+            "segments": [
+                { "text": "いくぜ　3-2-1　Make Some Noise！" }
+            ],
+            "translation": "Ayo, 3-2-1, bikin heboh!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "What You Gonna Do？　What You Gonna Do？" }
+            ],
+            "translation": "Apa yang akan kau lakukan? Apa yang akan kau lakukan?"
+        },
+        {
+            "segments": [
+                { "text": "絶", "ruby": "た" },
+                { "text": "え" },
+                { "text": "間", "ruby": "ま" },
+                { "text": "なく" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "り" },
+                { "text": "響", "ruby": "ひび" },
+                { "text": "き　" },
+                { "text": "刻", "ruby": "きざ" },
+                { "text": "む" }
+            ],
+            "translation": "Bunyinya terus bergema dan mengukir irama."
+        },
+        {
+            "segments": [
+                { "text": "デジャヴよりもゴツイ" },
+                { "text": "衝撃", "ruby": "しょうげき" },
+                { "text": "が" }
+            ],
+            "translation": "Guncangan yang lebih dahsyat dari déjà vu"
+        },
+        {
+            "segments": [
+                { "text": "全身", "ruby": "ぜんしん" },
+                { "text": "を" },
+                { "text": "走", "ruby": "はし" },
+                { "text": "り　" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "さん　Break Down" }
+            ],
+            "translation": "menjalar ke sekujur tubuh dan tak mau lepas. Break down!"
+        },
+        {
+            "segments": [
+                { "text": "Turn It Up (Turn It Up)　Hey　" },
+                { "text": "聞", "ruby": "き" },
+                { "text": "こえっか？" }
+            ],
+            "translation": "Keraskan (keraskan). Hei, kedengaran?"
+        },
+        {
+            "segments": [
+                { "text": "叫", "ruby": "さけ" },
+                { "text": "んだ　" },
+                { "text": "昨日", "ruby": "きのう" },
+                { "text": "までのことが" }
+            ],
+            "translation": "Aku berteriak. Semua yang terjadi sampai kemarin"
+        },
+        {
+            "segments": [
+                { "text": "変", "ruby": "か" },
+                { "text": "わるだろう　まだ" },
+                { "text": "見", "ruby": "み" },
+                { "text": "ぬ" },
+                { "text": "明日", "ruby": "あす" },
+                { "text": "へ" }
+            ],
+            "translation": "akan berubah menuju hari esok yang belum terlihat,"
+        },
+        {
+            "segments": [
+                { "text": "こぼれて" },
+                { "text": "溢", "ruby": "あふ" },
+                { "text": "れた" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "いの" },
+                { "text": "分", "ruby": "ぶん" },
+                { "text": "まで" }
+            ],
+            "translation": "membawa serta semua perasaan yang tumpah meluap."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "待", "ruby": "ま" },
+                { "text": "ちに" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "ったShow Time　" },
+                { "text": "咲", "ruby": "さ" },
+                { "text": "いて" },
+                { "text": "散", "ruby": "ち" },
+                { "text": "る" },
+                { "text": "宿命", "ruby": "しゅくめい" }
+            ],
+            "translation": "Pertunjukan yang lama ditunggu. Sudah takdirnya mekar lalu gugur."
+        },
+        {
+            "segments": [
+                { "text": "どちらに" },
+                { "text": "傾", "ruby": "かたむ" },
+                { "text": "く" },
+                { "text": "勝敗", "ruby": "しょうはい" },
+                { "text": "の" },
+                { "text": "行方", "ruby": "ゆくえ" }
+            ],
+            "translation": "Ke mana hasil pertarungan ini akan condong?"
+        },
+        {
+            "segments": [
+                { "text": "アグラかいてりゃ" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "にも" },
+                { "text": "潰", "ruby": "つぶ" },
+                { "text": "れる" }
+            ],
+            "translation": "Kalau cuma duduk santai, hari ini juga kau bisa tumbang."
+        },
+        {
+            "segments": [
+                { "text": "流", "ruby": "なが" },
+                { "text": "した" },
+                { "text": "血", "ruby": "ち" },
+                { "text": "と" },
+                { "text": "汗", "ruby": "あせ" },
+                { "text": "　" },
+                { "text": "己", "ruby": "おのれ" },
+                { "text": "で" },
+                { "text": "拭", "ruby": "ぬぐ" },
+                { "text": "え" }
+            ],
+            "translation": "Seka sendiri darah dan keringat yang kau cucurkan."
+        },
+        {
+            "segments": [
+                { "text": "願", "ruby": "ねが" },
+                { "text": "いもプライドも" },
+                { "text": "含", "ruby": "ふく" },
+                { "text": "め　" },
+                { "text": "全", "ruby": "すべ" },
+                { "text": "てを" },
+                { "text": "背負", "ruby": "せお" },
+                { "text": "った" },
+                { "text": "互", "ruby": "たが" },
+                { "text": "いの" },
+                { "text": "背後", "ruby": "はいご" }
+            ],
+            "translation": "Kita masing-masing memikul segalanya, termasuk harapan dan harga diri."
+        },
+        {
+            "segments": [
+                { "text": "情", "ruby": "なさ" },
+                { "text": "けをかけてりゃダメになるぜ" }
+            ],
+            "translation": "Kalau terus memberi kelonggaran, semuanya bisa berantakan."
+        },
+        {
+            "segments": [
+                { "text": "保", "ruby": "たも" },
+                { "text": "てポテンシャル　メンタル" },
+                { "text": "面", "ruby": "めん" }
+            ],
+            "translation": "Jaga potensimu. Jaga mentalmu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "猫", "ruby": "ねこ" },
+                { "text": "も" },
+                { "text": "杓子", "ruby": "しゃくし" },
+                { "text": "も" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "ったようなヒーロー" }
+            ],
+            "translation": "Pahlawan yang seolah ditunggu semua orang."
+        },
+        {
+            "segments": [
+                { "text": "一晩", "ruby": "ひとばん" },
+                { "text": "だけのご" },
+                { "text": "覧", "ruby": "らん" },
+                { "text": "、ロマン" },
+                { "text": "飛行", "ruby": "ひこう" }
+            ],
+            "translation": "Saksikan penerbangan impian untuk satu malam saja."
+        },
+        {
+            "segments": [
+                { "text": "おっ　いいねえ　そんなんじゃねえさ" }
+            ],
+            "translation": "Oh, bagus juga. Maksudku beda."
+        },
+        {
+            "segments": [
+                { "text": "Kick on The Corner　まだ" },
+                { "text": "足", "ruby": "た" },
+                { "text": "りねえか？" }
+            ],
+            "translation": "Tendangan sudut. Masih kurang?"
+        },
+        {
+            "segments": [
+                { "text": "いつもと" },
+                { "text": "違", "ruby": "ちが" },
+                { "text": "う" },
+                { "text": "非情", "ruby": "ひじょう" },
+                { "text": "な" },
+                { "text": "人格", "ruby": "じんかく" },
+                { "text": "　" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "るのさすべて" }
+            ],
+            "translation": "Wajah dingin yang tak biasa ini akan melindungi semuanya."
+        },
+        {
+            "segments": [
+                { "text": "Like a　ターミネーター" }
+            ],
+            "translation": "Seperti Terminator."
+        },
+        {
+            "segments": [
+                { "text": "4" },
+                { "text": "回", "ruby": "かい" },
+                { "text": "、5" },
+                { "text": "回", "ruby": "かい" },
+                { "text": "で" },
+                { "text": "立", "ruby": "た" },
+                { "text": "つ　ハイライト　(Fly High, Yeah！)" }
+            ],
+            "translation": "Bangkit di kali keempat atau kelima, itulah momen puncaknya (Terbang tinggi, yeah!)."
+        },
+        {
+            "segments": [
+                { "text": "いっそこの" },
+                { "text": "場", "ruby": "ば" },
+                { "text": "で" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "えたるぞ" }
+            ],
+            "translation": "Sekalian kusampaikan di sini juga!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Everybody Stand Up！　あげろ　" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "一番", "ruby": "いちばん" },
+                { "text": "の" },
+                { "text": "時間", "ruby": "じかん" },
+                { "text": "だ" }
+            ],
+            "translation": "Semua berdiri! Kobarkan semangat, ini momen terbaik hari ini."
+        },
+        {
+            "segments": [
+                { "text": "目", "ruby": "め" },
+                { "text": "にも" },
+                { "text": "止", "ruby": "と" },
+                { "text": "まらぬスピードハンター" }
+            ],
+            "translation": "Pemburu melesat begitu cepat sampai mata tak bisa menangkapnya."
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "もが" },
+                { "text": "皆", "ruby": "みな" },
+                { "text": "　" },
+                { "text": "虜", "ruby": "とりこ" },
+                { "text": "　" },
+                { "text": "看板", "ruby": "かんばん" },
+                { "text": "　Yeah！ (Come On！)" }
+            ],
+            "translation": "Semua terpikat oleh sang bintang utama. Yeah! (Ayo!)"
+        },
+        {
+            "segments": [
+                { "text": "Everybody Hands Up！　" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "たしたな　Hero's Come Back！！" }
+            ],
+            "translation": "Semua angkat tangan! Lama menunggu, ya? Sang pahlawan kembali!"
+        },
+        {
+            "segments": [
+                { "text": "頭上", "ruby": "ずじょう" },
+                { "text": "　" },
+                { "text": "数", "ruby": "かぞ" },
+                { "text": "え" },
+                { "text": "指", "ruby": "ゆび" },
+                { "text": "折", "ruby": "お" },
+                { "text": "る　Count Down" }
+            ],
+            "translation": "Angkat tangan ke atas dan hitung mundur dengan jari."
+        },
+        {
+            "segments": [
+                { "text": "いくぜ　3-2-1　Make Some Noise！" }
+            ],
+            "translation": "Ayo, 3-2-1, bikin heboh!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "多少", "ruby": "たしょう" },
+                { "text": "のリスクは" },
+                { "text": "覚悟", "ruby": "かくご" },
+                { "text": "でしょ" }
+            ],
+            "translation": "Sedikit risiko sudah siap kau hadapi, kan?"
+        },
+        {
+            "segments": [
+                { "text": "何回", "ruby": "なんかい" },
+                { "text": "転", "ruby": "ころ" },
+                { "text": "んだって" },
+                { "text": "起", "ruby": "た" },
+                { "text": "つ(Get It On)" }
+            ],
+            "translation": "Jatuh berapa kali pun, tetap bangkit (Ayo mulai)."
+        },
+        {
+            "segments": [
+                { "text": "なれ" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "いじゃないぜ　" },
+                { "text": "紙一重", "ruby": "かみひとえ" },
+                { "text": "のセッション" }
+            ],
+            "translation": "Kita main serius. Sesi ini ditentukan oleh selisih setipis kertas."
+        },
+        {
+            "segments": [
+                { "text": "入", "ruby": "い" },
+                { "text": "りくんだ" },
+                { "text": "感情", "ruby": "かんじょう" },
+                { "text": "　" },
+                { "text": "築", "ruby": "きず" },
+                { "text": "き" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "げた" },
+                { "text": "結晶", "ruby": "けっしょう" }
+            ],
+            "translation": "Emosi yang berkelindan, kristal yang telah kita bentuk."
+        },
+        {
+            "segments": [
+                { "text": "Made In　ヒューマンのドラマの" },
+                { "text": "延長", "ruby": "えんちょう" }
+            ],
+            "translation": "Kelanjutan drama buatan manusia."
+        },
+        {
+            "segments": [
+                { "text": "まるで" },
+                { "text": "燃", "ruby": "も" },
+                { "text": "え" },
+                { "text": "盛", "ruby": "さか" },
+                { "text": "る　" },
+                { "text": "吉原", "ruby": "よしわら" },
+                { "text": "の" },
+                { "text": "炎上", "ruby": "えんじょう" }
+            ],
+            "translation": "Bak kobaran api yang melalap Yoshiwara."
+        },
+        {
+            "segments": [
+                { "text": "エンドレス　" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "も" },
+                { "text": "転", "ruby": "ころ" },
+                { "text": "がる" },
+                { "text": "日常", "ruby": "にちじょう" }
+            ],
+            "translation": "Tiada habisnya, keseharian terus bergulir."
+        },
+        {
+            "segments": [
+                { "text": "笑", "ruby": "わら" },
+                { "text": "うほど　バカになれるって" },
+                { "text": "事", "ruby": "こと" }
+            ],
+            "translation": "Kita bisa jadi sekonyol itu sampai tertawa."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "劣勢", "ruby": "れっせい" },
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "く　" },
+                { "text": "向", "ruby": "む" },
+                { "text": "かい" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "にも" },
+                { "text": "負", "ruby": "ま" },
+                { "text": "けん" }
+            ],
+            "translation": "Meski terdesak, aku takkan kalah oleh angin yang berembus melawan."
+        },
+        {
+            "segments": [
+                { "text": "巻", "ruby": "ま" },
+                { "text": "き" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "む　" },
+                { "text": "何度", "ruby": "なんど" },
+                { "text": "も" },
+                { "text": "出", "ruby": "で" },
+                { "text": "くわしてきたぜ" }
+            ],
+            "translation": "Sudah berkali-kali aku menghadapi situasi yang menyeret kita masuk."
+        },
+        {
+            "segments": [
+                { "text": "幾度", "ruby": "いくど" },
+                { "text": "となく" },
+                { "text": "立", "ruby": "た" },
+                { "text": "つ　この" },
+                { "text": "場", "ruby": "ば" },
+                { "text": "のバトル" }
+            ],
+            "translation": "Berkali-kali aku berdiri di arena pertarungan ini."
+        },
+        {
+            "segments": [
+                { "text": "闘", "ruby": "たたか" },
+                { "text": "い" },
+                { "text": "方", "ruby": "かた" },
+                { "text": "なら　この" },
+                { "text": "身", "ruby": "み" },
+                { "text": "が" },
+                { "text": "悟", "ruby": "さと" },
+                { "text": "る" }
+            ],
+            "translation": "Tubuhku sendiri tahu cara bertarung."
+        },
+        {
+            "segments": [
+                { "text": "一夜", "ruby": "いちや" },
+                { "text": "二夜", "ruby": "にや" },
+                { "text": "の" },
+                { "text": "付", "ruby": "つ" },
+                { "text": "け" },
+                { "text": "焼", "ruby": "や" },
+                { "text": "き" },
+                { "text": "刃", "ruby": "ば" },
+                { "text": "じゃ" }
+            ],
+            "translation": "Kalau cuma bermodal persiapan satu atau dua malam,"
+        },
+        {
+            "segments": [
+                { "text": "守", "ruby": "まも" },
+                { "text": "るもんが" },
+                { "text": "違", "ruby": "ちが" },
+                { "text": "うな　" },
+                { "text": "白旗", "ruby": "しろはた" },
+                { "text": "を" },
+                { "text": "振", "ruby": "ふ" },
+                { "text": "りな" }
+            ],
+            "translation": "yang kita lindungi beda. Kibarkan saja bendera putihmu."
+        },
+        {
+            "segments": [
+                { "text": "陽", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "目", "ruby": "め" },
+                { "text": "　" },
+                { "text": "憧", "ruby": "あこが" },
+                { "text": "れる　" },
+                { "text": "日陰", "ruby": "ひかげ" },
+                { "text": "を" },
+                { "text": "知", "ruby": "し" },
+                { "text": "る" }
+            ],
+            "translation": "Mendambakan cahaya setelah mengenal hidup di bayang-bayang."
+        },
+        {
+            "segments": [
+                { "text": "言", "ruby": "い" },
+                { "text": "い" },
+                { "text": "訳", "ruby": "わけ" },
+                { "text": "は" },
+                { "text": "聞", "ruby": "き" },
+                { "text": "かん　それこそがReal" }
+            ],
+            "translation": "Aku tak mau dengar dalih. Inilah kenyataannya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ファイト　" },
+                { "text": "毎度", "ruby": "まいど" },
+                { "text": "　I'm Proud" }
+            ],
+            "translation": "Terus berjuang setiap saat. Aku bangga."
+        },
+        {
+            "segments": [
+                { "text": "何", "ruby": "なに" },
+                { "text": "から" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "までまだ" },
+                { "text": "失", "ruby": "うしな" },
+                { "text": "っちゃないぞ(と)" }
+            ],
+            "translation": "Aku belum kehilangan segalanya (begitu kataku)."
+        },
+        {
+            "segments": [
+                { "text": "YesかNoじゃ" },
+                { "text": "無", "ruby": "な" },
+                { "text": "い　いつかこう" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "う" }
+            ],
+            "translation": "Ini lebih dari soal ya atau tidak. Suatu hari kita akan tertawa seperti ini."
+        },
+        {
+            "segments": [
+                { "text": "はなからパッと" },
+                { "text": "決", "ruby": "き" },
+                { "text": "める　いくぜ" },
+                { "text": "相棒", "ruby": "あいぼう" }
+            ],
+            "translation": "Langsung putuskan dari awal. Ayo, sobat!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "沸", "ruby": "わ" },
+                { "text": "き" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "がる" },
+                { "text": "歓声", "ruby": "かんせい" },
+                { "text": "が" },
+                { "text": "勇気", "ruby": "ゆうき" },
+                { "text": "となる" }
+            ],
+            "translation": "Sorak yang membubung jadi keberanian kita."
+        },
+        {
+            "segments": [
+                { "text": "立", "ruby": "た" },
+                { "text": "ち" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "がれば　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "以上", "ruby": "いじょう" },
+                { "text": "苦", "ruby": "くる" },
+                { "text": "しみ" },
+                { "text": "伴", "ruby": "ともな" },
+                { "text": "う" }
+            ],
+            "translation": "Kalau bangkit, kita akan menghadapi lebih banyak kesulitan."
+        },
+        {
+            "segments": [
+                { "text": "それでも" },
+                { "text": "最後", "ruby": "さいご" },
+                { "text": "はきっと" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "う" }
+            ],
+            "translation": "Meski begitu, pada akhirnya kita pasti tertawa."
+        },
+        {
+            "segments": [
+                { "text": "すべてさらう　" },
+                { "text": "勝利", "ruby": "しょうり" },
+                { "text": "と" },
+                { "text": "歓声", "ruby": "かんせい" }
+            ],
+            "translation": "Kita raih semuanya, kemenangan dan sorak sorai."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Everybody Stand Up！　あげろ　" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "一番", "ruby": "いちばん" },
+                { "text": "の" },
+                { "text": "時間", "ruby": "じかん" },
+                { "text": "だ" }
+            ],
+            "translation": "Semua berdiri! Kobarkan semangat, ini momen terbaik hari ini."
+        },
+        {
+            "segments": [
+                { "text": "目", "ruby": "め" },
+                { "text": "にも" },
+                { "text": "止", "ruby": "と" },
+                { "text": "まらぬスピードハンター" }
+            ],
+            "translation": "Pemburu melesat begitu cepat sampai mata tak bisa menangkapnya."
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "もが" },
+                { "text": "皆", "ruby": "みな" },
+                { "text": "　" },
+                { "text": "虜", "ruby": "とりこ" },
+                { "text": "　" },
+                { "text": "看板", "ruby": "かんばん" },
+                { "text": "　Yeah！ (Come On！)" }
+            ],
+            "translation": "Semua terpikat oleh sang bintang utama. Yeah! (Ayo!)"
+        },
+        {
+            "segments": [
+                { "text": "Everybody Hands Up！　" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "たしたな　Hero's Come Back！！" }
+            ],
+            "translation": "Semua angkat tangan! Lama menunggu, ya? Sang pahlawan kembali!"
+        },
+        {
+            "segments": [
+                { "text": "頭上", "ruby": "ずじょう" },
+                { "text": "　" },
+                { "text": "数", "ruby": "かぞ" },
+                { "text": "え" },
+                { "text": "指", "ruby": "ゆび" },
+                { "text": "折", "ruby": "お" },
+                { "text": "る　Count Down" }
+            ],
+            "translation": "Angkat tangan ke atas dan hitung mundur dengan jari."
+        },
+        {
+            "segments": [
+                { "text": "いくぜ　3-2-1　Make Some Noise！" }
+            ],
+            "translation": "Ayo, 3-2-1, bikin heboh!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Everybody Stand Up！　あげろ　" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "一番", "ruby": "いちばん" },
+                { "text": "の" },
+                { "text": "時間", "ruby": "じかん" },
+                { "text": "だ" }
+            ],
+            "translation": "Semua berdiri! Kobarkan semangat, ini momen terbaik hari ini."
+        },
+        {
+            "segments": [
+                { "text": "目", "ruby": "め" },
+                { "text": "にも" },
+                { "text": "止", "ruby": "と" },
+                { "text": "まらぬスピードハンター" }
+            ],
+            "translation": "Pemburu melesat begitu cepat sampai mata tak bisa menangkapnya."
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "もが" },
+                { "text": "皆", "ruby": "みな" },
+                { "text": "　" },
+                { "text": "虜", "ruby": "とりこ" },
+                { "text": "　" },
+                { "text": "看板", "ruby": "かんばん" },
+                { "text": "　Yeah！ (Come On！)" }
+            ],
+            "translation": "Semua terpikat oleh sang bintang utama. Yeah! (Ayo!)"
+        },
+        {
+            "segments": [
+                { "text": "Everybody Hands Up！　" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "たしたな　Hero's Come Back！！" }
+            ],
+            "translation": "Semua angkat tangan! Lama menunggu, ya? Sang pahlawan kembali!"
+        },
+        {
+            "segments": [
+                { "text": "頭上", "ruby": "ずじょう" },
+                { "text": "　" },
+                { "text": "数", "ruby": "かぞ" },
+                { "text": "え" },
+                { "text": "指", "ruby": "ゆび" },
+                { "text": "折", "ruby": "お" },
+                { "text": "る　Count Down" }
+            ],
+            "translation": "Angkat tangan ke atas dan hitung mundur dengan jari."
+        },
+        {
+            "segments": [
+                { "text": "いくぜ　3-2-1　Make Some Noise！" }
+            ],
+            "translation": "Ayo, 3-2-1, bikin heboh!"
+        }
+    ]
+}

@@ -1,16 +1,16 @@
-# Data level JLPT
+# JLPT level data
 
-`jlpt.json` memuat perkiraan level kanji dan posisi kosakata serta pola tata bahasa yang terdeteksi pada tiap baris lirik. Penyelenggara JLPT tidak menerbitkan daftar resmi kanji, kosakata, atau pola tata bahasa per level untuk ujian saat ini. [FAQ resmi JLPT](https://www.jlpt.jp/e/faq/index.html)
+`jlpt.json` contains estimated kanji levels and the positions of detected vocabulary and grammar patterns on each lyric line. The JLPT organizers do not publish official lists of kanji, vocabulary, or grammar by level for the current exam. [Official JLPT FAQ](https://www.jlpt.jp/e/faq/index.html)
 
-Data diadaptasi dari OpenJLPT dan didistribusikan dengan lisensi CC BY-SA 4.0. OpenJLPT menggunakan daftar JLPT Jonathan Waller, JMdict dan KANJIDIC2 dari EDRDG, serta Tatoeba. Mode Kotoba mencocokkan bentuk kamus dan bacaan, termasuk variasi ejaan yang diperiksa di JMdict. Mode Bunpou mencocokkan sebagian pola OpenJLPT berdasarkan batas kata dan peran tata bahasanya. Teks tanpa kecocokan tampil dengan warna biasa. [Revisi OpenJLPT](https://github.com/evanclan/OpenJLPT/tree/0d1d3410bec90bd4098a7c72de820543cb4f707c) · [Atribusi sumber](https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/NOTICE.md) · [Lisensi CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+The data comes from OpenJLPT and is distributed under CC BY-SA 4.0. OpenJLPT draws on Jonathan Waller's JLPT lists, EDRDG's JMdict and KANJIDIC2, and Tatoeba. Kotoba mode matches dictionary forms and readings, including spelling variants checked against JMdict. Bunpou mode matches a subset of OpenJLPT grammar patterns using word boundaries and grammatical roles. Unmatched text uses the default color. [OpenJLPT revision](https://github.com/evanclan/OpenJLPT/tree/0d1d3410bec90bd4098a7c72de820543cb4f707c) · [Source attribution](https://github.com/evanclan/OpenJLPT/blob/0d1d3410bec90bd4098a7c72de820543cb4f707c/NOTICE.md) · [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/)
 
-## Memperbarui anotasi
+## Updating the annotations
 
-Jalankan dari folder utama proyek setelah menambah atau mengubah lirik. Script menggunakan Janome dan data JSON OpenJLPT dari revisi yang ditautkan di atas. Pembuatan data sudah diuji dengan Python 3.11. [Dokumentasi Janome](https://mocobeta.github.io/janome/en/)
+Run these commands from the project root after adding or editing lyrics. The script uses Janome and JSON data from the OpenJLPT revision linked above. Annotation generation was tested with Python 3.11. [Janome documentation](https://mocobeta.github.io/janome/en/)
 
 ```sh
 python -m pip install Janome==0.5.0
 python -B scripts/build_jlpt.py
 ```
 
-Untuk memakai salinan lokal sumber, jalankan `python -B scripts/build_jlpt.py --source-dir <folder>`. Folder sumber berisi varian `n1` sampai `n5` untuk masing-masing `kanji`, `vocab`, dan `grammar`, misalnya `grammar-n5.json`. Browser memuat hasil dari `data/jlpt.json`.
+To use a local copy of the source data, run `python -B scripts/build_jlpt.py --source-dir <folder>`. The source folder should contain JSON files for each of `kanji`, `vocab`, and `grammar` at levels `n1` through `n5`, for example `grammar-n5.json`. The browser loads the generated annotations from `data/jlpt.json`.

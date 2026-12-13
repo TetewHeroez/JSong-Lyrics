@@ -6,16 +6,16 @@
 
 :root {
     /* Background */
-    --bg-primary: #07070d;
-    --bg-secondary: #0e0e1a;
-    --bg-sidebar: rgba(10, 10, 22, 0.97);
-    --bg-card: rgba(18, 18, 38, 0.7);
+    --bg-primary: #101016;
+    --bg-secondary: #171720;
+    --bg-sidebar: #14141d;
+    --bg-card: #1a1a26;
     --bg-hover: rgba(139, 92, 246, 0.08);
     --bg-active: rgba(139, 92, 246, 0.14);
 
     /* Text */
     --text-primary: #e8e8f2;
-    --text-secondary: #8585a8;
+    --text-secondary: #a8a7ba;
     --text-muted: #50506e;
 
     /* Accents */
@@ -38,7 +38,7 @@
     --border-strong: rgba(139, 92, 246, 0.25);
 
     /* Layout */
-    --sidebar-w: 280px;
+    --sidebar-w: 236px;
     --topbar-h: 64px;
 
     /* Transitions */
@@ -66,7 +66,6 @@
 
 html {
     font-size: 16px;
-    scroll-behavior: smooth;
 }
 
 body {
@@ -131,18 +130,9 @@ body::before {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 20px 20px 16px;
+    gap: 12px;
+    padding: 22px 18px;
     border-bottom: 1px solid var(--border);
-}
-
-.logo {
-    font-size: 1.25rem;
-    font-weight: 700;
-    background: linear-gradient(135deg, var(--accent), var(--accent-pink));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    letter-spacing: -0.02em;
 }
 
 .sidebar-close {
@@ -162,71 +152,6 @@ body::before {
     color: var(--text-primary);
 }
 
-.song-list {
-    flex: 1;
-    overflow-y: auto;
-    padding: 8px;
-}
-
-.song-item {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 2px;
-    width: 100%;
-    padding: 12px 14px;
-    border: none;
-    background: transparent;
-    color: var(--text-primary);
-    border-radius: var(--r-md);
-    cursor: pointer;
-    text-align: left;
-    transition: all var(--t-fast);
-    font-family: inherit;
-    position: relative;
-}
-
-.song-item::before {
-    content: '';
-    position: absolute;
-    left: 0;
-    top: 50%;
-    transform: translateY(-50%) scaleY(0);
-    width: 3px;
-    height: 60%;
-    border-radius: var(--r-full);
-    background: linear-gradient(180deg, var(--accent), var(--accent-pink));
-    transition: transform var(--t-normal);
-}
-
-.song-item:hover {
-    background: var(--bg-hover);
-}
-
-.song-item.active {
-    background: var(--bg-active);
-}
-.song-item.active::before {
-    transform: translateY(-50%) scaleY(1);
-}
-
-.song-item-title {
-    font-family: 'Noto Sans JP', sans-serif;
-    font-weight: 500;
-    font-size: 0.9rem;
-    line-height: 1.4;
-}
-
-.song-item-artist {
-    font-size: 0.75rem;
-    color: var(--text-secondary);
-}
-
-.sidebar-footer {
-    padding: 12px;
-    border-top: 1px solid var(--border);
-}
-
 /* ========================================
    Main Content
    ======================================== */
@@ -242,24 +167,60 @@ body::before {
     z-index: 1;
 }
 
-.content-wrapper {
-    display: flex;
-    flex-direction: row;
-    width: 100%;
+.reader-view {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "heading" "player" "lyrics";
+    align-items: start;
+}
+
+.reader-heading {
+    grid-area: heading;
+    padding: 28px clamp(20px, 4vw, 46px) 12px;
+}
+
+@media (min-width: 1024px) {
+    .reader-view.with-player {
+        grid-template-columns: minmax(0, 1fr) clamp(300px, 27vw, 360px);
+        grid-template-rows: auto 1fr;
+        grid-template-areas: "heading player" "lyrics player";
+    }
+
+    .reader-view.with-player .spotify-embed-container {
+        position: sticky;
+        top: var(--topbar-h);
+        max-height: calc(100vh - var(--topbar-h));
+        overflow-y: auto;
+    }
 }
 
 .spotify-embed-container {
-    width: 350px;
-    padding: 32px 24px;
-    position: sticky;
-    top: var(--topbar-h);
-    height: calc(100vh - var(--topbar-h));
-    overflow-y: auto;
-    flex-shrink: 0;
+    grid-area: player;
+    min-width: 0;
+    padding: 20px clamp(20px, 3vw, 30px) 14px;
+}
+
+.spotify-embed-container iframe {
+    display: block;
+    border: 0;
+    border-radius: var(--r-md);
+}
+
+#youtube-iframe {
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+.player-link {
+    display: inline-block;
+    padding-block: 9px;
+    color: var(--furigana-color);
+    font-size: 0.85rem;
+    text-underline-offset: 4px;
 }
 
 .song-stats-container {
-    margin-top: 24px;
+    margin-top: 8px;
     background: var(--bg-card);
     border: 1px solid var(--border);
     border-radius: var(--r-md);
@@ -268,12 +229,10 @@ body::before {
     -webkit-backdrop-filter: blur(12px);
 }
 
-.song-stats-container h3 {
-    font-size: 0.9rem;
-    color: var(--text-secondary);
+.song-stats-container h2 {
+    font-size: 0.95rem;
+    color: var(--text-primary);
     margin-bottom: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
     font-weight: 600;
 }
 
@@ -322,7 +281,7 @@ body::before {
     gap: 16px;
     padding: 12px 24px;
     height: var(--topbar-h);
-    background: rgba(7, 7, 13, 0.85);
+    background: rgba(16, 16, 22, 0.92);
     backdrop-filter: blur(16px);
     -webkit-backdrop-filter: blur(16px);
     border-bottom: 1px solid var(--border);
@@ -346,27 +305,25 @@ body::before {
     border-color: var(--border-strong);
 }
 
-.song-info {
-    flex: 1;
-    min-width: 0;
-}
-
 .song-title {
-    font-family: 'Noto Sans JP', sans-serif;
-    font-size: 1.15rem;
+    font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    font-size: clamp(1.75rem, 4vw, 3rem);
     font-weight: 700;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    line-height: 1.3;
+    line-height: 1.12;
+    letter-spacing: -0.035em;
+    overflow-wrap: anywhere;
 }
 
 .song-artist {
-    font-size: 0.8rem;
+    margin-top: 9px;
+    font-size: 1rem;
     color: var(--text-secondary);
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+}
+
+.song-opening {
+    margin-bottom: 8px;
+    color: #f7ba88;
+    font-size: 0.85rem;
 }
 
 .controls {
@@ -375,6 +332,7 @@ body::before {
     gap: 8px;
     flex-shrink: 0;
     position: relative;
+    margin-left: auto;
 }
 
 .font-slider {
@@ -518,7 +476,7 @@ body::before {
    ======================================== */
 
 .lyrics-pane {
-    flex: 1;
+    grid-area: lyrics;
     min-width: 0;
     display: flex;
     flex-direction: column;
@@ -549,7 +507,7 @@ body::before {
 
 .lyrics-container {
     flex: 1;
-    padding: 32px 24px 80px;
+    padding: 12px clamp(20px, 4vw, 46px) 80px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -681,57 +639,54 @@ body::before {
    ======================================== */
 
 .translation {
+    display: grid;
+    grid-template-rows: 0fr;
     font-size: calc(1.25rem * var(--font-scale, 1));
     color: var(--translation-color);
     font-style: italic;
     line-height: 1.5;
-    max-height: 0;
     opacity: 0;
-    overflow: hidden;
-    transition: max-height var(--t-normal), opacity 0.2s ease, margin var(--t-normal);
+    visibility: hidden;
+    transition: grid-template-rows var(--t-normal), opacity 0.2s ease, margin-top var(--t-normal), visibility var(--t-normal);
     margin-top: 0;
     padding-left: 2px;
 }
 
+.translation > span {
+    min-height: 0;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+}
+
 .show-translation .translation {
-    max-height: 3em;
+    grid-template-rows: 1fr;
     opacity: 1;
+    visibility: visible;
     margin-top: 2px;
 }
 
-/* ========================================
-   Welcome Screen
-   ======================================== */
-
-.welcome-screen {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 80px 20px;
-    gap: 16px;
-    animation: fadeIn 0.6s ease;
-}
-
-.welcome-icon {
-    font-size: 4rem;
-    margin-bottom: 8px;
-    animation: float 3s ease-in-out infinite;
-}
-
-.welcome-screen h2 {
-    font-size: 1.5rem;
-    font-weight: 600;
-    background: linear-gradient(135deg, var(--accent), var(--accent-pink));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-}
-
-.welcome-screen p {
+.song-notice {
+    display: grid;
+    justify-items: start;
+    gap: 10px;
+    width: 100%;
+    max-width: 620px;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--r-md);
+    background: var(--bg-card);
     color: var(--text-secondary);
-    font-size: 0.95rem;
+}
+
+.song-notice h2 {
+    color: var(--text-primary);
+    font-size: 1.1rem;
+}
+
+.lyrics-link {
+    color: var(--furigana-color);
+    font-weight: 600;
+    text-underline-offset: 4px;
 }
 
 /* ========================================
@@ -741,11 +696,6 @@ body::before {
 @keyframes fadeIn {
     from { opacity: 0; transform: translateY(12px); }
     to { opacity: 1; transform: translateY(0); }
-}
-
-@keyframes float {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-10px); }
 }
 
 .lyrics-line {
@@ -807,10 +757,6 @@ body::before {
         padding: 10px 16px;
     }
 
-    .song-title {
-        font-size: 1rem;
-    }
-
     .btn-label {
         display: none;
     }
@@ -824,20 +770,8 @@ body::before {
         padding-inline: 16px;
     }
 
-    .lyrics-container {
-        padding: 20px 16px 60px;
-    }
-    
-    .content-wrapper {
-        flex-direction: column;
-    }
-    
-    .spotify-embed-container {
-        width: 100%;
-        position: static;
-        height: auto;
-        padding: 16px;
-        order: 2; /* Put Spotify under the lyrics */
+    #spotify-iframe {
+        height: 152px;
     }
 
     .japanese-line {
@@ -885,7 +819,7 @@ body::before {
 
 .spotify-profile {
     padding: 16px 20px;
-    border-bottom: 1px solid var(--border);
+    border-top: 1px solid var(--border);
     display: flex;
     justify-content: center;
 }
@@ -959,11 +893,13 @@ body::before {
     width: 300px;
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
     z-index: 1000;
+    visibility: hidden;
     transform: translateY(150%);
     transition: transform var(--t-normal) cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
 .spotify-widget.show {
+    visibility: visible;
     transform: translateY(0);
 }
 

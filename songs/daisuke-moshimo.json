@@ -1,0 +1,370 @@
+{
+    "id": "naruto-shippuden-op-12",
+    "title": "Moshimo",
+    "artist": "Daisuke",
+    "lines": [
+        {
+            "segments": [
+                { "text": "いつまでも" },
+                { "text": "追", "ruby": "お" },
+                { "text": "いかけているあなたの" },
+                { "text": "残像", "ruby": "ざんぞう" },
+                { "text": "を" }
+            ],
+            "translation": "Aku terus mengejar bayangmu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "にみる" },
+                { "text": "横顔", "ruby": "よこがお" },
+                { "text": "はあの" },
+                { "text": "頃", "ruby": "ころ" },
+                { "text": "のままで" }
+            ],
+            "translation": "Dalam mimpi, raut wajahmu dari samping masih sama seperti dulu."
+        },
+        {
+            "segments": [
+                { "text": "背", "ruby": "せ" },
+                { "text": "の" },
+                { "text": "高", "ruby": "たか" },
+                { "text": "い" },
+                { "text": "草", "ruby": "くさ" },
+                { "text": "並", "ruby": "な" },
+                { "text": "みに" },
+                { "text": "走", "ruby": "はし" },
+                { "text": "り" },
+                { "text": "去", "ruby": "さ" },
+                { "text": "って" },
+                { "text": "消", "ruby": "き" },
+                { "text": "えた" }
+            ],
+            "translation": "Kau berlari menjauh ke deretan rumput tinggi, lalu menghilang."
+        },
+        {
+            "segments": [
+                { "text": "思", "ruby": "おも" },
+                { "text": "い" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "す" },
+                { "text": "記憶", "ruby": "きおく" },
+                { "text": "をかきわけ" },
+                { "text": "後", "ruby": "あと" },
+                { "text": "追", "ruby": "お" },
+                { "text": "うぼくは" }
+            ],
+            "translation": "Kusibak kenangan yang bermunculan sambil mengejarmu dari belakang."
+        },
+        {
+            "segments": [
+                { "text": "もどかしくも" },
+                { "text": "息", "ruby": "いき" },
+                { "text": "を" },
+                { "text": "切", "ruby": "き" },
+                { "text": "らして" },
+                { "text": "最後", "ruby": "さいご" },
+                { "text": "は" },
+                { "text": "届", "ruby": "とど" },
+                { "text": "かずに　" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "く" }
+            ],
+            "translation": "Gelisah, aku tersengal. Pada akhirnya kau tetap terlalu jauh untuk kuraih."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "何年", "ruby": "なんねん" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "のことでしょう　" },
+                { "text": "二度", "ruby": "にど" },
+                { "text": "と" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "れないあの" },
+                { "text": "場所", "ruby": "ばしょ" },
+                { "text": "に" }
+            ],
+            "translation": "Sudah berapa tahun sejak itu? Di tempat yang tak mungkin kudatangi lagi,"
+        },
+        {
+            "segments": [
+                { "text": "置", "ruby": "お" },
+                { "text": "いてきてしまったぼくの" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "さ" }
+            ],
+            "translation": "hatiku sudah telanjur tertinggal."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "もしも" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "ならば　" },
+                { "text": "取", "ruby": "と" },
+                { "text": "り" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "せないのなら" }
+            ],
+            "translation": "Kalau ini mimpi, kalau semuanya tak bisa kuraih kembali,"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "気持", "ruby": "きも" },
+                { "text": "ちはどうして" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "えればいいの？" }
+            ],
+            "translation": "bagaimana harus kusampaikan perasaan ini?"
+        },
+        {
+            "segments": [
+                { "text": "いまだに" },
+                { "text": "追", "ruby": "お" },
+                { "text": "いかけているあの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "残像", "ruby": "ざんぞう" },
+                { "text": "を" }
+            ],
+            "translation": "Sampai sekarang masih kukejar bayangan hari itu."
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみに" },
+                { "text": "明", "ruby": "あ" },
+                { "text": "け" },
+                { "text": "暮", "ruby": "く" },
+                { "text": "れながらも" },
+                { "text": "今", "ruby": "いま" }
+            ],
+            "translation": "Meski hari-hariku masih dipenuhi duka, kini"
+        },
+        {
+            "segments": [
+                { "text": "あなたなき" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "でぼくは" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きるよ" }
+            ],
+            "translation": "aku akan terus hidup di dunia tanpamu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "いつの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "かすべて" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れてしまうその" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "が" }
+            ],
+            "translation": "Kalau suatu hari tiba saat aku melupakan segalanya"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみも" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "い" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "せなくなるくらいなら　あぁ" }
+            ],
+            "translation": "sampai duka ini pun tak lagi kuingat, ah,"
+        },
+        {
+            "segments": [
+                { "text": "深", "ruby": "ふか" },
+                { "text": "い" },
+                { "text": "深", "ruby": "ふか" },
+                { "text": "い" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "の" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みも　" },
+                { "text": "癒", "ruby": "い" },
+                { "text": "えないままで" },
+                { "text": "残", "ruby": "のこ" },
+                { "text": "しておいて" }
+            ],
+            "translation": "biarkan nyeri yang begitu dalam di dada ini tetap tinggal tanpa sembuh."
+        },
+        {
+            "segments": [
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れちゃいけないぼくの" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "さ" }
+            ],
+            "translation": "Inilah hatiku yang tak boleh kulupakan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "もしも" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "でなら　あなたと" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "えるのなら" }
+            ],
+            "translation": "Kalau hanya dalam mimpi aku bisa bertemu denganmu,"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "気持", "ruby": "きも" },
+                { "text": "ちも" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れずにい" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けられるよ" }
+            ],
+            "translation": "aku bisa terus menyimpan perasaan ini tanpa melupakannya."
+        },
+        {
+            "segments": [
+                { "text": "いつまでも" },
+                { "text": "追", "ruby": "お" },
+                { "text": "いかけてるあの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "残像", "ruby": "ざんぞう" },
+                { "text": "を" }
+            ],
+            "translation": "Aku akan terus mengejar bayangan hari itu."
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみにあけくれながらも" },
+                { "text": "今", "ruby": "いま" }
+            ],
+            "translation": "Meski hari-hariku masih dipenuhi duka, kini"
+        },
+        {
+            "segments": [
+                { "text": "あなたなき" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "でぼくは" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きるよ" }
+            ],
+            "translation": "aku akan terus hidup di dunia tanpamu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "あなたがいなくなっても　" },
+                { "text": "廻", "ruby": "まわ" },
+                { "text": "り" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けてる" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "で" }
+            ],
+            "translation": "Meski kau telah tiada, dunia terus berputar."
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "記憶", "ruby": "きおく" },
+                { "text": "はまだ" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きている　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "の" },
+                { "text": "隣", "ruby": "となり" },
+                { "text": "で" }
+            ],
+            "translation": "Kenangan hari itu masih hidup, di sisiku."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "もしも" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "でまた　あなたに" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "えるのなら" }
+            ],
+            "translation": "Kalau dalam mimpi aku bisa bertemu denganmu lagi,"
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "横顔", "ruby": "よこがお" },
+                { "text": "　この" },
+                { "text": "目", "ruby": "め" },
+                { "text": "に" },
+                { "text": "焼", "ruby": "や" },
+                { "text": "き" },
+                { "text": "付", "ruby": "つ" },
+                { "text": "けておこう" }
+            ],
+            "translation": "akan kuukir selamanya raut wajahmu dari samping."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "もしも" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "でなら　あなたと" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "えるのなら" }
+            ],
+            "translation": "Kalau hanya dalam mimpi aku bisa bertemu denganmu,"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "気持", "ruby": "きも" },
+                { "text": "ちはきっと" },
+                { "text": "褪", "ruby": "あ" },
+                { "text": "せることもなく" }
+            ],
+            "translation": "perasaan ini pasti takkan pudar."
+        },
+        {
+            "segments": [
+                { "text": "いつかどこかでまた" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "う" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "が" },
+                { "text": "来", "ruby": "く" },
+                { "text": "るまで" }
+            ],
+            "translation": "Sampai suatu hari tiba saat kita bertemu lagi di suatu tempat,"
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみは" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "がりで" },
+                { "text": "抱", "ruby": "だ" },
+                { "text": "きしめて" }
+            ],
+            "translation": "akan kupeluk duka ini sambil berpura-pura tegar."
+        },
+        {
+            "segments": [
+                { "text": "あなたなき" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "でぼくは" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きるよ" }
+            ],
+            "translation": "aku akan terus hidup di dunia tanpamu."
+        }
+    ]
+}

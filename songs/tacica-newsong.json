@@ -1,0 +1,420 @@
+{
+    "id": "naruto-shippuden-op-10",
+    "title": "newsong",
+    "artist": "tacica",
+    "lines": [
+        {
+            "segments": [
+                { "text": "歪", "ruby": "いびつ" },
+                { "text": "なメロディーで" },
+                { "text": "出来", "ruby": "でき" },
+                { "text": "た" }
+            ],
+            "translation": "Terbentuk dari melodi yang tak beraturan,"
+        },
+        {
+            "segments": [
+                { "text": "愛", "ruby": "あい" },
+                { "text": "されるべき" },
+                { "text": "生", "ruby": "い" },
+                { "text": "き" },
+                { "text": "物", "ruby": "もの" },
+                { "text": "だ" }
+            ],
+            "translation": "kita adalah makhluk yang layak dicintai,"
+        },
+        {
+            "segments": [
+                { "text": "成果", "ruby": "せいか" },
+                { "text": "は" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "げられなくても" }
+            ],
+            "translation": "meski tak berhasil meraih hasil apa pun,"
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "が" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "っているから" }
+            ],
+            "translation": "karena hati kita tetap bernyanyi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "どれだけ" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "い" },
+                { "text": "雨", "ruby": "あめ" },
+                { "text": "越", "ruby": "こ" },
+                { "text": "えて" }
+            ],
+            "translation": "Seberapa deras hujan yang mesti kita lewati"
+        },
+        {
+            "segments": [
+                { "text": "愛", "ruby": "あい" },
+                { "text": "されるべき" },
+                { "text": "生", "ruby": "い" },
+                { "text": "き" },
+                { "text": "物", "ruby": "もの" },
+                { "text": "か?" }
+            ],
+            "translation": "agar kita layak dicintai?"
+        },
+        {
+            "segments": [
+                { "text": "約束", "ruby": "やくそく" },
+                { "text": "が" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "れなくても" }
+            ],
+            "translation": "Meski janji tak bisa kutepati,"
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "は" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "っているけど" }
+            ],
+            "translation": "hatiku tetap bernyanyi…"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "どのドア　ノックして" },
+                { "text": "開", "ruby": "あ" },
+                { "text": "けたらいい?" }
+            ],
+            "translation": "Pintu mana yang harus kuketuk dan kubuka?"
+        },
+        {
+            "segments": [
+                { "text": "開", "ruby": "あ" },
+                { "text": "けたらどこへ" },
+                { "text": "向", "ruby": "む" },
+                { "text": "かったらいい?" }
+            ],
+            "translation": "Begitu kubuka, ke mana aku harus pergi?"
+        },
+        {
+            "segments": [
+                { "text": "1人", "ruby": "ひとり" },
+                { "text": "じゃ" },
+                { "text": "帰", "ruby": "かえ" },
+                { "text": "れないから" }
+            ],
+            "translation": "Karena aku tak bisa pulang sendirian,"
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かを" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "っていただけ" }
+            ],
+            "translation": "aku cuma menunggu seseorang."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "キミが" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "　" },
+                { "text": "一番", "ruby": "いちばん" },
+                { "text": "　" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "いたい" },
+                { "text": "人", "ruby": "ひと" },
+                { "text": "は" },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "?" }
+            ],
+            "translation": "Siapa yang paling ingin kau temui sekarang?"
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "でだけ" },
+                { "text": "話", "ruby": "はな" },
+                { "text": "せる" },
+                { "text": "人", "ruby": "ひと" },
+                { "text": "の" },
+                { "text": "数", "ruby": "かず" },
+                { "text": "は" },
+                { "text": "増", "ruby": "ふ" },
+                { "text": "えていく" }
+            ],
+            "translation": "Makin banyak orang yang hanya bisa kuajak bicara dalam hati."
+        },
+        {
+            "segments": [
+                { "text": "だから" }
+            ],
+            "translation": "Makanya,"
+        },
+        {
+            "segments": [
+                { "text": "強", "ruby": "つよ" },
+                { "text": "くなりたかった　" },
+                { "text": "只", "ruby": "ただ" }
+            ],
+            "translation": "Aku cuma ingin jadi lebih kuat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ニュースが" },
+                { "text": "他人事", "ruby": "ひとごと" },
+                { "text": "の" },
+                { "text": "様", "ruby": "よう" },
+                { "text": "な" }
+            ],
+            "translation": "Berita itu terasa seperti urusan orang lain,"
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "が" },
+                { "text": "心配事", "ruby": "しんぱいごと" },
+                { "text": "だ" }
+            ],
+            "translation": "justru sikap itulah yang membuatku khawatir."
+        },
+        {
+            "segments": [
+                { "text": "全力", "ruby": "ぜんりょく" },
+                { "text": "を" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "えた" },
+                { "text": "人", "ruby": "ひと" },
+                { "text": "も" }
+            ],
+            "translation": "Orang yang dulu menertawakan usaha sepenuh tenaga"
+        },
+        {
+            "segments": [
+                { "text": "全力", "ruby": "ぜんりょく" },
+                { "text": "で" },
+                { "text": "泣", "ruby": "な" },
+                { "text": "いていたのに" }
+            ],
+            "translation": "ternyata juga pernah menangis sejadi-jadinya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "夜", "ruby": "よる" },
+                { "text": "が" },
+                { "text": "恐", "ruby": "こわ" },
+                { "text": "いなら" },
+                { "text": "泣", "ruby": "な" },
+                { "text": "いたらいい" }
+            ],
+            "translation": "Kalau malam terasa menakutkan, menangislah."
+        },
+        {
+            "segments": [
+                { "text": "朝", "ruby": "あさ" },
+                { "text": "を" },
+                { "text": "迎", "ruby": "むか" },
+                { "text": "えて" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "えたらいい" }
+            ],
+            "translation": "Semoga kau bisa tersenyum menyambut pagi."
+        },
+        {
+            "segments": [
+                { "text": "どれだけ" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "に" },
+                { "text": "疲", "ruby": "つか" },
+                { "text": "れても" }
+            ],
+            "translation": "Seberapa pun lelahnya kau hari ini,"
+        },
+        {
+            "segments": [
+                { "text": "まだ" },
+                { "text": "観", "ruby": "み" },
+                { "text": "ぬ" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "は" },
+                { "text": "美", "ruby": "うつく" },
+                { "text": "しいんだ" }
+            ],
+            "translation": "hari ini yang belum kau lihat tetap indah."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "太陽", "ruby": "たいよう" },
+                { "text": "を" },
+                { "text": "疑", "ruby": "うたが" },
+                { "text": "っていて" }
+            ],
+            "translation": "Aku meragukan matahari,"
+        },
+        {
+            "segments": [
+                { "text": "月", "ruby": "つき" },
+                { "text": "より" },
+                { "text": "少", "ruby": "すこ" },
+                { "text": "し" },
+                { "text": "翳", "ruby": "かげ" },
+                { "text": "って" }
+            ],
+            "translation": "lalu meredup, sedikit lebih gelap dari bulan."
+        },
+        {
+            "segments": [
+                { "text": "嘘", "ruby": "うそ" },
+                { "text": "吐", "ruby": "つ" },
+                { "text": "かれて　" },
+                { "text": "怪我", "ruby": "けが" },
+                { "text": "もしたけど" }
+            ],
+            "translation": "Aku pernah dibohongi dan terluka, tapi…"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "太陽", "ruby": "たいよう" },
+                { "text": "を" },
+                { "text": "疑", "ruby": "うたが" },
+                { "text": "っていて" }
+            ],
+            "translation": "Aku meragukan matahari,"
+        },
+        {
+            "segments": [
+                { "text": "月", "ruby": "つき" },
+                { "text": "より" },
+                { "text": "少", "ruby": "すこ" },
+                { "text": "し" },
+                { "text": "翳", "ruby": "かげ" },
+                { "text": "って" }
+            ],
+            "translation": "lalu meredup, sedikit lebih gelap dari bulan."
+        },
+        {
+            "segments": [
+                { "text": "嘘", "ruby": "うそ" },
+                { "text": "を" },
+                { "text": "吐", "ruby": "つ" },
+                { "text": "いて　" },
+                { "text": "怪我", "ruby": "けが" },
+                { "text": "もさせただろう?" }
+            ],
+            "translation": "Aku juga pernah berbohong dan melukai orang lain, kan?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "が" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "　" },
+                { "text": "一番", "ruby": "いちばん" },
+                { "text": "　" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "いたい" },
+                { "text": "人", "ruby": "ひと" },
+                { "text": "は" },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "?" }
+            ],
+            "translation": "Siapa yang paling ingin kutemui sekarang?"
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "でだけ" },
+                { "text": "話", "ruby": "はな" },
+                { "text": "せる" },
+                { "text": "人", "ruby": "ひと" },
+                { "text": "よ" }
+            ],
+            "translation": "Wahai kalian yang hanya bisa kuajak bicara di dalam hati,"
+        },
+        {
+            "segments": [
+                { "text": "数", "ruby": "かず" },
+                { "text": "が" },
+                { "text": "増", "ruby": "ふ" },
+                { "text": "えていくのなら" }
+            ],
+            "translation": "kalau jumlah kalian terus bertambah,"
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きれない?" }
+            ],
+            "translation": "apa aku tak sanggup hidup?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "僕等", "ruby": "ぼくら" },
+                { "text": "　まだ" },
+                { "text": "読", "ruby": "よ" },
+                { "text": "み" },
+                { "text": "足", "ruby": "た" },
+                { "text": "りない" },
+                { "text": "物語", "ruby": "ものがたり" }
+            ],
+            "translation": "Kita masih ingin membaca lebih banyak dari kisah ini."
+        },
+        {
+            "segments": [
+                { "text": "無理矢理", "ruby": "むりやり" },
+                { "text": "　" },
+                { "text": "終", "ruby": "お" },
+                { "text": "われない" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "分", "ruby": "わ" },
+                { "text": "かってて" }
+            ],
+            "translation": "Kita tahu kisah ini tak bisa dipaksa berakhir."
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "も" },
+                { "text": "皆", "ruby": "みな" },
+                { "text": "　" },
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "のまま" }
+            ],
+            "translation": "Sebab semua orang, dengan tetap menjadi diri sendiri,"
+        },
+        {
+            "segments": [
+                { "text": "強", "ruby": "つよ" },
+                { "text": "くなりたかったから" }
+            ],
+            "translation": "ingin menjadi kuat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "強", "ruby": "つよ" },
+                { "text": "くなりたかった　" },
+                { "text": "只", "ruby": "ただ" }
+            ],
+            "translation": "Aku cuma ingin jadi lebih kuat."
+        }
+    ]
+}

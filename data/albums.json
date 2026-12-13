@@ -1,0 +1,22 @@
+[
+    {
+        "id": "alia",
+        "title": "AliA",
+        "cover": "assets/covers/alia-logo.jpg"
+    },
+    {
+        "id": "other",
+        "title": "Other",
+        "cover": [
+            "assets/covers/spica.jpg",
+            "assets/covers/mela.jpg",
+            "assets/covers/hana-no-tou.jpg",
+            "assets/covers/tada-kimi-ni-hare.jpg"
+        ]
+    },
+    {
+        "id": "naruto-op",
+        "title": "Naruto OP",
+        "cover": "assets/covers/naruto-2002.webp"
+    }
+]

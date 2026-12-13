@@ -1,0 +1,351 @@
+{
+    "id": "naruto-op-08",
+    "title": "Re:member",
+    "artist": "FLOW",
+    "lines": [
+        {
+            "segments": [
+                { "text": "掻", "ruby": "か" },
+                { "text": "き" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "らせ" },
+                { "text": "存在", "ruby": "そんざい" },
+                { "text": "を　ここにいると…" }
+            ],
+            "translation": "Gaungkan keberadaanmu, serukan bahwa kau ada di sini…"
+        },
+        {
+            "segments": [
+                { "text": "新", "ruby": "あら" },
+                { "text": "たな" },
+                { "text": "旅", "ruby": "たび" },
+                { "text": "が" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "始", "ruby": "はじ" },
+                { "text": "まる" }
+            ],
+            "translation": "Perjalanan baru dimulai sekarang."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "変", "ruby": "か" },
+                { "text": "わり" },
+                { "text": "行", "ruby": "ゆ" },
+                { "text": "く" },
+                { "text": "季節", "ruby": "きせつ" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "を　" },
+                { "text": "生", "ruby": "い" },
+                { "text": "き" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "く" },
+                { "text": "度", "ruby": "たび" },
+                { "text": "に" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "ら" }
+            ],
+            "translation": "Setiap kali bertahan melewati musim yang berganti,"
+        },
+        {
+            "segments": [
+                { "text": "知恵", "ruby": "ちえ" },
+                { "text": "と" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "さを" },
+                { "text": "手", "ruby": "て" },
+                { "text": "に" },
+                { "text": "入", "ruby": "い" },
+                { "text": "れたけど" }
+            ],
+            "translation": "kita memperoleh pengetahuan dan kekuatan, tapi…"
+        },
+        {
+            "segments": [
+                { "text": "(just looks like a survival game)" }
+            ],
+            "translation": "(Rasanya seperti permainan bertahan hidup.)"
+        },
+        {
+            "segments": [
+                { "text": "流", "ruby": "なが" },
+                { "text": "れてく" },
+                { "text": "時間", "ruby": "じかん" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "に　" },
+                { "text": "置", "ruby": "お" },
+                { "text": "き" },
+                { "text": "去", "ruby": "ざ" },
+                { "text": "りにした" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "いを" }
+            ],
+            "translation": "Di antara waktu yang terus berlalu, ada perasaan yang kita tinggalkan."
+        },
+        {
+            "segments": [
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れた" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "すら" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れていた" }
+            ],
+            "translation": "Kita bahkan lupa bahwa pernah melupakannya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "崩", "ruby": "くず" },
+                { "text": "れかけた" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "　" },
+                { "text": "孤独", "ruby": "こどく" },
+                { "text": "を" },
+                { "text": "知", "ruby": "し" },
+                { "text": "って　" },
+                { "text": "出", "ruby": "で" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "えた" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "ら" },
+                { "text": "一人", "ruby": "ひとり" },
+                { "text": "じゃない" }
+            ],
+            "translation": "Saat nyaris runtuh, kita mengenal sepi. Kita bertemu, dan kini tak lagi sendirian."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "曝", "ruby": "さら" },
+                { "text": "け" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "せ" },
+                { "text": "感情", "ruby": "かんじょう" },
+                { "text": "を　" },
+                { "text": "万丈", "ruby": "ばんじょう" },
+                { "text": "の" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "いを" }
+            ],
+            "translation": "Luapkan emosimu, perasaan yang membuncah itu."
+        },
+        {
+            "segments": [
+                { "text": "涙目", "ruby": "なみだめ" },
+                { "text": "が" },
+                { "text": "運命", "ruby": "うんめい" },
+                { "text": "を" },
+                { "text": "変", "ruby": "か" },
+                { "text": "えて" },
+                { "text": "行", "ruby": "ゆ" },
+                { "text": "く" }
+            ],
+            "translation": "Mata berkaca-kaca itu akan mengubah takdir."
+        },
+        {
+            "segments": [
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "に" },
+                { "text": "打", "ruby": "う" },
+                { "text": "ち" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "らせ" },
+                { "text": "鼓動", "ruby": "こどう" },
+                { "text": "を　きっと" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "えるよ" }
+            ],
+            "translation": "Gaungkan degup jantungmu di tengah gelap. Kita pasti bertemu,"
+        },
+        {
+            "segments": [
+                { "text": "同", "ruby": "おな" },
+                { "text": "じ" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みの" },
+                { "text": "旗", "ruby": "はた" },
+                { "text": "の" },
+                { "text": "下", "ruby": "もと" },
+                { "text": "で" }
+            ],
+            "translation": "di bawah panji luka yang sama."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "移", "ruby": "うつ" },
+                { "text": "り" },
+                { "text": "行", "ruby": "ゆ" },
+                { "text": "く" },
+                { "text": "記憶", "ruby": "きおく" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "で　" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わらない" },
+                { "text": "大切", "ruby": "たいせつ" },
+                { "text": "な" },
+                { "text": "物", "ruby": "もの" },
+                { "text": "を" }
+            ],
+            "translation": "Di antara kenangan yang berubah, ada sesuatu yang berharga dan tetap sama."
+        },
+        {
+            "segments": [
+                { "text": "見", "ruby": "み" },
+                { "text": "つけ" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "そうとして" },
+                { "text": "彷徨", "ruby": "さまよ" },
+                { "text": "っていた" }
+            ],
+            "translation": "Aku mengembara, mencoba menemukannya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "忘却", "ruby": "ぼうきゃく" },
+                { "text": "の" },
+                { "text": "果", "ruby": "は" },
+                { "text": "てで　" },
+                { "text": "出", "ruby": "で" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "えたのは　" },
+                { "text": "僅", "ruby": "わず" },
+                { "text": "かでも" },
+                { "text": "確", "ruby": "たし" },
+                { "text": "かな" },
+                { "text": "温", "ruby": "ぬく" },
+                { "text": "もり" }
+            ],
+            "translation": "Di balik semua yang terlupakan, kutemukan kehangatan yang samar, tapi nyata."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "曝", "ruby": "さら" },
+                { "text": "け" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "せ" },
+                { "text": "感情", "ruby": "かんじょう" },
+                { "text": "を　" },
+                { "text": "万丈", "ruby": "ばんじょう" },
+                { "text": "の" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "いを" }
+            ],
+            "translation": "Luapkan emosimu, perasaan yang membuncah itu."
+        },
+        {
+            "segments": [
+                { "text": "涙目", "ruby": "なみだめ" },
+                { "text": "が" },
+                { "text": "運命", "ruby": "うんめい" },
+                { "text": "を" },
+                { "text": "変", "ruby": "か" },
+                { "text": "えて" },
+                { "text": "行", "ruby": "ゆ" },
+                { "text": "く" }
+            ],
+            "translation": "Mata berkaca-kaca itu akan mengubah takdir."
+        },
+        {
+            "segments": [
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "に" },
+                { "text": "打", "ruby": "う" },
+                { "text": "ち" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "らせ" },
+                { "text": "鼓動", "ruby": "こどう" },
+                { "text": "を　きっと" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "えるよ" }
+            ],
+            "translation": "Gaungkan degup jantungmu di tengah gelap. Kita pasti bertemu,"
+        },
+        {
+            "segments": [
+                { "text": "同", "ruby": "おな" },
+                { "text": "じ" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みの" },
+                { "text": "旗", "ruby": "はた" },
+                { "text": "の" },
+                { "text": "下", "ruby": "もと" },
+                { "text": "で" }
+            ],
+            "translation": "di bawah panji luka yang sama."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "曝", "ruby": "さら" },
+                { "text": "け" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "せ" },
+                { "text": "感情", "ruby": "かんじょう" },
+                { "text": "を　" },
+                { "text": "万丈", "ruby": "ばんじょう" },
+                { "text": "の" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "いを" }
+            ],
+            "translation": "Luapkan emosimu, perasaan yang membuncah itu."
+        },
+        {
+            "segments": [
+                { "text": "涙目", "ruby": "なみだめ" },
+                { "text": "が" },
+                { "text": "運命", "ruby": "うんめい" },
+                { "text": "を" },
+                { "text": "変", "ruby": "か" },
+                { "text": "えて" },
+                { "text": "行", "ruby": "ゆ" },
+                { "text": "く" }
+            ],
+            "translation": "Mata berkaca-kaca itu akan mengubah takdir."
+        },
+        {
+            "segments": [
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "に" },
+                { "text": "打", "ruby": "う" },
+                { "text": "ち" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "らせ" },
+                { "text": "鼓動", "ruby": "こどう" },
+                { "text": "を　きっと" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "えるよ" }
+            ],
+            "translation": "Gaungkan degup jantungmu di tengah gelap. Kita pasti bertemu,"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "掻", "ruby": "か" },
+                { "text": "き" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "らせ" },
+                { "text": "存在", "ruby": "そんざい" },
+                { "text": "を　ここにいると…" }
+            ],
+            "translation": "Gaungkan keberadaanmu, serukan bahwa kau ada di sini…"
+        },
+        {
+            "segments": [
+                { "text": "響", "ruby": "ひび" },
+                { "text": "けあの" },
+                { "text": "暁", "ruby": "あかつき" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "に" }
+            ],
+            "translation": "Bergemalah hingga ke langit fajar itu."
+        }
+    ]
+}

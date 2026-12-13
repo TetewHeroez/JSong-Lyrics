@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
     <title>JSong Lyrics — Japanese Lyrics Reader</title>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="library.css">
 </head>
 <body>
 
@@ -16,53 +17,83 @@
     <!-- Sidebar -->
     <aside id="sidebar" class="sidebar">
         <div class="sidebar-header">
-            <h2 class="logo">🎵 JSong</h2>
+            <a class="logo" href="#albums"><span class="logo-note" aria-hidden="true">♪</span> JSong Lyrics</a>
             <button id="sidebar-close" class="sidebar-close" aria-label="Tutup sidebar">✕</button>
         </div>
         
-        <!-- Spotify Profile Area -->
-        <div class="spotify-profile" id="spotify-profile">
-            <div id="spotify-user" class="spotify-user" style="display: none;">
+        <nav class="album-nav" aria-label="Koleksi album">
+            <a id="library-link" class="library-link" href="#albums"><span class="library-icon" aria-hidden="true"></span>Koleksi album</a>
+            <ul id="album-shortcuts" class="album-shortcuts"></ul>
+        </nav>
+
+        <div class="spotify-profile" id="spotify-profile" hidden>
+            <div class="spotify-user">
                 <img id="spotify-avatar" src="" alt="Profile">
                 <span id="spotify-name">Memuat profil...</span>
             </div>
-        </div>
-
-        <div class="song-list" id="song-list">
-            <!-- Populated by JS -->
         </div>
     </aside>
 
     <!-- Main Content -->
     <main class="main-content">
-        <header class="top-bar">
-            <button id="menu-btn" class="menu-btn" aria-label="Buka sidebar">☰</button>
-            <div class="song-info">
-                <h1 id="song-title" class="song-title">Pilih lagu</h1>
-                <p id="song-artist" class="song-artist"></p>
-            </div>
-            <div class="controls">
-                <input type="range" id="font-size-slider" class="font-slider" min="0.5" max="2" step="0.1" value="1" title="Atur ukuran lirik">
-                <button id="toggle-furigana" class="btn btn-control" title="Toggle semua furigana">
-                    <span class="btn-icon">振</span>
+        <header id="top-bar" class="top-bar" data-view="library">
+            <button id="menu-btn" class="menu-btn" type="button" aria-label="Buka koleksi album" aria-controls="sidebar" aria-expanded="false">☰</button>
+            <span id="mobile-brand" class="mobile-brand">JSong Lyrics</span>
+            <a id="back-link" class="back-link" href="#albums" hidden></a>
+            <div id="lyrics-controls" class="controls" hidden>
+                <input type="range" id="font-size-slider" class="font-slider" min="0.5" max="2" step="0.1" value="1" aria-label="Ukuran teks lirik" title="Atur ukuran lirik">
+                <button id="toggle-furigana" class="btn btn-control" type="button" aria-pressed="false" title="Tampilkan atau sembunyikan semua furigana">
+                    <span class="btn-icon" aria-hidden="true">振</span>
                     <span class="btn-label">Furigana</span>
                 </button>
                 <button type="button" id="jlpt-button" class="btn btn-control" aria-controls="jlpt-menu" aria-expanded="false">JLPT</button>
-                <div id="jlpt-menu" class="jlpt-menu" role="group" aria-label="Warna JLPT" lang="id" hidden>
+                <div id="jlpt-menu" class="jlpt-menu" role="group" aria-label="Warna JLPT" hidden>
                     <button type="button" class="btn jlpt-option" data-jlpt-choice="kanji" aria-pressed="false">Kanji</button>
                     <button type="button" class="btn jlpt-option" data-jlpt-choice="word" aria-pressed="false">Kotoba</button>
                     <button type="button" class="btn jlpt-option" data-jlpt-choice="grammar" aria-pressed="false">Bunpou</button>
                 </div>
-                <button id="toggle-translation" class="btn btn-control" title="Toggle terjemahan">
-                    <span class="btn-icon">訳</span>
+                <button id="toggle-translation" class="btn btn-control" type="button" aria-pressed="false" title="Tampilkan atau sembunyikan terjemahan">
+                    <span class="btn-icon" aria-hidden="true">訳</span>
                     <span class="btn-label">Terjemahan</span>
                 </button>
             </div>
         </header>
 
-        <div class="content-wrapper">
+        <section id="library-view" class="browse-view" aria-labelledby="library-title">
+            <header class="library-heading">
+                <h1 id="library-title" tabindex="-1">Koleksi album</h1>
+                <p id="library-count" role="status">Memuat koleksi…</p>
+            </header>
+            <ul id="album-grid" class="album-grid"></ul>
+        </section>
+
+        <section id="album-view" class="browse-view" aria-labelledby="album-title" hidden>
+            <header id="album-hero" class="album-hero">
+                <div id="album-cover"></div>
+                <div class="album-heading">
+                    <h1 id="album-title" tabindex="-1"></h1>
+                    <p id="album-count"></p>
+                </div>
+            </header>
+            <div class="track-toolbar">
+                <h2>Daftar lagu</h2>
+                <label class="track-search">
+                    <span class="search-icon" aria-hidden="true"></span>
+                    <input id="track-search" type="search" placeholder="Cari lagu atau artis" aria-label="Cari lagu atau artis" autocomplete="off">
+                </label>
+            </div>
+            <div id="album-tracks"></div>
+            <p id="track-status" class="track-status" role="status" hidden></p>
+        </section>
+
+        <section id="song-view" class="reader-view" aria-labelledby="song-title" hidden>
+            <header class="reader-heading">
+                <p id="song-opening" class="song-opening" hidden></p>
+                <h1 id="song-title" class="song-title" tabindex="-1"></h1>
+                <p id="song-artist" class="song-artist"></p>
+            </header>
             <div class="lyrics-pane">
-                <div id="jlpt-legend" class="jlpt-legend" lang="id" hidden>
+                <div id="jlpt-legend" class="jlpt-legend" hidden>
                     <span>Perkiraan level JLPT</span>
                     <span data-level="N5">N5</span>
                     <span data-level="N4">N4</span>
@@ -70,28 +101,20 @@
                     <span data-level="N2">N2</span>
                     <span data-level="N1">N1</span>
                 </div>
-                <p id="jlpt-status" class="jlpt-status" role="status" lang="id"></p>
-                <div class="lyrics-container" id="lyrics-container" data-jlpt-mode="off">
-                    <div class="welcome-screen" id="welcome-screen">
-                        <div class="welcome-icon">🎶</div>
-                        <h2>Selamat datang di JSong Lyrics</h2>
-                        <p>Pilih lagu dari sidebar untuk mulai membaca.<br>Klik kanji untuk melihat furigana, atau gunakan tombol di atas.</p>
-                    </div>
-                </div>
+                <p id="jlpt-status" class="jlpt-status" role="status"></p>
+                <div class="lyrics-container" id="lyrics-container" data-jlpt-mode="off"></div>
             </div>
             
-            <div class="spotify-embed-container" id="spotify-embed-container" style="display: none;">
-                <iframe id="spotify-iframe" src="" width="100%" height="352" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="display:none;"></iframe>
-                <iframe id="youtube-iframe" src="" width="100%" height="352" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="lazy" style="display:none; border-radius: 12px;"></iframe>
-                
-                <div id="song-stats-container" class="song-stats-container">
-                    <h3 id="song-stats-title">Track Info</h3>
-                    <div id="song-stats-list" class="song-stats-list">
-                        <!-- Populated by JS -->
-                    </div>
+            <div id="spotify-embed-container" class="spotify-embed-container" hidden>
+                <iframe id="spotify-iframe" title="Pemutar Spotify" width="100%" height="352" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" hidden></iframe>
+                <iframe id="youtube-iframe" title="Pemutar YouTube" width="100%" height="352" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy" hidden></iframe>
+                <a id="player-link" class="player-link" target="_blank" rel="noopener noreferrer" hidden></a>
+                <div id="song-stats-container" class="song-stats-container" hidden>
+                    <h2>Info lagu</h2>
+                    <dl id="song-stats-list" class="song-stats-list"></dl>
                 </div>
             </div>
-        </div>
+        </section>
     </main>
 
 

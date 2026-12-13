@@ -1,0 +1,316 @@
+{
+    "id": "naruto-shippuden-op-04",
+    "title": "CLOSER",
+    "artist": "Joe Inoue",
+    "lines": [
+        {
+            "segments": [
+                { "text": "身近", "ruby": "みぢか" },
+                { "text": "にある" },
+                { "text": "物", "ruby": "もの" }
+            ],
+            "translation": "Hal-hal di sekitar kita,"
+        },
+        {
+            "segments": [
+                { "text": "常", "ruby": "つね" },
+                { "text": "に" },
+                { "text": "気", "ruby": "き" },
+                { "text": "を" },
+                { "text": "付", "ruby": "つ" },
+                { "text": "けていないと" }
+            ],
+            "translation": "kalau tak terus kita perhatikan,"
+        },
+        {
+            "segments": [
+                { "text": "余", "ruby": "あま" },
+                { "text": "りに" },
+                { "text": "近", "ruby": "ちか" },
+                { "text": "すぎて" }
+            ],
+            "translation": "saking dekatnya,"
+        },
+        {
+            "segments": [
+                { "text": "見失", "ruby": "みうしな" },
+                { "text": "ってしまいそう" }
+            ],
+            "translation": "bisa luput dari pandangan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "あなたが" },
+                { "text": "最近", "ruby": "さいきん" },
+                { "text": "体験", "ruby": "たいけん" },
+                { "text": "した" }
+            ],
+            "translation": "Belakangan ini,"
+        },
+        {
+            "segments": [
+                { "text": "幸", "ruby": "しあわ" },
+                { "text": "せは" },
+                { "text": "一体", "ruby": "いったい" },
+                { "text": "何", "ruby": "なん" },
+                { "text": "ですか？" }
+            ],
+            "translation": "kebahagiaan apa yang sebenarnya kau rasakan?"
+        },
+        {
+            "segments": [
+                { "text": "恵", "ruby": "めぐ" },
+                { "text": "まれすぎていて" }
+            ],
+            "translation": "Saking berlimpahnya berkah yang kau terima,"
+        },
+        {
+            "segments": [
+                { "text": "思", "ruby": "おも" },
+                { "text": "い" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "せないかも！" }
+            ],
+            "translation": "mungkin kau malah tak ingat!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "今", "ruby": "いま" },
+                { "text": "ここにいる" },
+                { "text": "事", "ruby": "こと" }
+            ],
+            "translation": "Berada di sini sekarang,"
+        },
+        {
+            "segments": [
+                { "text": "息", "ruby": "いき" },
+                { "text": "をしている" },
+                { "text": "事", "ruby": "こと" }
+            ],
+            "translation": "masih bisa bernapas,"
+        },
+        {
+            "segments": [
+                { "text": "ただそれだけの" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "が" }
+            ],
+            "translation": "hal sesederhana itu pun"
+        },
+        {
+            "segments": [
+                { "text": "奇跡", "ruby": "きせき" },
+                { "text": "だと" },
+                { "text": "気付", "ruby": "きづ" },
+                { "text": "く" }
+            ],
+            "translation": "baru kusadari sebagai keajaiban."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "身近", "ruby": "みぢか" },
+                { "text": "にある" },
+                { "text": "物", "ruby": "もの" }
+            ],
+            "translation": "Hal-hal di sekitar kita,"
+        },
+        {
+            "segments": [
+                { "text": "常", "ruby": "つね" },
+                { "text": "に" },
+                { "text": "気", "ruby": "き" },
+                { "text": "を" },
+                { "text": "付", "ruby": "つ" },
+                { "text": "けていないと" }
+            ],
+            "translation": "kalau tak terus kita perhatikan,"
+        },
+        {
+            "segments": [
+                { "text": "余", "ruby": "あま" },
+                { "text": "りに" },
+                { "text": "近", "ruby": "ちか" },
+                { "text": "すぎて" }
+            ],
+            "translation": "saking dekatnya,"
+        },
+        {
+            "segments": [
+                { "text": "見失", "ruby": "みうしな" },
+                { "text": "ってしまいそう" }
+            ],
+            "translation": "bisa luput dari pandangan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "You know the closer you get to something" }
+            ],
+            "translation": "Kau tahu, makin dekat kau pada sesuatu,"
+        },
+        {
+            "segments": [
+                { "text": "The tougher it is to see it" }
+            ],
+            "translation": "makin sulit untuk melihatnya."
+        },
+        {
+            "segments": [
+                { "text": "And I'll never take it for granted" }
+            ],
+            "translation": "Dan aku takkan pernah menganggapnya biasa saja."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Let's go" }
+            ],
+            "translation": "Ayo!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "人助", "ruby": "ひとだす" },
+                { "text": "けを" },
+                { "text": "偽善", "ruby": "ぎぜん" },
+                { "text": "と" }
+            ],
+            "translation": "Menolong sesama itu kemunafikan,"
+        },
+        {
+            "segments": [
+                { "text": "呼", "ruby": "よ" },
+                { "text": "ぶ" },
+                { "text": "奴等", "ruby": "やつら" },
+                { "text": "もいるけれど" }
+            ],
+            "translation": "begitu kata sebagian orang."
+        },
+        {
+            "segments": [
+                { "text": "信", "ruby": "しん" },
+                { "text": "じるのも" },
+                { "text": "疑", "ruby": "うたが" },
+                { "text": "うのも" }
+            ],
+            "translation": "Mau percaya atau meragukannya,"
+        },
+        {
+            "segments": [
+                { "text": "人", "ruby": "ひと" },
+                { "text": "それぞれだから" }
+            ],
+            "translation": "itu pilihan masing-masing."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "たとえ" },
+                { "text": "仮", "ruby": "かり" },
+                { "text": "にそれが" }
+            ],
+            "translation": "Sekalipun seandainya itu"
+        },
+        {
+            "segments": [
+                { "text": "偽善", "ruby": "ぎぜん" },
+                { "text": "であったとしても" }
+            ],
+            "translation": "memang cuma kemunafikan,"
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かを" },
+                { "text": "救", "ruby": "すく" },
+                { "text": "えたなら" }
+            ],
+            "translation": "bila seseorang bisa terselamatkan,"
+        },
+        {
+            "segments": [
+                { "text": "そりゃむしろ" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "よりもリアル" }
+            ],
+            "translation": "justru itulah yang paling nyata."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "追", "ruby": "お" },
+                { "text": "い" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けてきた" },
+                { "text": "夢", "ruby": "ゆめ" }
+            ],
+            "translation": "Untuk mimpi yang selama ini terus kau kejar,"
+        },
+        {
+            "segments": [
+                { "text": "あきらめずに" },
+                { "text": "進", "ruby": "すす" },
+                { "text": "めよなんて" }
+            ],
+            "translation": "“Jangan menyerah, teruslah melangkah.”"
+        },
+        {
+            "segments": [
+                { "text": "キレイ" },
+                { "text": "事", "ruby": "ごと" },
+                { "text": "を" },
+                { "text": "言", "ruby": "い" },
+                { "text": "えるほど" }
+            ],
+            "translation": "Belum cukup pantas aku mengucapkan kata-kata manis itu."
+        },
+        {
+            "segments": [
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "出来", "ruby": "でき" },
+                { "text": "ちゃいないけど" }
+            ],
+            "translation": "Aku sendiri belum berhasil berbuat apa-apa."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "一握", "ruby": "ひとにぎ" },
+                { "text": "りの" },
+                { "text": "勇気", "ruby": "ゆうき" },
+                { "text": "を" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "に" }
+            ],
+            "translation": "Dengan segenggam keberanian di dada,"
+        },
+        {
+            "segments": [
+                { "text": "明日", "ruby": "あした" },
+                { "text": "を" },
+                { "text": "生", "ruby": "い" },
+                { "text": "き" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "くために" }
+            ],
+            "translation": "agar bisa bertahan melewati hari esok."
+        },
+        {
+            "segments": [
+                { "text": "And I'll never take it for granted" }
+            ],
+            "translation": "Dan aku takkan pernah menganggapnya biasa saja."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Let's go" }
+            ],
+            "translation": "Ayo!"
+        }
+    ]
+}

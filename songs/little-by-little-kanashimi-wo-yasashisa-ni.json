@@ -1,0 +1,464 @@
+{
+    "id": "naruto-op-03",
+    "title": "Kanashimi wo Yasashisa ni",
+    "artist": "little by little",
+    "lines": [
+        {
+            "segments": [
+                { "text": "そうさ　" },
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみをやさしさに" }
+            ],
+            "translation": "Ya, ubah kesedihan menjadi kebaikan."
+        },
+        {
+            "segments": [
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "らしさを" },
+                { "text": "力", "ruby": "ちから" },
+                { "text": "に" }
+            ],
+            "translation": "Jadikan jati dirimu sebagai kekuatan."
+        },
+        {
+            "segments": [
+                { "text": "迷", "ruby": "まよ" },
+                { "text": "いながらでもいい" }
+            ],
+            "translation": "Tak apa kalau masih ragu."
+        },
+        {
+            "segments": [
+                { "text": "歩", "ruby": "ある" },
+                { "text": "き" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "して" }
+            ],
+            "translation": "Mulailah melangkah."
+        },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "一回", "ruby": "いっかい" },
+                { "text": "　もう" },
+                { "text": "一回", "ruby": "いっかい" }
+            ],
+            "translation": "Sekali lagi, sekali lagi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かの" },
+                { "text": "期待", "ruby": "きたい" },
+                { "text": "にずっと" },
+                { "text": "応", "ruby": "こた" },
+                { "text": "え" }
+            ],
+            "translation": "Terus memenuhi harapan orang lain,"
+        },
+        {
+            "segments": [
+                { "text": "誉", "ruby": "ほ" },
+                { "text": "められるのが" },
+                { "text": "好", "ruby": "す" },
+                { "text": "きなのですか" }
+            ],
+            "translation": "apa kau senang dipuji?"
+        },
+        {
+            "segments": [
+                { "text": "なりたい" },
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "を" },
+                { "text": "摺", "ruby": "す" },
+                { "text": "り" },
+                { "text": "替", "ruby": "か" },
+                { "text": "えても" }
+            ],
+            "translation": "Meski kau mengubah sosok yang ingin kau jadi,"
+        },
+        {
+            "segments": [
+                { "text": "笑顔", "ruby": "えがお" },
+                { "text": "はいつでも" },
+                { "text": "素敵", "ruby": "すてき" },
+                { "text": "ですか" }
+            ],
+            "translation": "apa senyummu akan selalu seindah itu?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "始", "ruby": "はじ" },
+                { "text": "まりだけ　" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "見", "ruby": "み" },
+                { "text": "て" },
+                { "text": "起", "ruby": "お" },
+                { "text": "きる" }
+            ],
+            "translation": "Hanya awalnya yang kuimpikan sebelum terbangun."
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "なら　いつか" },
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "の" },
+                { "text": "腕", "ruby": "うで" },
+                { "text": "で" }
+            ],
+            "translation": "Selebihnya, kelak akan kuraih dengan tanganku sendiri."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "そうだ" }
+            ],
+            "translation": "Benar,"
+        },
+        {
+            "segments": [
+                { "text": "大事", "ruby": "だいじ" },
+                { "text": "な" },
+                { "text": "物", "ruby": "もの" },
+                { "text": "は　いつも" }
+            ],
+            "translation": "Yang berharga itu selalu"
+        },
+        {
+            "segments": [
+                { "text": "形", "ruby": "かたち" },
+                { "text": "のないものだけ" }
+            ],
+            "translation": "hal-hal yang tak berwujud."
+        },
+        {
+            "segments": [
+                { "text": "手", "ruby": "て" },
+                { "text": "に" },
+                { "text": "入", "ruby": "い" },
+                { "text": "れても　なくしても" }
+            ],
+            "translation": "Saat mendapatkannya maupun kehilangannya,"
+        },
+        {
+            "segments": [
+                { "text": "気付", "ruby": "きづ" },
+                { "text": "かぬまま" }
+            ],
+            "translation": "kita bahkan tak sadar."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "そうさ　" },
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみをやさしさに" }
+            ],
+            "translation": "Ya, ubah kesedihan menjadi kebaikan."
+        },
+        {
+            "segments": [
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "らしさを" },
+                { "text": "力", "ruby": "ちから" },
+                { "text": "に" }
+            ],
+            "translation": "Jadikan jati dirimu sebagai kekuatan."
+        },
+        {
+            "segments": [
+                { "text": "迷", "ruby": "まよ" },
+                { "text": "いながらでもいい" }
+            ],
+            "translation": "Tak apa kalau masih ragu."
+        },
+        {
+            "segments": [
+                { "text": "歩", "ruby": "ある" },
+                { "text": "き" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "して" }
+            ],
+            "translation": "Mulailah melangkah."
+        },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "一回", "ruby": "いっかい" },
+                { "text": "　もう" },
+                { "text": "一回", "ruby": "いっかい" }
+            ],
+            "translation": "Sekali lagi, sekali lagi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ずるい" },
+                { "text": "大人", "ruby": "おとな" },
+                { "text": "は" },
+                { "text": "出", "ruby": "で" },
+                { "text": "逢", "ruby": "あ" },
+                { "text": "うたび" }
+            ],
+            "translation": "Setiap bertemu orang dewasa yang licik,"
+        },
+        {
+            "segments": [
+                { "text": "頭", "ruby": "あたま" },
+                { "text": "ごなしな" },
+                { "text": "説教", "ruby": "せっきょう" },
+                { "text": "だけ" }
+            ],
+            "translation": "yang kudengar cuma ceramah yang menghakimi."
+        },
+        {
+            "segments": [
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "を" },
+                { "text": "素直", "ruby": "すなお" },
+                { "text": "に" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "せなくなって" }
+            ],
+            "translation": "Aku pun tak bisa lagi menunjukkan diriku apa adanya,"
+        },
+        {
+            "segments": [
+                { "text": "傷", "ruby": "きず" },
+                { "text": "つけながらすぐに" },
+                { "text": "尖", "ruby": "とが" },
+                { "text": "って" }
+            ],
+            "translation": "dan sikapku cepat jadi tajam hingga melukai orang lain."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "新", "ruby": "あたら" },
+                { "text": "しい" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "　" },
+                { "text": "味方", "ruby": "みかた" },
+                { "text": "につけて" }
+            ],
+            "translation": "Jadikan angin baru sebagai kawan,"
+        },
+        {
+            "segments": [
+                { "text": "探", "ruby": "さが" },
+                { "text": "していいんだ　いつか" },
+                { "text": "青", "ruby": "あお" },
+                { "text": "い" },
+                { "text": "鳥", "ruby": "とり" },
+                { "text": "を" }
+            ],
+            "translation": "dan teruslah mencari sampai suatu hari kau temukan burung biru itu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "そうだ" }
+            ],
+            "translation": "Benar,"
+        },
+        {
+            "segments": [
+                { "text": "大事", "ruby": "だいじ" },
+                { "text": "な" },
+                { "text": "物", "ruby": "もの" },
+                { "text": "は　いつも" }
+            ],
+            "translation": "Yang berharga itu selalu"
+        },
+        {
+            "segments": [
+                { "text": "形", "ruby": "かたち" },
+                { "text": "のないものだけ" }
+            ],
+            "translation": "hal-hal yang tak berwujud."
+        },
+        {
+            "segments": [
+                { "text": "手", "ruby": "て" },
+                { "text": "に" },
+                { "text": "入", "ruby": "い" },
+                { "text": "れても　なくしても" }
+            ],
+            "translation": "Saat mendapatkannya maupun kehilangannya,"
+        },
+        {
+            "segments": [
+                { "text": "気付", "ruby": "きづ" },
+                { "text": "かぬまま" }
+            ],
+            "translation": "kita bahkan tak sadar."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "そうさ" }
+            ],
+            "translation": "Ya,"
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみをやさしさに" }
+            ],
+            "translation": "Ubah kesedihan menjadi kebaikan."
+        },
+        {
+            "segments": [
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "らしさを" },
+                { "text": "力", "ruby": "ちから" },
+                { "text": "に" }
+            ],
+            "translation": "Jadikan jati dirimu sebagai kekuatan."
+        },
+        {
+            "segments": [
+                { "text": "迷", "ruby": "まよ" },
+                { "text": "いながらでもいい" }
+            ],
+            "translation": "Tak apa kalau masih ragu."
+        },
+        {
+            "segments": [
+                { "text": "歩", "ruby": "ある" },
+                { "text": "き" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "して" }
+            ],
+            "translation": "Mulailah melangkah."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "の" },
+                { "text": "後", "ruby": "あと" },
+                { "text": "はなぜか" },
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "っ" },
+                { "text": "切", "ruby": "き" },
+                { "text": "れてた" }
+            ],
+            "translation": "Entah kenapa, sehabis menangis rasanya bebanku lepas."
+        },
+        {
+            "segments": [
+                { "text": "空", "ruby": "そら" },
+                { "text": "に" },
+                { "text": "虹", "ruby": "にじ" },
+                { "text": "が" },
+                { "text": "出", "ruby": "で" },
+                { "text": "るように" },
+                { "text": "自然", "ruby": "しぜん" },
+                { "text": "なこと" }
+            ],
+            "translation": "Sewajar pelangi yang muncul di langit."
+        },
+        {
+            "segments": [
+                { "text": "雨", "ruby": "あめ" },
+                { "text": "は" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "がった" }
+            ],
+            "translation": "Hujan sudah reda."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "だから" }
+            ],
+            "translation": "Itulah sebabnya,"
+        },
+        {
+            "segments": [
+                { "text": "大事", "ruby": "だいじ" },
+                { "text": "な" },
+                { "text": "物", "ruby": "もの" },
+                { "text": "は　いつも" }
+            ],
+            "translation": "Yang berharga itu selalu"
+        },
+        {
+            "segments": [
+                { "text": "形", "ruby": "かたち" },
+                { "text": "のないものだけ" }
+            ],
+            "translation": "hal-hal yang tak berwujud."
+        },
+        {
+            "segments": [
+                { "text": "手", "ruby": "て" },
+                { "text": "に" },
+                { "text": "入", "ruby": "い" },
+                { "text": "れても　なくしても" }
+            ],
+            "translation": "Saat mendapatkannya maupun kehilangannya,"
+        },
+        {
+            "segments": [
+                { "text": "気付", "ruby": "きづ" },
+                { "text": "かぬまま" }
+            ],
+            "translation": "kita bahkan tak sadar."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "そうさ" }
+            ],
+            "translation": "Ya,"
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみをやさしさに" }
+            ],
+            "translation": "Ubah kesedihan menjadi kebaikan."
+        },
+        {
+            "segments": [
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "らしさを" },
+                { "text": "力", "ruby": "ちから" },
+                { "text": "に" }
+            ],
+            "translation": "Jadikan jati dirimu sebagai kekuatan."
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "ならきっとやれる" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じていて" }
+            ],
+            "translation": "Kau pasti bisa. Percayalah."
+        },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "一回", "ruby": "いっかい" },
+                { "text": "　もう" },
+                { "text": "一回", "ruby": "いっかい" }
+            ],
+            "translation": "Sekali lagi, sekali lagi."
+        },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "一回", "ruby": "いっかい" },
+                { "text": "　もういいかい?" }
+            ],
+            "translation": "Sekali lagi, sudah siap?"
+        }
+    ]
+}

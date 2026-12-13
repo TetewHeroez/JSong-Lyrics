@@ -1,0 +1,287 @@
+{
+    "id": "naruto-shippuden-op-02",
+    "title": "distance",
+    "artist": "LONG SHOT PARTY",
+    "lines": [
+        {
+            "segments": [
+                { "text": "You're my friend　ああ　あの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "でも　まだ　" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れてないんでしょ" }
+            ],
+            "translation": "Kau temanku. Ah, mimpi hari itu masih kau ingat, kan?"
+        },
+        {
+            "segments": [
+                { "text": "You're my dream　ああ　" },
+                { "text": "始", "ruby": "はじ" },
+                { "text": "まったばっか" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の　one longest way" }
+            ],
+            "translation": "Kaulah mimpiku. Ah, perjalanan panjangmu baru saja dimulai."
+        },
+        {
+            "segments": [
+                { "text": "Oh　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "　" },
+                { "text": "旅立", "ruby": "たびだ" },
+                { "text": "つよ" }
+            ],
+            "translation": "Oh, kini aku berangkat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Everyday　この" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "もshining day" }
+            ],
+            "translation": "Hari demi hari, di depan pun ada hari cerah."
+        },
+        {
+            "segments": [
+                { "text": "変", "ruby": "か" },
+                { "text": "わらずsingin'　" },
+                { "text": "光", "ruby": "ひか" },
+                { "text": "る" },
+                { "text": "朝", "ruby": "あさ" },
+                { "text": "のsmile" }
+            ],
+            "translation": "Aku tetap bernyanyi, tersenyum di pagi yang cerah."
+        },
+        {
+            "segments": [
+                { "text": "これで　" },
+                { "text": "見納", "ruby": "みおさ" },
+                { "text": "めの funny days" }
+            ],
+            "translation": "Untuk terakhir kalinya kulihat hari-hari menyenangkan itu."
+        },
+        {
+            "segments": [
+                { "text": "飛", "ruby": "と" },
+                { "text": "び" },
+                { "text": "立", "ruby": "た" },
+                { "text": "つfuture　" },
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "したgo far　" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "のdream of" }
+            ],
+            "translation": "Masa depan lepas landas. Ingin melaju jauh, mengikuti mimpi di hati…"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "I'll go the distance　" },
+                { "text": "見", "ruby": "み" },
+                { "text": "果", "ruby": "は" },
+                { "text": "てぬ" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "はblue" }
+            ],
+            "translation": "Kutempuh jarak ini sampai akhir. Langit tanpa batas itu biru."
+        },
+        {
+            "segments": [
+                { "text": "乗", "ruby": "の" },
+                { "text": "り" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んだstar ship　これが" },
+                { "text": "最高", "ruby": "さいこう" },
+                { "text": "のforever trip" }
+            ],
+            "translation": "Aku naik ke kapal bintang. Inilah perjalanan abadi terbaik."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "You're my friend　ああ　あの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "でも　まだ　" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れてないんでしょ" }
+            ],
+            "translation": "Kau temanku. Ah, mimpi hari itu masih kau ingat, kan?"
+        },
+        {
+            "segments": [
+                { "text": "You're my dream　ああ　" },
+                { "text": "始", "ruby": "はじ" },
+                { "text": "まったばっか　" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の　one longest way" }
+            ],
+            "translation": "Kaulah mimpiku. Ah, perjalanan panjangmu baru saja dimulai."
+        },
+        {
+            "segments": [
+                { "text": "Oh　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "　" },
+                { "text": "旅立", "ruby": "たびだ" },
+                { "text": "つよ" }
+            ],
+            "translation": "Oh, kini aku berangkat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Thank you my friend　ああ　あの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "でも　まだ　" },
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えてるから" }
+            ],
+            "translation": "Terima kasih, kawanku. Ah, aku masih ingat apa yang terjadi hari itu."
+        },
+        {
+            "segments": [
+                { "text": "You're my dream　ああ　もう" },
+                { "text": "二度", "ruby": "にど" },
+                { "text": "と　そう　" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "らない days" }
+            ],
+            "translation": "Kaulah mimpiku. Ah, ya, hari-hari itu tak akan kembali lagi."
+        },
+        {
+            "segments": [
+                { "text": "Oh I'll go the distance" }
+            ],
+            "translation": "Oh, aku akan menempuh jarak ini sampai akhir."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "隠", "ruby": "かく" },
+                { "text": "しきれないくらいの　" },
+                { "text": "大", "ruby": "おお" },
+                { "text": "きな" },
+                { "text": "嘘", "ruby": "うそ" },
+                { "text": "をついて" }
+            ],
+            "translation": "Kukatakan kebohongan besar yang tak mungkin kusembunyikan."
+        },
+        {
+            "segments": [
+                { "text": "飲", "ruby": "の" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "まれる" },
+                { "text": "本音", "ruby": "ほんね" },
+                { "text": "　これは" },
+                { "text": "最後", "ruby": "さいご" },
+                { "text": "のtrip" }
+            ],
+            "translation": "Perasaan yang sebenarnya pun tertelan. Ini perjalanan terakhir."
+        },
+        {
+            "segments": [
+                { "text": "負", "ruby": "ま" },
+                { "text": "け" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けのゲーム　これから" },
+                { "text": "始", "ruby": "はじ" },
+                { "text": "まってく one dream" }
+            ],
+            "translation": "Setelah kalah terus dalam permainan ini, satu mimpi baru akan dimulai."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "You're my friend　ああ　あの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "でも　まだ　" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れてないんでしょ" }
+            ],
+            "translation": "Kau temanku. Ah, mimpi hari itu masih kau ingat, kan?"
+        },
+        {
+            "segments": [
+                { "text": "You're my dream　ああ　" },
+                { "text": "始", "ruby": "はじ" },
+                { "text": "まったばっか　" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の　one longest way" }
+            ],
+            "translation": "Kaulah mimpiku. Ah, perjalanan panjangmu baru saja dimulai."
+        },
+        {
+            "segments": [
+                { "text": "Oh　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "　" },
+                { "text": "旅立", "ruby": "たびだ" },
+                { "text": "つよ" }
+            ],
+            "translation": "Oh, kini aku berangkat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Thank you my friend　ああ　あの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "でも　まだ　" },
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えてるから" }
+            ],
+            "translation": "Terima kasih, kawanku. Ah, aku masih ingat apa yang terjadi hari itu."
+        },
+        {
+            "segments": [
+                { "text": "You're my dream　ああ　もう" },
+                { "text": "二度", "ruby": "にど" },
+                { "text": "と　そう　" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "らない days" }
+            ],
+            "translation": "Kaulah mimpiku. Ah, ya, hari-hari itu tak akan kembali lagi."
+        },
+        {
+            "segments": [
+                { "text": "もう　" },
+                { "text": "動", "ruby": "うご" },
+                { "text": "き" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "した" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "へ　" },
+                { "text": "消", "ruby": "け" },
+                { "text": "せやしない Flame of heart" }
+            ],
+            "translation": "Menuju hari esok yang sudah bergerak, nyala di hati ini takkan padam."
+        },
+        {
+            "segments": [
+                { "text": "そう　I'll go the distance" }
+            ],
+            "translation": "Ya, kutempuh jarak ini sampai akhir."
+        }
+    ]
+}

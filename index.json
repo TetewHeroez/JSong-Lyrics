@@ -3,6 +3,7 @@
         "id": "alia-kakurenbo",
         "title": "kakurenbo",
         "artist": "AliA",
+        "albumId": "alia",
         "file": "songs/alia-kakurenbo.json",
         "spotifyId": "4Zhuv5znO4SFdhPBVKoOs1",
         "stats": {
@@ -15,6 +16,7 @@
         "id": "alia-limit",
         "title": "limit",
         "artist": "AliA",
+        "albumId": "alia",
         "file": "songs/alia-limit.json",
         "spotifyId": "6P7rmpfPHx0DUEN06mh5KE",
         "stats": {
@@ -27,6 +29,7 @@
         "id": "alia-simple",
         "title": "simple",
         "artist": "AliA",
+        "albumId": "alia",
         "file": "songs/alia-simple.json",
         "spotifyId": "3W02TkQBCKy1vnUETyM3ML",
         "stats": {
@@ -39,6 +42,7 @@
         "id": "yuaru-asunoyozora",
         "title": "Asu no Yozora Shoukaihan",
         "artist": "Yuaru",
+        "albumId": "other",
         "file": "songs/yuaru-asunoyozora.json",
         "spotifyId": "568kOjebZdPdV7nCVMLySP",
         "stats": {
@@ -51,6 +55,7 @@
         "id": "alia-bokugabokudearutameni",
         "title": "Boku ga Boku de Aru Tame ni",
         "artist": "AliA",
+        "albumId": "alia",
         "file": "songs/alia-bokugabokudearutameni.json",
         "spotifyId": "30kSxdGM4mtFGiRg9qxnTD",
         "stats": {
@@ -63,6 +68,7 @@
         "id": "alia-happybirthday",
         "title": "Happy Birthday",
         "artist": "AliA",
+        "albumId": "alia",
         "file": "songs/alia-happybirthday.json",
         "spotifyId": "5uPLCZ1Kw9Sva8Ghb56s8R",
         "stats": {
@@ -75,6 +81,7 @@
         "id": "mafumafu-inochikirawareteiru",
         "title": "Inochi ni Kirawarete iru.",
         "artist": "Mafumafu",
+        "albumId": "other",
         "file": "songs/mafumafu-inochikirawareteiru.json",
         "youtubeId": "7yTKAhH_gYI",
         "stats": {
@@ -87,6 +94,7 @@
         "id": "alia-yubisaki",
         "title": "yubisaki",
         "artist": "AliA",
+        "albumId": "alia",
         "file": "songs/alia-yubisaki.json",
         "spotifyId": "23lRHZ36bPnLQBiTGD2yIL",
         "stats": {
@@ -99,6 +107,7 @@
         "id": "alia-cinderellastory",
         "title": "Cinderella Story",
         "artist": "AliA",
+        "albumId": "alia",
         "file": "songs/alia-cinderellastory.json",
         "spotifyId": "4x6hWkdhqA50ISJrY67Xg8",
         "stats": {
@@ -111,6 +120,7 @@
         "id": "alia-futagozaryuuseigun",
         "title": "Futagoza Ryuuseigun",
         "artist": "AliA",
+        "albumId": "alia",
         "file": "songs/alia-futagozaryuuseigun.json",
         "spotifyId": "45AzpccADoGLVTDVn2xioL",
         "stats": {
@@ -123,6 +133,7 @@
         "id": "suzuki-daysofdash",
         "title": "DAYS of DASH",
         "artist": "Suzuki Konomi",
+        "albumId": "other",
         "file": "songs/suzuki-daysofdash.json",
         "spotifyId": "05tgM5KwoJL27Gm2b55u1W",
         "stats": {
@@ -135,6 +146,7 @@
         "id": "kessoku-seizaninaretara",
         "title": "Seiza ni naretara",
         "artist": "Kessoku Band",
+        "albumId": "other",
         "file": "songs/kessoku-seizaninaretara.json",
         "spotifyId": "3vW2EZcRS0JtADChw8oKP8",
         "stats": {
@@ -147,6 +159,7 @@
         "id": "rokudenashi-spica",
         "title": "Spica",
         "artist": "Rokudenashi",
+        "albumId": "other",
         "file": "songs/rokudenashi-spica.json",
         "spotifyId": "1cek46u96NSWBTwqOTayTO",
         "stats": {
@@ -159,6 +172,7 @@
         "id": "ryokuoushoku-mela",
         "title": "Mela!",
         "artist": "Ryokuoushoku Shakai",
+        "albumId": "other",
         "file": "songs/ryokuoushoku-mela.json",
         "spotifyId": "6IO5nn84TKArsi3cjpIqaD",
         "stats": {
@@ -171,6 +185,7 @@
         "id": "sayuri-hananotou",
         "title": "Hana no Tou",
         "artist": "Sayuri",
+        "albumId": "other",
         "file": "songs/sayuri-hananotou.json",
         "spotifyId": "1yt4wO7dKCwsfjch8SN9aU",
         "stats": {
@@ -183,6 +198,7 @@
         "id": "nornis-anonatsunoitsukawa",
         "title": "Ano Natsu no Itsuka wa",
         "artist": "Nornis",
+        "albumId": "other",
         "file": "songs/nornis-anonatsunoitsukawa.json",
         "spotifyId": "4Ws1g8ptGeqPR087WUbNVL",
         "stats": {
@@ -195,6 +211,7 @@
         "id": "yorushika-tadakiminihare",
         "title": "Tada Kimi ni Hare",
         "artist": "Yorushika",
+        "albumId": "other",
         "file": "songs/yorushika-tadakiminihare.json",
         "spotifyId": "3wJHCry960drNlAUGrJLmz",
         "stats": {
@@ -207,6 +224,7 @@
         "id": "aiotsuka-sakuranbo",
         "title": "Sakuranbo",
         "artist": "Ai Otsuka",
+        "albumId": "other",
         "file": "songs/aiotsuka-sakuranbo.json",
         "spotifyId": "5U1xJmlRimUm6DtRd0kM6f",
         "stats": {
@@ -219,12 +237,432 @@
         "id": "lucklife-namaewoyobuyo",
         "title": "Namae wo Yobu yo",
         "artist": "Luck Life",
+        "albumId": "other",
         "file": "songs/lucklife-namaewoyobuyo.json",
         "spotifyId": "2X5G59k37QhfMy9Hk45Gef",
         "stats": {
             "album": "Namae wo Yobu yo",
             "releaseDate": "2016-05-11",
             "durationMs": 282000
+        }
+    },
+    {
+        "id": "naruto-op-01",
+        "title": "R★O★C★K★S",
+        "artist": "HOUND DOG",
+        "albumId": "naruto-op",
+        "series": "Naruto",
+        "opening": 1,
+        "file": "songs/hound-dog-rocks.json",
+        "youtubeId": "q1aq9GEHR8Q",
+        "lyricsUrl": "https://www.uta-net.com/song/4894/"
+    },
+    {
+        "id": "naruto-op-02",
+        "title": "Haruka Kanata",
+        "titleJa": "遥か彼方",
+        "artist": "ASIAN KUNG-FU GENERATION",
+        "albumId": "naruto-op",
+        "series": "Naruto",
+        "opening": 2,
+        "file": "songs/asian-kung-fu-generation-haruka-kanata.json",
+        "spotifyId": "052C0m9kD30nZqcPWPPRqm",
+        "lyricsUrl": "https://www.uta-net.com/song/17409/",
+        "stats": {
+            "durationMs": 243346
+        }
+    },
+    {
+        "id": "naruto-op-03",
+        "title": "Kanashimi wo Yasashisa ni",
+        "titleJa": "悲しみをやさしさに",
+        "artist": "little by little",
+        "albumId": "naruto-op",
+        "series": "Naruto",
+        "opening": 3,
+        "file": "songs/little-by-little-kanashimi-wo-yasashisa-ni.json",
+        "spotifyId": "4fKjIzm80Rpf4EUAt96hW2",
+        "lyricsUrl": "https://www.uta-net.com/song/18465/",
+        "stats": {
+            "durationMs": 242333
+        }
+    },
+    {
+        "id": "naruto-op-04",
+        "title": "GO!!!",
+        "artist": "FLOW",
+        "albumId": "naruto-op",
+        "series": "Naruto",
+        "opening": 4,
+        "file": "songs/flow-go.json",
+        "spotifyId": "0GSs0GV34KX7KCpLw9tWjk",
+        "lyricsUrl": "https://www.uta-net.com/song/19052/",
+        "stats": {
+            "durationMs": 239333
+        }
+    },
+    {
+        "id": "naruto-op-05",
+        "title": "Seishun Kyousoukyoku",
+        "titleJa": "青春狂騒曲",
+        "artist": "Sambomaster",
+        "albumId": "naruto-op",
+        "series": "Naruto",
+        "opening": 5,
+        "file": "songs/sambomaster-seishun-kyousoukyoku.json",
+        "spotifyId": "3mPkQST4ybEL6xx0q7ujaZ",
+        "lyricsUrl": "https://www.uta-net.com/song/21165/",
+        "stats": {
+            "durationMs": 290173
+        }
+    },
+    {
+        "id": "naruto-op-06",
+        "title": "No Boy, No Cry",
+        "titleJa": "ノーボーイ・ノークライ",
+        "artist": "STANCE PUNKS",
+        "albumId": "naruto-op",
+        "series": "Naruto",
+        "opening": 6,
+        "file": "songs/stance-punks-no-boy-no-cry.json",
+        "spotifyId": "1Ek1oOZaKFPYsa4ri0yu4u",
+        "lyricsUrl": "https://www.uta-net.com/song/26263/",
+        "stats": {
+            "durationMs": 214066
+        }
+    },
+    {
+        "id": "naruto-op-07",
+        "title": "Namikaze Satellite",
+        "titleJa": "波風サテライト",
+        "artist": "SNOWKEL",
+        "albumId": "naruto-op",
+        "series": "Naruto",
+        "opening": 7,
+        "file": "songs/snowkel-namikaze-satellite.json",
+        "spotifyId": "4OLVgNgoTslbcSAyR4PmCq",
+        "lyricsUrl": "https://www.uta-net.com/song/36530/",
+        "stats": {
+            "durationMs": 251600
+        }
+    },
+    {
+        "id": "naruto-op-08",
+        "title": "Re:member",
+        "artist": "FLOW",
+        "albumId": "naruto-op",
+        "series": "Naruto",
+        "opening": 8,
+        "file": "songs/flow-re-member.json",
+        "spotifyId": "1Ucmx7qaayeZL8Qfsq9vzD",
+        "lyricsUrl": "https://www.uta-net.com/song/42171/",
+        "stats": {
+            "durationMs": 199560
+        }
+    },
+    {
+        "id": "naruto-op-09",
+        "title": "Yura Yura",
+        "titleJa": "ユラユラ",
+        "artist": "Hearts Grow",
+        "albumId": "naruto-op",
+        "series": "Naruto",
+        "opening": 9,
+        "file": "songs/hearts-grow-yura-yura.json",
+        "spotifyId": "5Uf7tljfwhcaLNZi6AdVow",
+        "lyricsUrl": "https://www.uta-net.com/song/50817/",
+        "stats": {
+            "durationMs": 299613
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-01",
+        "title": "Hero's Come Back!!",
+        "artist": "nobodyknows+",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 1,
+        "file": "songs/nobodyknows-plus-heros-come-back.json",
+        "spotifyId": "7weHG0yOwtAcZ0qBhyODLF",
+        "lyricsUrl": "https://www.uta-net.com/song/52750/",
+        "stats": {
+            "durationMs": 273493
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-02",
+        "title": "distance",
+        "artist": "LONG SHOT PARTY",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 2,
+        "file": "songs/long-shot-party-distance.json",
+        "spotifyId": "17zGkwutNrdgAAfC61QLWF",
+        "lyricsUrl": "https://www.uta-net.com/song/59948/",
+        "stats": {
+            "durationMs": 187346
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-03",
+        "title": "Blue Bird",
+        "titleJa": "ブルーバード",
+        "artist": "Ikimonogakari",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 3,
+        "file": "songs/ikimonogakari-blue-bird.json",
+        "spotifyId": "2XpV9sHBexcNrz0Gyf3l18",
+        "lyricsUrl": "https://www.uta-net.com/song/66961/",
+        "stats": {
+            "durationMs": 215706
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-04",
+        "title": "CLOSER",
+        "artist": "Joe Inoue",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 4,
+        "file": "songs/joe-inoue-closer.json",
+        "spotifyId": "2Kld61w2NR7zPPXtaHeIii",
+        "lyricsUrl": "https://www.uta-net.com/song/73256/",
+        "stats": {
+            "durationMs": 208013
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-05",
+        "title": "Hotaru no Hikari",
+        "titleJa": "ホタルノヒカリ",
+        "artist": "Ikimonogakari",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 5,
+        "file": "songs/ikimonogakari-hotaru-no-hikari.json",
+        "spotifyId": "7HAkrW8JUYoVR9dXwb6Uku",
+        "lyricsUrl": "https://www.uta-net.com/song/81389/",
+        "stats": {
+            "durationMs": 242293
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-06",
+        "title": "Sign",
+        "artist": "FLOW",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 6,
+        "file": "songs/flow-sign.json",
+        "spotifyId": "1hi0P1Y2he1p09xnUccuAN",
+        "lyricsUrl": "https://www.uta-net.com/song/87674/",
+        "stats": {
+            "durationMs": 236426
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-07",
+        "title": "Toumei Datta Sekai",
+        "titleJa": "透明だった世界",
+        "artist": "Motohiro Hata",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 7,
+        "file": "songs/motohiro-hata-toumei-datta-sekai.json",
+        "spotifyId": "3ILmwMefYZoQh5Cf5jeuUQ",
+        "lyricsUrl": "https://www.uta-net.com/song/99599/",
+        "stats": {
+            "durationMs": 232360
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-08",
+        "title": "Diver",
+        "artist": "NICO Touches the Walls",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 8,
+        "file": "songs/nico-touches-the-walls-diver.json",
+        "spotifyId": "3PcKYVcZNSsLqI1xzXV5Aq",
+        "lyricsUrl": "https://www.uta-net.com/song/107101/",
+        "stats": {
+            "durationMs": 248933
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-09",
+        "title": "Lovers",
+        "titleJa": "ラヴァーズ",
+        "artist": "7!!",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 9,
+        "file": "songs/7-lovers.json",
+        "spotifyId": "75SKlkZrcOX32dseIE8l4O",
+        "lyricsUrl": "https://www.uta-net.com/song/113821/",
+        "stats": {
+            "durationMs": 221973
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-10",
+        "title": "newsong",
+        "artist": "tacica",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 10,
+        "file": "songs/tacica-newsong.json",
+        "spotifyId": "2tNcvY9PZlEKrUJRx9OiGr",
+        "lyricsUrl": "https://www.uta-net.com/song/124470/",
+        "stats": {
+            "durationMs": 211573
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-11",
+        "title": "Totsugeki Rock",
+        "titleJa": "突撃ロック",
+        "artist": "The Cro-Magnons",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 11,
+        "file": "songs/the-cro-magnons-totsugeki-rock.json",
+        "youtubeId": "VO-df6nkLhc",
+        "lyricsUrl": "https://www.uta-net.com/song/129499/"
+    },
+    {
+        "id": "naruto-shippuden-op-12",
+        "title": "Moshimo",
+        "titleJa": "もしも",
+        "artist": "Daisuke",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 12,
+        "file": "songs/daisuke-moshimo.json",
+        "spotifyId": "6Kg19UJsggomlPU7vrggU3",
+        "lyricsUrl": "https://www.uta-net.com/song/138206/",
+        "stats": {
+            "durationMs": 238838
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-13",
+        "title": "Niwaka Ame ni mo Makezu",
+        "titleJa": "ニワカ雨ニモ負ケズ",
+        "artist": "NICO Touches the Walls",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 13,
+        "file": "songs/nico-touches-the-walls-niwaka-ame-ni-mo-makezu.json",
+        "spotifyId": "6flEDs8jmQ47ZSFZru59Fz",
+        "lyricsUrl": "https://www.uta-net.com/song/148963/",
+        "stats": {
+            "durationMs": 261653
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-14",
+        "title": "Tsuki no Ookisa",
+        "titleJa": "月の大きさ",
+        "artist": "Nogizaka46",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 14,
+        "file": "songs/nogizaka46-tsuki-no-ookisa.json",
+        "spotifyId": "0aR5Nfq1tDRpy6XCrlitVe",
+        "lyricsUrl": "https://www.uta-net.com/song/155752/",
+        "stats": {
+            "durationMs": 236293
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-15",
+        "title": "Guren",
+        "titleJa": "紅蓮",
+        "artist": "DOES",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 15,
+        "file": "songs/does-guren.json",
+        "spotifyId": "0ldzDKNON23ajcssPHjTKH",
+        "lyricsUrl": "https://www.uta-net.com/song/166400/",
+        "stats": {
+            "durationMs": 243000
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-16",
+        "title": "Silhouette",
+        "titleJa": "シルエット",
+        "artist": "KANA-BOON",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 16,
+        "file": "songs/kana-boon-silhouette.json",
+        "spotifyId": "21z1GxeHjfD3qkaF5CgCTO",
+        "lyricsUrl": "https://www.uta-net.com/song/174736/",
+        "stats": {
+            "durationMs": 240133
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-17",
+        "title": "Kaze",
+        "titleJa": "風",
+        "artist": "Yamazaru",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 17,
+        "file": "songs/yamazaru-kaze.json",
+        "spotifyId": "18rmNlzEWr9DmYM0iBNUAl",
+        "lyricsUrl": "https://www.uta-net.com/song/189505/",
+        "stats": {
+            "durationMs": 249200
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-18",
+        "title": "LINE",
+        "artist": "Sukima Switch",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 18,
+        "file": "songs/sukima-switch-line.json",
+        "spotifyId": "1m3qFOyT5u01Yd2WBVX0cI",
+        "lyricsUrl": "https://www.uta-net.com/song/196561/",
+        "stats": {
+            "durationMs": 280760
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-19",
+        "title": "Blood Circulator",
+        "titleJa": "ブラッドサーキュレーター",
+        "artist": "ASIAN KUNG-FU GENERATION",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 19,
+        "file": "songs/asian-kung-fu-generation-blood-circulator.json",
+        "spotifyId": "3xQBvKxm8mdy9OBLiJDcwB",
+        "lyricsUrl": "https://www.uta-net.com/song/211127/",
+        "stats": {
+            "durationMs": 222826
+        }
+    },
+    {
+        "id": "naruto-shippuden-op-20",
+        "title": "Kara no Kokoro",
+        "titleJa": "カラノココロ",
+        "artist": "Anly",
+        "albumId": "naruto-op",
+        "series": "Naruto Shippuden",
+        "opening": 20,
+        "file": "songs/anly-kara-no-kokoro.json",
+        "spotifyId": "2UnrCmVUqwkT7sV1S3vd4W",
+        "lyricsUrl": "https://www.uta-net.com/song/221338/",
+        "stats": {
+            "durationMs": 265280
         }
     }
 ]

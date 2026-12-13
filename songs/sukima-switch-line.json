@@ -1,0 +1,353 @@
+{
+    "id": "naruto-shippuden-op-18",
+    "title": "LINE",
+    "artist": "Sukima Switch",
+    "lines": [
+        {
+            "segments": [
+                { "text": "「せっかく" },
+                { "text": "晴", "ruby": "は" },
+                { "text": "れたから」って　" },
+                { "text": "言", "ruby": "い" },
+                { "text": "い" },
+                { "text": "訳", "ruby": "わけ" },
+                { "text": "をひとつ" },
+                { "text": "放", "ruby": "ほう" },
+                { "text": "り" },
+                { "text": "投", "ruby": "な" },
+                { "text": "げ" }
+            ],
+            "translation": "“Mumpung cuaca cerah,” kulempar alasan itu begitu saja,"
+        },
+        {
+            "segments": [
+                { "text": "ガレージから" },
+                { "text": "勢", "ruby": "いきお" },
+                { "text": "い" },
+                { "text": "任", "ruby": "まか" },
+                { "text": "せ　" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "び" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "した" }
+            ],
+            "translation": "lalu melesat keluar dari garasi mengikuti dorongan sesaat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "目的地", "ruby": "もくてきち" },
+                { "text": "は" },
+                { "text": "南", "ruby": "みなみ" },
+                { "text": "へ　" },
+                { "text": "踏", "ruby": "ふ" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んでいくペダルは" },
+                { "text": "海", "ruby": "うみ" },
+                { "text": "の" },
+                { "text": "方", "ruby": "ほう" }
+            ],
+            "translation": "Tujuanku ke selatan. Kutekan pedal dan melaju ke arah laut."
+        },
+        {
+            "segments": [
+                { "text": "地図", "ruby": "ちず" },
+                { "text": "なんて" },
+                { "text": "見", "ruby": "み" },
+                { "text": "ない" },
+                { "text": "決", "ruby": "き" },
+                { "text": "められたようなルートはイヤ" }
+            ],
+            "translation": "Peta tak kulihat. Aku tak mau mengikuti rute yang seolah sudah ditentukan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かの" },
+                { "text": "轍", "ruby": "わだち" },
+                { "text": "は" },
+                { "text": "足", "ruby": "あし" },
+                { "text": "が" },
+                { "text": "取", "ruby": "と" },
+                { "text": "られて" },
+                { "text": "困", "ruby": "こま" },
+                { "text": "る" }
+            ],
+            "translation": "Bekas roda orang lain cuma bikin gerakku tersendat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "一心不乱", "ruby": "いっしんふらん" },
+                { "text": "に" },
+                { "text": "描", "ruby": "えが" },
+                { "text": "く" },
+                { "text": "一直線", "ruby": "いっちょくせん" },
+                { "text": "ラインは" }
+            ],
+            "translation": "Garis lurus yang kugambar dengan fokus penuh ini"
+        },
+        {
+            "segments": [
+                { "text": "余所見", "ruby": "よそみ" },
+                { "text": "をすれば" },
+                { "text": "転", "ruby": "ころ" },
+                { "text": "んで" },
+                { "text": "途切", "ruby": "とぎ" },
+                { "text": "れそうだ" }
+            ],
+            "translation": "bisa putus kalau aku mengalihkan pandangan dan terjatuh."
+        },
+        {
+            "segments": [
+                { "text": "コンマ" },
+                { "text": "2秒", "ruby": "にびょう" },
+                { "text": "の" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "へ" },
+                { "text": "2つの" },
+                { "text": "車輪", "ruby": "しゃりん" },
+                { "text": "で" },
+                { "text": "進", "ruby": "すす" },
+                { "text": "め！" }
+            ],
+            "translation": "Majulah dengan dua roda ke masa depan 0,2 detik lagi!"
+        },
+        {
+            "segments": [
+                { "text": "とにかく" },
+                { "text": "漕", "ruby": "こ" },
+                { "text": "げ" }
+            ],
+            "translation": "Yang penting, terus kayuh!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "通", "ruby": "とお" },
+                { "text": "り" },
+                { "text": "過", "ruby": "す" },
+                { "text": "ぎていった" },
+                { "text": "時間", "ruby": "じかん" },
+                { "text": "の" },
+                { "text": "捉", "ruby": "とら" },
+                { "text": "え" },
+                { "text": "方", "ruby": "かた" },
+                { "text": "で“" },
+                { "text": "現在", "ruby": "いま" },
+                { "text": "”が" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わっていく" }
+            ],
+            "translation": "Cara memandang waktu yang sudah lewat mengubah “saat ini”."
+        },
+        {
+            "segments": [
+                { "text": "歴史", "ruby": "れきし" },
+                { "text": "とするか、" },
+                { "text": "過去", "ruby": "かこ" },
+                { "text": "とみなしていくのか" }
+            ],
+            "translation": "Apa akan kujadikannya sejarah, atau kuanggap sekadar masa lalu?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かが" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "に" },
+                { "text": "悟", "ruby": "さと" },
+                { "text": "した　" },
+                { "text": "偉人", "ruby": "いじん" },
+                { "text": "たちの" },
+                { "text": "名言", "ruby": "めいげん" },
+                { "text": "でさえも" }
+            ],
+            "translation": "Bahkan kata-kata bijak para tokoh besar yang pernah diajarkan padaku"
+        },
+        {
+            "segments": [
+                { "text": "口", "ruby": "くち" },
+                { "text": "をついてこぼした" },
+                { "text": "台詞", "ruby": "セリフ" },
+                { "text": " ただのワンシーンだろう？" }
+            ],
+            "translation": "cuma kalimat yang meluncur dari mulut, sepotong adegan, kan?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "そろそろ" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "にも" },
+                { "text": "出番", "ruby": "でばん" },
+                { "text": "が" },
+                { "text": "来", "ruby": "く" },
+                { "text": "る" },
+                { "text": "頃", "ruby": "ころ" },
+                { "text": "かなぁ" }
+            ],
+            "translation": "Kira-kira sudah waktunya aku tampil?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "去", "ruby": "さ" },
+                { "text": "っていく" },
+                { "text": "景色", "ruby": "けしき" },
+                { "text": "がスピード" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "げていく" }
+            ],
+            "translation": "Pemandangan yang berlalu terasa melesat makin cepat."
+        },
+        {
+            "segments": [
+                { "text": "新", "ruby": "あたら" },
+                { "text": "しい" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "が" },
+                { "text": "身体", "ruby": "からだ" },
+                { "text": "を" },
+                { "text": "突", "ruby": "つ" },
+                { "text": "き" },
+                { "text": "刺", "ruby": "さ" },
+                { "text": "す" }
+            ],
+            "translation": "Dunia baru menghantam sekujur tubuhku."
+        },
+        {
+            "segments": [
+                { "text": "向", "ruby": "む" },
+                { "text": "かい" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "を" },
+                { "text": "裂", "ruby": "さ" },
+                { "text": "いてハンドルが" },
+                { "text": "導", "ruby": "みちび" },
+                { "text": "いていく" }
+            ],
+            "translation": "Setang menuntunku membelah angin dari depan."
+        },
+        {
+            "segments": [
+                { "text": "いっそう" },
+                { "text": "漕", "ruby": "こ" },
+                { "text": "げ" }
+            ],
+            "translation": "Kayuh makin kencang."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "時", "ruby": "とき" },
+                { "text": "の" },
+                { "text": "流", "ruby": "なが" },
+                { "text": "れを" },
+                { "text": "縫", "ruby": "ぬ" },
+                { "text": "い" },
+                { "text": "止", "ruby": "と" },
+                { "text": "め　" },
+                { "text": "他人", "ruby": "ひと" },
+                { "text": "が" },
+                { "text": "歴史", "ruby": "れきし" },
+                { "text": "と" },
+                { "text": "名", "ruby": "な" },
+                { "text": "付", "ruby": "づ" },
+                { "text": "ける" }
+            ],
+            "translation": "Orang lain menahan aliran waktu seperti menjahitnya, lalu menamainya sejarah."
+        },
+        {
+            "segments": [
+                { "text": "でも" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "はそこに" },
+                { "text": "価値", "ruby": "かち" },
+                { "text": "を" },
+                { "text": "見出", "ruby": "みいだ" },
+                { "text": "しはしない" }
+            ],
+            "translation": "Tapi aku tak melihat nilai di sana."
+        },
+        {
+            "segments": [
+                { "text": "ただ" },
+                { "text": "息", "ruby": "いき" },
+                { "text": "を" },
+                { "text": "切", "ruby": "き" },
+                { "text": "らしこの" },
+                { "text": "瞬間", "ruby": "しゅんかん" },
+                { "text": "を" },
+                { "text": "塗", "ruby": "ぬ" },
+                { "text": "り" },
+                { "text": "替", "ruby": "か" },
+                { "text": "える" }
+            ],
+            "translation": "Dengan napas tersengal, kulukis ulang detik ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "一心不乱", "ruby": "いっしんふらん" },
+                { "text": "に" },
+                { "text": "描", "ruby": "えが" },
+                { "text": "く" },
+                { "text": "一直線", "ruby": "いっちょくせん" },
+                { "text": "ラインは" }
+            ],
+            "translation": "Garis lurus yang kugambar dengan fokus penuh ini"
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "にしか" },
+                { "text": "見", "ruby": "み" },
+                { "text": "れない" },
+                { "text": "絶景", "ruby": "パノラマ" },
+                { "text": "へ" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "く" }
+            ],
+            "translation": "berlanjut ke panorama yang hanya bisa kulihat sendiri."
+        },
+        {
+            "segments": [
+                { "text": "コンマ" },
+                { "text": "2秒", "ruby": "にびょう" },
+                { "text": "の" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "へ" },
+                { "text": "現在", "ruby": "いま" },
+                { "text": "を" },
+                { "text": "切", "ruby": "き" },
+                { "text": "り" },
+                { "text": "開", "ruby": "ひら" },
+                { "text": "いていけ！" }
+            ],
+            "translation": "Bukalah jalan dari saat ini ke masa depan 0,2 detik lagi!"
+        },
+        {
+            "segments": [
+                { "text": "必死", "ruby": "ひっし" },
+                { "text": "で" },
+                { "text": "漕", "ruby": "こ" },
+                { "text": "げ" }
+            ],
+            "translation": "Kayuh sekuat tenaga!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "死", "ruby": "し" },
+                { "text": "ぬまで" },
+                { "text": "漕", "ruby": "こ" },
+                { "text": "げ" }
+            ],
+            "translation": "Kayuh sampai mati."
+        }
+    ]
+}

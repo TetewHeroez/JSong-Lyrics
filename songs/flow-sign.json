@@ -1,0 +1,435 @@
+{
+    "id": "naruto-shippuden-op-06",
+    "title": "Sign",
+    "artist": "FLOW",
+    "lines": [
+        {
+            "segments": [
+                { "text": "I realize the screaming pain" }
+            ],
+            "translation": "Kusadari rasa sakit yang menjerit,"
+        },
+        {
+            "segments": [
+                { "text": "Hearing loud in my brain" }
+            ],
+            "translation": "terdengar nyaring di kepalaku."
+        },
+        {
+            "segments": [
+                { "text": "But I'm going straight ahead with the scar" }
+            ],
+            "translation": "Namun aku terus melangkah maju bersama bekas luka itu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "「" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れてしまえばいいよ　" },
+                { "text": "感", "ruby": "かん" },
+                { "text": "じなくなっちゃえばいい」" }
+            ],
+            "translation": "“Lupakan saja. Berhenti merasakannya, itu sudah cukup.”"
+        },
+        {
+            "segments": [
+                { "text": "擦", "ruby": "す" },
+                { "text": "りむいた" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "に" },
+                { "text": "蓋", "ruby": "ふた" },
+                { "text": "をしたんだ" }
+            ],
+            "translation": "Kututup rapat hati yang lecet itu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "「" },
+                { "text": "傷", "ruby": "きず" },
+                { "text": "ついたって" },
+                { "text": "平気", "ruby": "へいき" },
+                { "text": "だよ　もう" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みは" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いからね」" }
+            ],
+            "translation": "“Walau terluka, aku baik-baik saja. Sudah tak terasa sakit lagi.”"
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "足", "ruby": "あし" },
+                { "text": "を" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "きずりながらも" }
+            ],
+            "translation": "Meski aku masih menyeret kakiku."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "見失", "ruby": "みうしな" },
+                { "text": "った　" },
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "自身", "ruby": "じしん" },
+                { "text": "が" }
+            ],
+            "translation": "Diriku yang hilang dari pandangan itu"
+        },
+        {
+            "segments": [
+                { "text": "音", "ruby": "おと" },
+                { "text": "を" },
+                { "text": "立", "ruby": "た" },
+                { "text": "てて　" },
+                { "text": "崩", "ruby": "くず" },
+                { "text": "れていった" }
+            ],
+            "translation": "runtuh dengan bunyi keras."
+        },
+        {
+            "segments": [
+                { "text": "気付", "ruby": "きづ" },
+                { "text": "けば" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "の" },
+                { "text": "音", "ruby": "おと" },
+                { "text": "だけが…" }
+            ],
+            "translation": "Saat kusadar, hanya desau angin yang tersisa…"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "伝", "ruby": "つた" },
+                { "text": "えに" },
+                { "text": "来", "ruby": "き" },
+                { "text": "たよ　" },
+                { "text": "傷跡", "ruby": "きずあと" },
+                { "text": "を" },
+                { "text": "辿", "ruby": "たど" },
+                { "text": "って" }
+            ],
+            "translation": "Aku datang membawa pesan ini, menelusuri bekas luka."
+        },
+        {
+            "segments": [
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "に" },
+                { "text": "押", "ruby": "お" },
+                { "text": "しつぶされてしまう" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "に" }
+            ],
+            "translation": "Sebelum dunia menekanmu sampai remuk."
+        },
+        {
+            "segments": [
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えてるかな　" },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "を" }
+            ],
+            "translation": "Masih ingatkah kau langit yang penuh air mata?"
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みが" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "を" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "ってくれた" }
+            ],
+            "translation": "Rasa sakit kala itu telah melindungimu."
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みがいつも" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "を" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "ってるんだ" }
+            ],
+            "translation": "Rasa sakit itu selalu menjagamu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "「" },
+                { "text": "傷付", "ruby": "きずつ" },
+                { "text": "かない" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "さよりも　" },
+                { "text": "傷", "ruby": "きず" },
+                { "text": "つけない" },
+                { "text": "優", "ruby": "やさ" },
+                { "text": "しさを」" }
+            ],
+            "translation": "“Lebih berharga kelembutan yang tak melukai daripada kekuatan yang membuatmu kebal.”"
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "はどこか" },
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しそうで" }
+            ],
+            "translation": "Suara itu terdengar agak sedih."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "掛", "ruby": "か" },
+                { "text": "け" },
+                { "text": "違", "ruby": "ちが" },
+                { "text": "えた　ボタンみたいに" }
+            ],
+            "translation": "Seperti kancing yang salah pasang,"
+        },
+        {
+            "segments": [
+                { "text": "こころ" },
+                { "text": "身体", "ruby": "からだ" },
+                { "text": "　" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "れていった" }
+            ],
+            "translation": "hati dan raga pun saling menjauh."
+        },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "一度", "ruby": "いちど" },
+                { "text": "　" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "を" },
+                { "text": "掴", "ruby": "つか" },
+                { "text": "んで" }
+            ],
+            "translation": "Genggam kembali hatimu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "伝", "ruby": "つた" },
+                { "text": "えに" },
+                { "text": "来", "ruby": "き" },
+                { "text": "たよ　" },
+                { "text": "傷跡", "ruby": "きずあと" },
+                { "text": "を" },
+                { "text": "辿", "ruby": "たど" },
+                { "text": "って" }
+            ],
+            "translation": "Aku datang membawa pesan ini, menelusuri bekas luka."
+        },
+        {
+            "segments": [
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "に" },
+                { "text": "押", "ruby": "お" },
+                { "text": "しつぶされてしまう" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "に" }
+            ],
+            "translation": "Sebelum dunia menekanmu sampai remuk."
+        },
+        {
+            "segments": [
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えてるかな　" },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "を" }
+            ],
+            "translation": "Masih ingatkah kau langit yang penuh air mata?"
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みが" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "を" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "ってくれた" }
+            ],
+            "translation": "Rasa sakit kala itu telah melindungimu."
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みがいつも" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "を" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "ってるんだ" }
+            ],
+            "translation": "Rasa sakit itu selalu menjagamu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "いつか" },
+                { "text": "聞", "ruby": "き" },
+                { "text": "いた　あの" },
+                { "text": "泣", "ruby": "な" },
+                { "text": "き" },
+                { "text": "声", "ruby": "ごえ" },
+                { "text": "は" }
+            ],
+            "translation": "Tangis yang pernah kudengar itu"
+        },
+        {
+            "segments": [
+                { "text": "間違", "ruby": "まちが" },
+                { "text": "いなくそう　" },
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "のだった" }
+            ],
+            "translation": "tak salah lagi, tangisku sendiri."
+        },
+        {
+            "segments": [
+                { "text": "全", "ruby": "すべ" },
+                { "text": "てはこの" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "のために…" }
+            ],
+            "translation": "Semuanya demi saat ini…"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "きっと" },
+                { "text": "始", "ruby": "はじ" },
+                { "text": "めから　わかってたんだ" }
+            ],
+            "translation": "Pasti sudah kau pahami sejak awal."
+        },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "二度", "ruby": "にど" },
+                { "text": "と" },
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "だけは" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "さないで" }
+            ],
+            "translation": "Tolong jangan pernah lepaskan dirimu sendiri lagi."
+        },
+        {
+            "segments": [
+                { "text": "気付", "ruby": "きづ" },
+                { "text": "いてくれた　" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "への" },
+                { "text": "合図", "ruby": "あいず" }
+            ],
+            "translation": "Itulah isyarat untukmu yang akhirnya menyadarinya."
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みが" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "を" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "ってくれた" }
+            ],
+            "translation": "Rasa sakit kala itu telah melindungimu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "伝", "ruby": "つた" },
+                { "text": "えに" },
+                { "text": "来", "ruby": "き" },
+                { "text": "たよ　" },
+                { "text": "傷跡", "ruby": "きずあと" },
+                { "text": "を" },
+                { "text": "辿", "ruby": "たど" },
+                { "text": "って" }
+            ],
+            "translation": "Aku datang membawa pesan ini, menelusuri bekas luka."
+        },
+        {
+            "segments": [
+                { "text": "それなら　もう" },
+                { "text": "恐", "ruby": "おそ" },
+                { "text": "れるものはないんだと" }
+            ],
+            "translation": "Kalau begitu, tak ada lagi yang perlu kau takuti."
+        },
+        {
+            "segments": [
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れないでね　" },
+                { "text": "笑顔", "ruby": "えがお" },
+                { "text": "の" },
+                { "text": "訳", "ruby": "わけ" },
+                { "text": "を" }
+            ],
+            "translation": "Ingatlah alasan di balik senyummu."
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みが" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "を" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "ってくれた" }
+            ],
+            "translation": "Rasa sakit kala itu telah melindungimu."
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みが" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "を" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "ってくれた" }
+            ],
+            "translation": "Rasa sakit kala itu telah melindungimu."
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みがいつも" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "を" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "ってるんだ" }
+            ],
+            "translation": "Rasa sakit itu selalu menjagamu."
+        }
+    ]
+}

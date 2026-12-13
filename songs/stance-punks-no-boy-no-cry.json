@@ -1,0 +1,339 @@
+{
+    "id": "naruto-op-06",
+    "title": "No Boy, No Cry",
+    "artist": "STANCE PUNKS",
+    "lines": [
+        {
+            "segments": [
+                { "text": "銀色", "ruby": "ぎんいろ" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "が" },
+                { "text": "割", "ruby": "わ" },
+                { "text": "れるのを　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" },
+                { "text": "突", "ruby": "つ" },
+                { "text": "っ" },
+                { "text": "立", "ruby": "た" },
+                { "text": "ってボーッと" },
+                { "text": "見", "ruby": "み" },
+                { "text": "ていた" }
+            ],
+            "translation": "Saat langit perak itu retak, aku cuma berdiri terpaku dan menatap kosong."
+        },
+        {
+            "segments": [
+                { "text": "退屈", "ruby": "たいくつ" },
+                { "text": "に" },
+                { "text": "殺", "ruby": "や" },
+                { "text": "られるくらいなら　" },
+                { "text": "死", "ruby": "し" },
+                { "text": "んじまう" },
+                { "text": "方", "ruby": "ほう" },
+                { "text": "がずっとマシさ" }
+            ],
+            "translation": "Lebih baik mati sekalian daripada dihabisi kebosanan."
+        },
+        {
+            "segments": [
+                { "text": "少年", "ruby": "しょうねん" },
+                { "text": "よ" },
+                { "text": "聞", "ruby": "き" },
+                { "text": "いてくれ　" },
+                { "text": "人間", "ruby": "にんげん" },
+                { "text": "なんてたいしたもんじゃないさ" }
+            ],
+            "translation": "Nak, dengarkan aku. Manusia itu tak sehebat itu."
+        },
+        {
+            "segments": [
+                { "text": "明日", "ruby": "あした" },
+                { "text": "なんてもういらないから　" },
+                { "text": "握", "ruby": "にぎ" },
+                { "text": "った" },
+                { "text": "拳", "ruby": "こぶし" },
+                { "text": "を" },
+                { "text": "隠", "ruby": "かく" },
+                { "text": "すなよ" }
+            ],
+            "translation": "Hari esok sudah tak penting, jadi jangan sembunyikan kepalan tanganmu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "不安", "ruby": "ふあん" },
+                { "text": "に" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "を" },
+                { "text": "売", "ruby": "う" },
+                { "text": "りとばすほど　まだ" },
+                { "text": "老", "ruby": "お" },
+                { "text": "いぼれちゃいないだろ" }
+            ],
+            "translation": "Kau belum setua itu sampai mengobral mimpimu karena cemas, kan?"
+        },
+        {
+            "segments": [
+                { "text": "少年", "ruby": "しょうねん" },
+                { "text": "よ" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "の" },
+                { "text": "銃", "ruby": "じゅう" },
+                { "text": "の" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "き" },
+                { "text": "金", "ruby": "がね" },
+                { "text": "を" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "けるのは" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "だけさ" }
+            ],
+            "translation": "Nak, cuma kaulah yang bisa menarik pelatuk senjata di hatimu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "すべての" },
+                { "text": "若者", "ruby": "わかもの" },
+                { "text": "は" },
+                { "text": "言", "ruby": "い" },
+                { "text": "った　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "の" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "を" },
+                { "text": "切", "ruby": "き" },
+                { "text": "り" },
+                { "text": "裂", "ruby": "さ" },
+                { "text": "けよ" }
+            ],
+            "translation": "Semua anak muda berkata, “Belahlah hatiku.”"
+        },
+        {
+            "segments": [
+                { "text": "諦", "ruby": "あきら" },
+                { "text": "めちまった" },
+                { "text": "奴", "ruby": "やつ" },
+                { "text": "には　" },
+                { "text": "関係", "ruby": "かんけい" },
+                { "text": "ない" },
+                { "text": "話", "ruby": "はなし" },
+                { "text": "なんだ" }
+            ],
+            "translation": "Ini tak ada urusannya dengan orang yang sudah menyerah."
+        },
+        {
+            "segments": [
+                { "text": "すべての" },
+                { "text": "若者", "ruby": "わかもの" },
+                { "text": "は" },
+                { "text": "言", "ruby": "い" },
+                { "text": "った　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "ら" },
+                { "text": "叫", "ruby": "さけ" },
+                { "text": "んだこの" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "は" }
+            ],
+            "translation": "Semua anak muda berkata, teriakan kita ini"
+        },
+        {
+            "segments": [
+                { "text": "ベッドの" },
+                { "text": "下", "ruby": "した" },
+                { "text": "に" },
+                { "text": "密", "ruby": "ひそ" },
+                { "text": "んでた" },
+                { "text": "自由", "ruby": "じゆう" },
+                { "text": "さ" }
+            ],
+            "translation": "adalah kebebasan yang bersembunyi di bawah ranjang."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "分", "ruby": "わ" },
+                { "text": "かり" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "う" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "も" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いまま　" },
+                { "text": "吐", "ruby": "は" },
+                { "text": "きちらかしてたあの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "傷", "ruby": "きず" },
+                { "text": "が" }
+            ],
+            "translation": "Luka hari itu, yang kumuntahkan ke mana-mana saat kita tak saling mengerti,"
+        },
+        {
+            "segments": [
+                { "text": "今", "ruby": "いま" },
+                { "text": "もまだ" },
+                { "text": "倒", "ruby": "たお" },
+                { "text": "れそうな" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "を　" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "に" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "に" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "きずっていくんだろう" }
+            ],
+            "translation": "masih menyeretku maju dan terus maju, meski aku nyaris roboh."
+        },
+        {
+            "segments": [
+                { "text": "バラバラになるくらい" },
+                { "text": "叫", "ruby": "さけ" },
+                { "text": "んでみたって　" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "答", "ruby": "こた" },
+                { "text": "えなんて" },
+                { "text": "出", "ruby": "で" },
+                { "text": "ないけど" }
+            ],
+            "translation": "Sekalipun aku berteriak seakan mau hancur berantakan, tak ada jawaban yang muncul."
+        },
+        {
+            "segments": [
+                { "text": "何", "ruby": "なに" },
+                { "text": "もせず" },
+                { "text": "座", "ruby": "すわ" },
+                { "text": "って" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "ってる　あいつらみたいにゃなりたくないんだ" }
+            ],
+            "translation": "Aku tak mau jadi seperti mereka yang cuma duduk tertawa tanpa berbuat apa-apa."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "すべての" },
+                { "text": "若者", "ruby": "わかもの" },
+                { "text": "は" },
+                { "text": "言", "ruby": "い" },
+                { "text": "った　" },
+                { "text": "どうしよもなくくだらない" }
+            ],
+            "translation": "Semua anak muda berkata, konyolnya bukan main,"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "素晴", "ruby": "すば" },
+                { "text": "らしい" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "に　たった" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きているから" }
+            ],
+            "translation": "karena saat ini juga kita hidup di dunia yang menakjubkan ini."
+        },
+        {
+            "segments": [
+                { "text": "すべての" },
+                { "text": "若者", "ruby": "わかもの" },
+                { "text": "は" },
+                { "text": "言", "ruby": "い" },
+                { "text": "った　" },
+                { "text": "すべての" },
+                { "text": "本当", "ruby": "ほんとう" },
+                { "text": "と" },
+                { "text": "嘘", "ruby": "うそ" },
+                { "text": "を" }
+            ],
+            "translation": "Semua anak muda berkata, segala kebenaran dan kebohongan itu"
+        },
+        {
+            "segments": [
+                { "text": "決", "ruby": "けっ" },
+                { "text": "して" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れてしまわないように" }
+            ],
+            "translation": "jangan sampai kita lupakan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "すべての" },
+                { "text": "若者", "ruby": "わかもの" },
+                { "text": "は" },
+                { "text": "言", "ruby": "い" },
+                { "text": "った　" },
+                { "text": "死", "ruby": "し" },
+                { "text": "ぬには" },
+                { "text": "若", "ruby": "わか" },
+                { "text": "すぎるだろう" }
+            ],
+            "translation": "Semua anak muda berkata, “Kita masih terlalu muda untuk mati, kan?”"
+        },
+        {
+            "segments": [
+                { "text": "しらけた" },
+                { "text": "面", "ruby": "つら" },
+                { "text": "が" },
+                { "text": "並", "ruby": "なら" },
+                { "text": "んでる　からっぽのこの" },
+                { "text": "街", "ruby": "まち" },
+                { "text": "で" }
+            ],
+            "translation": "Di kota hampa ini, wajah-wajah apatis berderet."
+        },
+        {
+            "segments": [
+                { "text": "すべての" },
+                { "text": "若者", "ruby": "わかもの" },
+                { "text": "は" },
+                { "text": "行", "ruby": "い" },
+                { "text": "った　" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "の" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いこの" },
+                { "text": "夜", "ruby": "よる" },
+                { "text": "に" }
+            ],
+            "translation": "Semua anak muda beranjak pada malam tanpa angin ini,"
+        },
+        {
+            "segments": [
+                { "text": "何", "ruby": "なに" },
+                { "text": "かを" },
+                { "text": "変", "ruby": "か" },
+                { "text": "えようとしてるから" }
+            ],
+            "translation": "karena mereka sedang mencoba mengubah sesuatu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らが" },
+                { "text": "叫", "ruby": "さけ" },
+                { "text": "んだこの" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "は" }
+            ],
+            "translation": "Teriakan kita ini"
+        },
+        {
+            "segments": [
+                { "text": "テロリストにだって" },
+                { "text": "消", "ruby": "け" },
+                { "text": "せないだろう" }
+            ],
+            "translation": "bahkan teroris pun tak akan bisa membungkamnya."
+        }
+    ]
+}

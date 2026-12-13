@@ -1,0 +1,302 @@
+{
+    "id": "naruto-op-07",
+    "title": "Namikaze Satellite",
+    "artist": "SNOWKEL",
+    "lines": [
+        {
+            "segments": [
+                { "text": "はみだした" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "を" },
+                { "text": "集", "ruby": "あつ" },
+                { "text": "めてみたいな" }
+            ],
+            "translation": "Ingin rasanya kukumpulkan angin yang lepas."
+        },
+        {
+            "segments": [
+                { "text": "波", "ruby": "なみ" },
+                { "text": "の" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "つたって" },
+                { "text": "彼方", "ruby": "かなた" },
+                { "text": "へ" },
+                { "text": "駆", "ruby": "か" },
+                { "text": "けてく" }
+            ],
+            "translation": "Kususuri ujung ombak, melesat ke kejauhan."
+        },
+        {
+            "segments": [
+                { "text": "覚悟", "ruby": "かくご" },
+                { "text": "は" },
+                { "text": "決", "ruby": "き" },
+                { "text": "まってる　" },
+                { "text": "道", "ruby": "みち" },
+                { "text": "は" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "くても" }
+            ],
+            "translation": "Tekadku sudah bulat, meski jalannya masih jauh."
+        },
+        {
+            "segments": [
+                { "text": "描", "ruby": "えが" },
+                { "text": "いた" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "へ" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "いてる" }
+            ],
+            "translation": "Jalan ini terus menuju masa depan yang kubayangkan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "遥", "ruby": "はる" },
+                { "text": "かなここから" },
+                { "text": "彼方", "ruby": "かなた" },
+                { "text": "の" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "へと" }
+            ],
+            "translation": "Dari tempat yang jauh ini, untukmu di seberang sana,"
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "の" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "とかけらを" },
+                { "text": "届", "ruby": "とど" },
+                { "text": "けたい" }
+            ],
+            "translation": "ingin kukirimkan angin dan serpihan dari hari-hari itu."
+        },
+        {
+            "segments": [
+                { "text": "寂", "ruby": "さび" },
+                { "text": "しくはないよ　いつもここにいる" }
+            ],
+            "translation": "Aku tak kesepian. Aku selalu di sini."
+        },
+        {
+            "segments": [
+                { "text": "どこまでも" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "がつないでる" }
+            ],
+            "translation": "Sejauh apa pun, angin menghubungkan kita."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "時", "ruby": "とき" },
+                { "text": "が" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らを" },
+                { "text": "急", "ruby": "せ" },
+                { "text": "かして　" },
+                { "text": "鼓動", "ruby": "こどう" },
+                { "text": "がスピード" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "げてった" }
+            ],
+            "translation": "Waktu mendesak kita, degup jantung pun makin cepat."
+        },
+        {
+            "segments": [
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "で" },
+                { "text": "目覚", "ruby": "めざ" },
+                { "text": "めても　" },
+                { "text": "同", "ruby": "おな" },
+                { "text": "じ" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "を" },
+                { "text": "探", "ruby": "さが" },
+                { "text": "した" }
+            ],
+            "translation": "Meski terbangun di dalam mimpi, aku mencari cahaya yang sama."
+        },
+        {
+            "segments": [
+                { "text": "輝", "ruby": "かがや" },
+                { "text": "く" },
+                { "text": "星空", "ruby": "ほしぞら" },
+                { "text": "の" },
+                { "text": "下", "ruby": "した" },
+                { "text": "　" },
+                { "text": "数", "ruby": "かぞ" },
+                { "text": "え" },
+                { "text": "切", "ruby": "き" },
+                { "text": "れない" },
+                { "text": "星座", "ruby": "せいざ" },
+                { "text": "と" },
+                { "text": "影", "ruby": "かげ" }
+            ],
+            "translation": "Di bawah langit yang berkilau, ada rasi bintang dan bayangan tak terhitung."
+        },
+        {
+            "segments": [
+                { "text": "眠", "ruby": "ねむ" },
+                { "text": "れない" },
+                { "text": "夜", "ruby": "よる" },
+                { "text": "たどって　かすかな" },
+                { "text": "響", "ruby": "ひび" },
+                { "text": "き" },
+                { "text": "求", "ruby": "もと" },
+                { "text": "めて" }
+            ],
+            "translation": "Kususuri malam tanpa tidur, mencari gaung yang samar."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "出", "ruby": "で" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "いと" },
+                { "text": "別", "ruby": "わか" },
+                { "text": "れを" },
+                { "text": "繰", "ruby": "く" },
+                { "text": "り" },
+                { "text": "返", "ruby": "かえ" },
+                { "text": "してもなお" }
+            ],
+            "translation": "Meski terus berjumpa dan berpisah,"
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "はこんなにも" },
+                { "text": "子供", "ruby": "こども" },
+                { "text": "のままだ" }
+            ],
+            "translation": "aku masih saja seperti anak kecil."
+        },
+        {
+            "segments": [
+                { "text": "淡", "ruby": "あわ" },
+                { "text": "いイメージなんて" }
+            ],
+            "translation": "Gambaran samar seperti itu,"
+        },
+        {
+            "segments": [
+                { "text": "道端", "ruby": "みちばた" },
+                { "text": "に" },
+                { "text": "放", "ruby": "ほう" },
+                { "text": "り" },
+                { "text": "投", "ruby": "な" },
+                { "text": "げてしまえたらな" }
+            ],
+            "translation": "andai saja bisa kulempar ke tepi jalan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "次", "ruby": "つぎ" },
+                { "text": "に" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "に" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "うときは　もつれた" },
+                { "text": "糸", "ruby": "いと" },
+                { "text": "をほどいて" }
+            ],
+            "translation": "Saat bertemu lagi nanti, mari kita urai benang yang kusut."
+        },
+        {
+            "segments": [
+                { "text": "飽", "ruby": "あ" },
+                { "text": "きるまで" },
+                { "text": "話", "ruby": "はなし" },
+                { "text": "をして　" },
+                { "text": "出来", "ruby": "でき" },
+                { "text": "るだけ" },
+                { "text": "笑顔", "ruby": "えがお" },
+                { "text": "でいよう" }
+            ],
+            "translation": "Mari bicara sampai puas dan tersenyum sebisa kita."
+        },
+        {
+            "segments": [
+                { "text": "華", "ruby": "はな" },
+                { "text": "やぐ" },
+                { "text": "街並", "ruby": "まちなみ" },
+                { "text": "を" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "け　" },
+                { "text": "朝焼", "ruby": "あさや" },
+                { "text": "けが" },
+                { "text": "頬", "ruby": "ほお" },
+                { "text": "を" },
+                { "text": "染", "ruby": "そ" },
+                { "text": "めてく" }
+            ],
+            "translation": "Kulewati jalan kota yang semarak. Semburat fajar mewarnai pipiku."
+        },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "に" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "は" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "を　" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "を" },
+                { "text": "見", "ruby": "み" },
+                { "text": "つめているだろう" }
+            ],
+            "translation": "Di depan sana, apa, apa yang sedang kau tatap?"
+        },
+        {
+            "segments": [
+                { "text": "何", "ruby": "なに" },
+                { "text": "を" },
+                { "text": "見", "ruby": "み" },
+                { "text": "つめているだろう" }
+            ],
+            "translation": "Apa yang sedang kau tatap?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "時", "ruby": "とき" },
+                { "text": "が" },
+                { "text": "加速", "ruby": "かそく" },
+                { "text": "を" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けて　" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "が" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らをつないで" }
+            ],
+            "translation": "Waktu terus melaju, dan angin menghubungkan kita."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "寂", "ruby": "さび" },
+                { "text": "しくはないよ　" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "もここにいる" }
+            ],
+            "translation": "Aku tak kesepian. Aku masih di sini."
+        },
+        {
+            "segments": [
+                { "text": "どこまでも" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "は…" }
+            ],
+            "translation": "Sejauh apa pun, angin…"
+        }
+    ]
+}

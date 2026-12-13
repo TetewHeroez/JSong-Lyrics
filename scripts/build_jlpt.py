@@ -247,7 +247,10 @@ def main():
     grammar = {}
     songs = json.loads((ROOT / 'index.json').read_text(encoding='utf-8'))
     for song in songs:
-        lyrics = json.loads((ROOT / song['file']).read_text(encoding='utf-8'))
+        lyrics_file = song.get('file')
+        if not lyrics_file:
+            continue
+        lyrics = json.loads((ROOT / lyrics_file).read_text(encoding='utf-8'))
         words[song['id']], grammar[song['id']] = annotate_song(lyrics, vocabulary, tokenizer, match_grammar)
 
     output = ROOT / 'data' / 'jlpt.json'

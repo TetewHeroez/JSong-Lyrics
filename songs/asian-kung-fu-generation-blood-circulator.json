@@ -1,0 +1,512 @@
+{
+    "id": "naruto-shippuden-op-19",
+    "title": "Blood Circulator",
+    "artist": "ASIAN KUNG-FU GENERATION",
+    "lines": [
+        {
+            "segments": [
+                { "text": "曖昧", "ruby": "あいまい" },
+                { "text": "な" },
+                { "text": "評伝", "ruby": "ひょうでん" },
+                { "text": "　" },
+                { "text": "拵", "ruby": "こしら" },
+                { "text": "えて" },
+                { "text": "浸", "ruby": "ひた" },
+                { "text": "ってるの" }
+            ],
+            "translation": "Kau merangkai kisah hidup yang samar, lalu larut di dalamnya?"
+        },
+        {
+            "segments": [
+                { "text": "世世", "ruby": "せせ" },
+                { "text": "　" },
+                { "text": "歳歳", "ruby": "さいさい" },
+                { "text": "　" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "をまだ" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "ってるの" }
+            ],
+            "translation": "Dari zaman ke zaman, tahun demi tahun, apa yang masih kau tunggu?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "いつのまにか" },
+                { "text": "独", "ruby": "ひと" },
+                { "text": "りになった" }
+            ],
+            "translation": "Tanpa kusadari, aku sudah sendirian."
+        },
+        {
+            "segments": [
+                { "text": "ため" },
+                { "text": "息", "ruby": "いき" },
+                { "text": "ひとつ" },
+                { "text": "吐", "ruby": "は" },
+                { "text": "いて　" },
+                { "text": "嘆", "ruby": "なげ" },
+                { "text": "いて" }
+            ],
+            "translation": "Aku mengembuskan satu desahan, lalu meratap."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "寄生虫", "ruby": "きせいちゅう" },
+                { "text": "と" },
+                { "text": "蝸牛", "ruby": "かたつむり" },
+                { "text": "　" },
+                { "text": "渦", "ruby": "うず" },
+                { "text": "巻", "ruby": "ま" },
+                { "text": "いて" },
+                { "text": "転", "ruby": "ころ" },
+                { "text": "がってるの" }
+            ],
+            "translation": "Parasit dan siput berputar-putar dan berguling."
+        },
+        {
+            "segments": [
+                { "text": "深深", "ruby": "しんしん" },
+                { "text": "　" },
+                { "text": "散散", "ruby": "さんざん" },
+                { "text": "　" },
+                { "text": "響", "ruby": "ひび" },
+                { "text": "いて" },
+                { "text": "唸", "ruby": "うな" },
+                { "text": "ってるの" }
+            ],
+            "translation": "Menggema dalam-dalam, menggeram tak karuan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "いつのまにか" },
+                { "text": "独", "ruby": "ひと" },
+                { "text": "りになった" }
+            ],
+            "translation": "Tanpa kusadari, aku sudah sendirian."
+        },
+        {
+            "segments": [
+                { "text": "此処", "ruby": "ここ" },
+                { "text": "は" },
+                { "text": "何処", "ruby": "どこ" },
+                { "text": "か" }
+            ],
+            "translation": "Di mana aku sekarang?"
+        },
+        {
+            "segments": [
+                { "text": "声", "ruby": "こえ" },
+                { "text": "の" },
+                { "text": "在", "ruby": "あ" },
+                { "text": "り" },
+                { "text": "処", "ruby": "か" },
+                { "text": "をそっと" },
+                { "text": "辿", "ruby": "たど" },
+                { "text": "って" }
+            ],
+            "translation": "Pelan-pelan kutelusuri asal suara itu."
+        },
+        {
+            "segments": [
+                { "text": "ため" },
+                { "text": "息", "ruby": "いき" },
+                { "text": "くらい" },
+                { "text": "飲", "ruby": "の" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んでしまえよ" }
+            ],
+            "translation": "Tahan saja desahan itu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "情熱", "ruby": "じょうねつ" },
+                { "text": "　" },
+                { "text": "燃", "ruby": "も" },
+                { "text": "やしたあの" },
+                { "text": "頃", "ruby": "ころ" },
+                { "text": "を" }
+            ],
+            "translation": "Masa ketika semangat itu masih berkobar,"
+        },
+        {
+            "segments": [
+                { "text": "心血", "ruby": "しんけつ" },
+                { "text": "注", "ruby": "そそ" },
+                { "text": "いで" },
+                { "text": "取", "ruby": "と" },
+                { "text": "り" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "すんだ" }
+            ],
+            "translation": "akan kurebut kembali dengan segenap jiwa."
+        },
+        {
+            "segments": [
+                { "text": "縁", "ruby": "えん" },
+                { "text": "で" },
+                { "text": "繋", "ruby": "つな" },
+                { "text": "がれば　この" },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "も" }
+            ],
+            "translation": "Kalau kita saling terhubung, hari-hari ini pun"
+        },
+        {
+            "segments": [
+                { "text": "捨", "ruby": "す" },
+                { "text": "てるほど" },
+                { "text": "壊", "ruby": "こわ" },
+                { "text": "れてないだろう" }
+            ],
+            "translation": "belum begitu hancur sampai harus dibuang, kan?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ジンジン　" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "が" },
+                { "text": "傷", "ruby": "いた" },
+                { "text": "むなら" }
+            ],
+            "translation": "Kalau hatimu berdenyut nyeri,"
+        },
+        {
+            "segments": [
+                { "text": "観念", "ruby": "かんねん" },
+                { "text": "の" },
+                { "text": "檻", "ruby": "おり" },
+                { "text": "を" },
+                { "text": "打", "ruby": "う" },
+                { "text": "ち" },
+                { "text": "破", "ruby": "やぶ" },
+                { "text": "るんだ" }
+            ],
+            "translation": "dobrak kurungan pikiran itu."
+        },
+        {
+            "segments": [
+                { "text": "延々", "ruby": "えんえん" },
+                { "text": "　" },
+                { "text": "月日", "ruby": "つきひ" },
+                { "text": "は" },
+                { "text": "巡", "ruby": "めぐ" },
+                { "text": "るけど" }
+            ],
+            "translation": "Hari dan bulan terus bergulir,"
+        },
+        {
+            "segments": [
+                { "text": "捨", "ruby": "す" },
+                { "text": "てるには" },
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "が" },
+                { "text": "浅", "ruby": "あさ" },
+                { "text": "いだろう" }
+            ],
+            "translation": "tapi gelapnya belum sedalam itu sampai semuanya harus dibuang, kan?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "雨", "ruby": "あめ" },
+                { "text": "は" },
+                { "text": "止", "ruby": "や" },
+                { "text": "んだよ" }
+            ],
+            "translation": "Hujan sudah reda."
+        },
+        {
+            "segments": [
+                { "text": "ヘッドライトがにじむ" },
+                { "text": "車道", "ruby": "しゃどう" }
+            ],
+            "translation": "Cahaya lampu kendaraan membaur di jalan."
+        },
+        {
+            "segments": [
+                { "text": "雨", "ruby": "あめ" },
+                { "text": "は" },
+                { "text": "止", "ruby": "や" },
+                { "text": "んだよ" }
+            ],
+            "translation": "Hujan sudah reda."
+        },
+        {
+            "segments": [
+                { "text": "傘", "ruby": "かさ" },
+                { "text": "を" },
+                { "text": "閉", "ruby": "と" },
+                { "text": "じた" },
+                { "text": "手", "ruby": "て" },
+                { "text": "が" },
+                { "text": "鈍", "ruby": "にぶ" },
+                { "text": "く" },
+                { "text": "悴", "ruby": "かじか" },
+                { "text": "んで" }
+            ],
+            "translation": "Tangan yang menutup payung terasa kebas dan kaku."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "歩", "ruby": "あゆ" },
+                { "text": "みを" },
+                { "text": "止", "ruby": "と" },
+                { "text": "めないで" }
+            ],
+            "translation": "Jangan hentikan langkahmu."
+        },
+        {
+            "segments": [
+                { "text": "希望", "ruby": "きぼう" },
+                { "text": "を" },
+                { "text": "捨", "ruby": "す" },
+                { "text": "てないで" }
+            ],
+            "translation": "Jangan buang harapanmu."
+        },
+        {
+            "segments": [
+                { "text": "独", "ruby": "ひと" },
+                { "text": "りで" },
+                { "text": "泣", "ruby": "な" },
+                { "text": "かないで" }
+            ],
+            "translation": "Jangan menangis sendirian."
+        },
+        {
+            "segments": [
+                { "text": "身体", "ruby": "からだ" },
+                { "text": "を" },
+                { "text": "傷", "ruby": "きず" },
+                { "text": "つけないで" }
+            ],
+            "translation": "Jangan lukai tubuhmu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "愛", "ruby": "あい" },
+                { "text": "に" },
+                { "text": "飢", "ruby": "う" },
+                { "text": "えないで" }
+            ],
+            "translation": "Jangan biarkan dirimu haus kasih sayang."
+        },
+        {
+            "segments": [
+                { "text": "憎", "ruby": "にく" },
+                { "text": "しみ" },
+                { "text": "溜", "ruby": "た" },
+                { "text": "めないで" }
+            ],
+            "translation": "Jangan pendam kebencian."
+        },
+        {
+            "segments": [
+                { "text": "どうか" },
+                { "text": "振", "ruby": "ふ" },
+                { "text": "り" },
+                { "text": "向", "ruby": "む" },
+                { "text": "いて" }
+            ],
+            "translation": "Tolong, menolehlah."
+        },
+        {
+            "segments": [
+                { "text": "どうか　" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "よ" }
+            ],
+            "translation": "Kumohon padamu…"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "いつのまにか" },
+                { "text": "独", "ruby": "ひと" },
+                { "text": "りになった" }
+            ],
+            "translation": "Tanpa kusadari, aku sudah sendirian."
+        },
+        {
+            "segments": [
+                { "text": "此処", "ruby": "ここ" },
+                { "text": "は" },
+                { "text": "何処", "ruby": "どこ" },
+                { "text": "か" }
+            ],
+            "translation": "Di mana aku sekarang?"
+        },
+        {
+            "segments": [
+                { "text": "声", "ruby": "こえ" },
+                { "text": "の" },
+                { "text": "在", "ruby": "あ" },
+                { "text": "り" },
+                { "text": "処", "ruby": "か" },
+                { "text": "をそっと" },
+                { "text": "辿", "ruby": "たど" },
+                { "text": "って" }
+            ],
+            "translation": "Pelan-pelan kutelusuri asal suara itu."
+        },
+        {
+            "segments": [
+                { "text": "ため" },
+                { "text": "息", "ruby": "いき" },
+                { "text": "くらい" },
+                { "text": "飲", "ruby": "の" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んでしまえよ" }
+            ],
+            "translation": "Tahan saja desahan itu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "情熱", "ruby": "じょうねつ" },
+                { "text": "　" },
+                { "text": "燃", "ruby": "も" },
+                { "text": "やしたあの" },
+                { "text": "頃", "ruby": "ころ" },
+                { "text": "を" }
+            ],
+            "translation": "Masa ketika semangat itu masih berkobar,"
+        },
+        {
+            "segments": [
+                { "text": "心血", "ruby": "しんけつ" },
+                { "text": "注", "ruby": "そそ" },
+                { "text": "いで" },
+                { "text": "取", "ruby": "と" },
+                { "text": "り" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "すんだ" }
+            ],
+            "translation": "akan kurebut kembali dengan segenap jiwa."
+        },
+        {
+            "segments": [
+                { "text": "縁", "ruby": "えん" },
+                { "text": "で" },
+                { "text": "繋", "ruby": "つな" },
+                { "text": "がれば　この" },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "も" }
+            ],
+            "translation": "Kalau kita saling terhubung, hari-hari ini pun"
+        },
+        {
+            "segments": [
+                { "text": "捨", "ruby": "す" },
+                { "text": "てるほど" },
+                { "text": "壊", "ruby": "こわ" },
+                { "text": "れてないだろう" }
+            ],
+            "translation": "belum begitu hancur sampai harus dibuang, kan?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ジンジン　" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "が" },
+                { "text": "傷", "ruby": "いた" },
+                { "text": "むなら" }
+            ],
+            "translation": "Kalau hatimu berdenyut nyeri,"
+        },
+        {
+            "segments": [
+                { "text": "観念", "ruby": "かんねん" },
+                { "text": "の" },
+                { "text": "檻", "ruby": "おり" },
+                { "text": "を" },
+                { "text": "打", "ruby": "う" },
+                { "text": "ち" },
+                { "text": "破", "ruby": "やぶ" },
+                { "text": "るんだ" }
+            ],
+            "translation": "dobrak kurungan pikiran itu."
+        },
+        {
+            "segments": [
+                { "text": "延々", "ruby": "えんえん" },
+                { "text": "　" },
+                { "text": "月日", "ruby": "つきひ" },
+                { "text": "は" },
+                { "text": "巡", "ruby": "めぐ" },
+                { "text": "るけど" }
+            ],
+            "translation": "Hari dan bulan terus bergulir,"
+        },
+        {
+            "segments": [
+                { "text": "捨", "ruby": "す" },
+                { "text": "てるには" },
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "が" },
+                { "text": "浅", "ruby": "あさ" },
+                { "text": "いだろう" }
+            ],
+            "translation": "tapi gelapnya belum sedalam itu sampai semuanya harus dibuang, kan?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "情熱", "ruby": "じょうねつ" },
+                { "text": "　" },
+                { "text": "燃", "ruby": "も" },
+                { "text": "やしたあの" },
+                { "text": "頃", "ruby": "ころ" },
+                { "text": "を" }
+            ],
+            "translation": "Masa ketika semangat itu masih berkobar,"
+        },
+        {
+            "segments": [
+                { "text": "心血", "ruby": "しんけつ" },
+                { "text": "注", "ruby": "そそ" },
+                { "text": "いで" },
+                { "text": "取", "ruby": "と" },
+                { "text": "り" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "すんだ" }
+            ],
+            "translation": "akan kurebut kembali dengan segenap jiwa."
+        },
+        {
+            "segments": [
+                { "text": "愛", "ruby": "あい" },
+                { "text": "を" },
+                { "text": "分", "ruby": "わ" },
+                { "text": "け" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "えば　この" },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "も" }
+            ],
+            "translation": "Jika kita saling berbagi kasih, hari-hari ini pun"
+        },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "一度", "ruby": "いちど" },
+                { "text": "　" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "を" },
+                { "text": "照", "ruby": "て" },
+                { "text": "らすだろう" }
+            ],
+            "translation": "akan kembali menyinarimu."
+        }
+    ]
+}

@@ -1,0 +1,519 @@
+{
+    "id": "naruto-op-04",
+    "title": "GO!!!",
+    "artist": "FLOW",
+    "lines": [
+        {
+            "segments": [
+                { "text": "We are Fighting Dreamers　" },
+                { "text": "高", "ruby": "たか" },
+                { "text": "みを" },
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "して" }
+            ],
+            "translation": "Kita para pemimpi yang berjuang, mengejar puncak."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　なりふり" },
+                { "text": "構", "ruby": "かま" },
+                { "text": "わず" }
+            ],
+            "translation": "Para pemimpi yang berjuang, tak peduli bagaimana orang melihat kita."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じるがままに" }
+            ],
+            "translation": "Para pemimpi yang berjuang, mengikuti apa yang kita yakini."
+        },
+        {
+            "segments": [
+                { "text": "Oli Oli Oli Oh-！ Just go my way！" }
+            ],
+            "translation": "Oli oli oli oh! Kutempuh jalanku sendiri!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Right here Right now (Bang！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bang!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶっ" },
+                { "text": "放", "ruby": "はな" },
+                { "text": "せ　Like a " },
+                { "text": "弾丸", "ruby": "だんがん" },
+                { "text": "ライナー！" }
+            ],
+            "translation": "Lepaskan, biar melesat lurus bak peluru!"
+        },
+        {
+            "segments": [
+                { "text": "Right here Right now (Burn！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bakar!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶった" },
+                { "text": "斬", "ruby": "ぎ" },
+                { "text": "ってくぜ　Get the fire！" }
+            ],
+            "translation": "Akan kutebas habis, kobarkan apinya!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Right here Right now (Bang！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bang!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶっ" },
+                { "text": "放", "ruby": "はな" },
+                { "text": "せ　Like a " },
+                { "text": "弾丸", "ruby": "だんがん" },
+                { "text": "ライナー！" }
+            ],
+            "translation": "Lepaskan, biar melesat lurus bak peluru!"
+        },
+        {
+            "segments": [
+                { "text": "Right here Right now (Burn！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bakar!)"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "険", "ruby": "けわ" },
+                { "text": "しい" },
+                { "text": "修羅", "ruby": "しゅら" },
+                { "text": "の" },
+                { "text": "道", "ruby": "みち" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "　" },
+                { "text": "他人", "ruby": "ひと" },
+                { "text": "の" },
+                { "text": "地図", "ruby": "ちず" },
+                { "text": "を" },
+                { "text": "広", "ruby": "ひろ" },
+                { "text": "げて" },
+                { "text": "何処", "ruby": "どこ" },
+                { "text": "へ" },
+                { "text": "行", "ruby": "い" },
+                { "text": "く？" }
+            ],
+            "translation": "Di jalan terjal penuh pertarungan, ke mana kau akan pergi dengan peta orang lain?"
+        },
+        {
+            "segments": [
+                { "text": "極彩色", "ruby": "ごくさいしき" },
+                { "text": "のカラスが　それを" },
+                { "text": "奪", "ruby": "うば" },
+                { "text": "い" },
+                { "text": "取", "ruby": "と" },
+                { "text": "って" },
+                { "text": "破", "ruby": "やぶ" },
+                { "text": "り" },
+                { "text": "捨", "ruby": "す" },
+                { "text": "てた" }
+            ],
+            "translation": "Gagak berwarna mencolok merebut, merobek, lalu membuangnya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "さぁ" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "の" },
+                { "text": "目", "ruby": "め" },
+                { "text": "　" },
+                { "text": "見開", "ruby": "みひら" },
+                { "text": "いて　しかと" },
+                { "text": "真実", "ruby": "いま" },
+                { "text": "を" },
+                { "text": "見極", "ruby": "みきわ" },
+                { "text": "めろ！(Yeah！)" }
+            ],
+            "translation": "Ayo, buka lebar mata hatimu dan lihat jelas kenyataan saat ini! (Yeah!)"
+        },
+        {
+            "segments": [
+                { "text": "失", "ruby": "うしな" },
+                { "text": "うモノなんてないさ　いざ" },
+                { "text": "参", "ruby": "まい" },
+                { "text": "ろう！" }
+            ],
+            "translation": "Tak ada yang bisa hilang dari kita. Ayo, maju!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "We are Fighting Dreamers　" },
+                { "text": "高", "ruby": "たか" },
+                { "text": "みを" },
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "して" }
+            ],
+            "translation": "Kita para pemimpi yang berjuang, mengejar puncak."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　なりふり" },
+                { "text": "構", "ruby": "かま" },
+                { "text": "わず" }
+            ],
+            "translation": "Para pemimpi yang berjuang, tak peduli bagaimana orang melihat kita."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じるがままに" }
+            ],
+            "translation": "Para pemimpi yang berjuang, mengikuti apa yang kita yakini."
+        },
+        {
+            "segments": [
+                { "text": "Oli Oli Oli Oh-！ Just go my way！" }
+            ],
+            "translation": "Oli oli oli oh! Kutempuh jalanku sendiri!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Right here Right now (Bang！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bang!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶっ" },
+                { "text": "放", "ruby": "はな" },
+                { "text": "せ　Like a " },
+                { "text": "弾丸", "ruby": "だんがん" },
+                { "text": "ライナー！" }
+            ],
+            "translation": "Lepaskan, biar melesat lurus bak peluru!"
+        },
+        {
+            "segments": [
+                { "text": "Right here Right now (Burn！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bakar!)"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "音", "ruby": "おと" },
+                { "text": "を" },
+                { "text": "立", "ruby": "た" },
+                { "text": "てず" },
+                { "text": "忍", "ruby": "しの" },
+                { "text": "び" },
+                { "text": "寄", "ruby": "よ" },
+                { "text": "る" },
+                { "text": "影", "ruby": "かげ" },
+                { "text": "が　いつも" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らを" },
+                { "text": "惑", "ruby": "まど" },
+                { "text": "わせる" }
+            ],
+            "translation": "Bayangan yang menyelinap tanpa suara selalu membuat kita ragu."
+        },
+        {
+            "segments": [
+                { "text": "有言実行", "ruby": "ゆうげんじっこう" },
+                { "text": "　" },
+                { "text": "大", "ruby": "おお" },
+                { "text": "きな" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "が　うねりを" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "げて" },
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "き" },
+                { "text": "荒", "ruby": "あ" },
+                { "text": "れる" }
+            ],
+            "translation": "Buktikan ucapan dengan tindakan. Angin besar berputar dan menderu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "かざした" },
+                { "text": "鋭", "ruby": "するど" },
+                { "text": "い" },
+                { "text": "刀", "ruby": "かたな" },
+                { "text": "で　" },
+                { "text": "己", "ruby": "おのれ" },
+                { "text": "の　" },
+                { "text": "未来", "ruby": "あす" },
+                { "text": "切", "ruby": "き" },
+                { "text": "り" },
+                { "text": "開", "ruby": "ひら" },
+                { "text": "け！(Yeah！)" }
+            ],
+            "translation": "Dengan pedang tajam yang kau angkat, tebaslah jalan menuju hari esokmu sendiri! (Yeah!)"
+        },
+        {
+            "segments": [
+                { "text": "保証", "ruby": "ほしょう" },
+                { "text": "なんて　どこにも" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いさ　なぁ　そうだろ！？" }
+            ],
+            "translation": "Tak ada jaminan di mana pun, ya kan!?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "We are Fighting Dreamers　" },
+                { "text": "高", "ruby": "たか" },
+                { "text": "みを" },
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "して" }
+            ],
+            "translation": "Kita para pemimpi yang berjuang, mengejar puncak."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　なりふり" },
+                { "text": "構", "ruby": "かま" },
+                { "text": "わず" }
+            ],
+            "translation": "Para pemimpi yang berjuang, tak peduli bagaimana orang melihat kita."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じるがままに" }
+            ],
+            "translation": "Para pemimpi yang berjuang, mengikuti apa yang kita yakini."
+        },
+        {
+            "segments": [
+                { "text": "Oli Oli Oli Oh-！ Just go my way！" }
+            ],
+            "translation": "Oli oli oli oh! Kutempuh jalanku sendiri!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Right here Right now (Bang！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bang!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶっ" },
+                { "text": "放", "ruby": "はな" },
+                { "text": "せ　Like a " },
+                { "text": "弾丸", "ruby": "だんがん" },
+                { "text": "ライナー！" }
+            ],
+            "translation": "Lepaskan, biar melesat lurus bak peluru!"
+        },
+        {
+            "segments": [
+                { "text": "Right here Right now (Burn！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bakar!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶった" },
+                { "text": "斬", "ruby": "ぎ" },
+                { "text": "ってくぜ　Get the fire！" }
+            ],
+            "translation": "Akan kutebas habis, kobarkan apinya!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Right here Right now (Bang！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bang!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶっ" },
+                { "text": "放", "ruby": "はな" },
+                { "text": "せ　Like a " },
+                { "text": "弾丸", "ruby": "だんがん" },
+                { "text": "ライナー！" }
+            ],
+            "translation": "Lepaskan, biar melesat lurus bak peluru!"
+        },
+        {
+            "segments": [
+                { "text": "Right here Right now (Burn！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bakar!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶった" },
+                { "text": "斬", "ruby": "ぎ" },
+                { "text": "ってくぜ　Get the fire！" }
+            ],
+            "translation": "Akan kutebas habis, kobarkan apinya!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "We are Fighting Dreamers　この" },
+                { "text": "仲間", "ruby": "なかま" },
+                { "text": "達", "ruby": "たち" },
+                { "text": "と" }
+            ],
+            "translation": "Kita para pemimpi yang berjuang, bersama kawan-kawan ini."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　" },
+                { "text": "全", "ruby": "すべ" },
+                { "text": "てを" },
+                { "text": "巻", "ruby": "ま" },
+                { "text": "き" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "み" }
+            ],
+            "translation": "Para pemimpi yang berjuang, mengajak semua ikut bergerak."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　" },
+                { "text": "志", "ruby": "こころざし" },
+                { "text": "　" },
+                { "text": "高", "ruby": "たか" },
+                { "text": "く" }
+            ],
+            "translation": "Para pemimpi yang berjuang dengan cita-cita tinggi."
+        },
+        {
+            "segments": [
+                { "text": "Oli Oli Oli Oh-！" }
+            ],
+            "translation": "Oli oli oli oh!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "We are Fighting Dreamers　" },
+                { "text": "高", "ruby": "たか" },
+                { "text": "みを" },
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "して" }
+            ],
+            "translation": "Kita para pemimpi yang berjuang, mengejar puncak."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　なりふり" },
+                { "text": "構", "ruby": "かま" },
+                { "text": "わず" }
+            ],
+            "translation": "Para pemimpi yang berjuang, tak peduli bagaimana orang melihat kita."
+        },
+        {
+            "segments": [
+                { "text": "Fighting Dreamers　" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じるがままに" }
+            ],
+            "translation": "Para pemimpi yang berjuang, mengikuti apa yang kita yakini."
+        },
+        {
+            "segments": [
+                { "text": "Oli Oli Oli Oh-！ Just go my way！" }
+            ],
+            "translation": "Oli oli oli oh! Kutempuh jalanku sendiri!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "(Don't forget your first impulse ever)" }
+            ],
+            "translation": "(Jangan pernah lupakan dorongan awalmu.)"
+        },
+        {
+            "segments": [
+                { "text": "(Let's keep your adventurous ever)" }
+            ],
+            "translation": "(Ayo terus jaga semangat bertualangmu.)"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Right here Right now (Bang！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bang!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶっ" },
+                { "text": "放", "ruby": "はな" },
+                { "text": "せ　Like a " },
+                { "text": "弾丸", "ruby": "だんがん" },
+                { "text": "ライナー！" }
+            ],
+            "translation": "Lepaskan, biar melesat lurus bak peluru!"
+        },
+        {
+            "segments": [
+                { "text": "Right here Right now (Burn！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bakar!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶった" },
+                { "text": "斬", "ruby": "ぎ" },
+                { "text": "ってくぜ　Get the fire！" }
+            ],
+            "translation": "Akan kutebas habis, kobarkan apinya!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Right here Right now (Bang！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bang!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶっ" },
+                { "text": "放", "ruby": "はな" },
+                { "text": "せ　Like a " },
+                { "text": "弾丸", "ruby": "だんがん" },
+                { "text": "ライナー！" }
+            ],
+            "translation": "Lepaskan, biar melesat lurus bak peluru!"
+        },
+        {
+            "segments": [
+                { "text": "Right here Right now (Burn！)" }
+            ],
+            "translation": "Di sini, sekarang juga (Bakar!)"
+        },
+        {
+            "segments": [
+                { "text": "ぶった" },
+                { "text": "斬", "ruby": "ぎ" },
+                { "text": "ってくぜ　Get the fire！" }
+            ],
+            "translation": "Akan kutebas habis, kobarkan apinya!"
+        }
+    ]
+}

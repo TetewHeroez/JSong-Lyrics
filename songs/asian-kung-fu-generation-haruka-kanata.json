@@ -1,0 +1,355 @@
+{
+    "id": "naruto-op-02",
+    "title": "Haruka Kanata",
+    "artist": "ASIAN KUNG-FU GENERATION",
+    "lines": [
+        {
+            "segments": [
+                { "text": "踏", "ruby": "ふ" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "むぜアクセル" }
+            ],
+            "translation": "Kuinjak pedal gas dalam-dalam."
+        },
+        {
+            "segments": [
+                { "text": "駆", "ruby": "か" },
+                { "text": "け" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "きは" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いさ、そうだよ" }
+            ],
+            "translation": "Tak ada permainan tarik ulur, ya, begitulah."
+        },
+        {
+            "segments": [
+                { "text": "夜", "ruby": "よる" },
+                { "text": "をぬける" }
+            ],
+            "translation": "Kutembus malam."
+        },
+        {
+            "segments": [
+                { "text": "ねじ" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "むさ" },
+                { "text": "最後", "ruby": "さいご" },
+                { "text": "に" }
+            ],
+            "translation": "Di saat terakhir, aku akan merangsek masuk."
+        },
+        {
+            "segments": [
+                { "text": "差", "ruby": "さ" },
+                { "text": "し" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "きゼロさ、そうだよ" }
+            ],
+            "translation": "Hasil akhirnya nol, ya, begitulah."
+        },
+        {
+            "segments": [
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "を" },
+                { "text": "削", "ruby": "けず" },
+                { "text": "る" }
+            ],
+            "translation": "Hari-hariku pun terkikis."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "をそっと" },
+                { "text": "開", "ruby": "ひら" },
+                { "text": "いて" }
+            ],
+            "translation": "Kubuka hati pelan-pelan,"
+        },
+        {
+            "segments": [
+                { "text": "ギュっと" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "き" },
+                { "text": "寄", "ruby": "よ" },
+                { "text": "せたら" }
+            ],
+            "translation": "lalu kutarik erat mendekat,"
+        },
+        {
+            "segments": [
+                { "text": "届", "ruby": "とど" },
+                { "text": "くよきっと" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "うよもっと" }
+            ],
+            "translation": "pasti sampai, lalu merambat lebih jauh."
+        },
+        {
+            "segments": [
+                { "text": "さあ" }
+            ],
+            "translation": "Ayo."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "生", "ruby": "い" },
+                { "text": "き" },
+                { "text": "急", "ruby": "いそ" },
+                { "text": "いで" },
+                { "text": "搾", "ruby": "しぼ" },
+                { "text": "り" },
+                { "text": "取", "ruby": "と" },
+                { "text": "って" }
+            ],
+            "translation": "Kujalani hidup dengan tergesa, kuperas sampai habis."
+        },
+        {
+            "segments": [
+                { "text": "縺", "ruby": "もつ" },
+                { "text": "れる" },
+                { "text": "足", "ruby": "あし" },
+                { "text": "だけど" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "より" }
+            ],
+            "translation": "Meski langkahku tersandung, aku tetap melaju"
+        },
+        {
+            "segments": [
+                { "text": "ずっとそう、" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "くへ" }
+            ],
+            "translation": "jauh, lebih jauh dari sebelumnya."
+        },
+        {
+            "segments": [
+                { "text": "奪", "ruby": "うば" },
+                { "text": "い" },
+                { "text": "取", "ruby": "と" },
+                { "text": "って" },
+                { "text": "掴", "ruby": "つか" },
+                { "text": "んだって" }
+            ],
+            "translation": "Sekalipun berhasil kurebut dan kugenggam,"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "じゃないなら" }
+            ],
+            "translation": "kalau itu bukan dirimu,"
+        },
+        {
+            "segments": [
+                { "text": "意味", "ruby": "いみ" },
+                { "text": "は" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いのさ" }
+            ],
+            "translation": "semua itu tiada artinya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "だからもっと…" },
+                { "text": "遥", "ruby": "はる" },
+                { "text": "か" },
+                { "text": "彼方", "ruby": "かなた" }
+            ],
+            "translation": "Maka lebih jauh lagi… jauh di seberang sana."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "踏", "ruby": "ふ" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "むぜアクセル" }
+            ],
+            "translation": "Kuinjak pedal gas dalam-dalam."
+        },
+        {
+            "segments": [
+                { "text": "駆", "ruby": "か" },
+                { "text": "け" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "きは" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いさ、そうだよ" }
+            ],
+            "translation": "Tak ada permainan tarik ulur, ya, begitulah."
+        },
+        {
+            "segments": [
+                { "text": "夜", "ruby": "よる" },
+                { "text": "をぬける" }
+            ],
+            "translation": "Kutembus malam."
+        },
+        {
+            "segments": [
+                { "text": "ねじ" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "むさ" },
+                { "text": "最後", "ruby": "さいご" },
+                { "text": "に" }
+            ],
+            "translation": "Di saat terakhir, aku akan merangsek masuk."
+        },
+        {
+            "segments": [
+                { "text": "差", "ruby": "さ" },
+                { "text": "し" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "きゼロさ、そうだよ" }
+            ],
+            "translation": "Hasil akhirnya nol, ya, begitulah."
+        },
+        {
+            "segments": [
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "を" },
+                { "text": "削", "ruby": "けず" },
+                { "text": "る" }
+            ],
+            "translation": "Hari-hariku pun terkikis."
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "をそっと" },
+                { "text": "開", "ruby": "ひら" },
+                { "text": "いて" }
+            ],
+            "translation": "Kubuka hati pelan-pelan,"
+        },
+        {
+            "segments": [
+                { "text": "ギュっと" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "き" },
+                { "text": "寄", "ruby": "よ" },
+                { "text": "せたら" }
+            ],
+            "translation": "lalu kutarik erat mendekat,"
+        },
+        {
+            "segments": [
+                { "text": "届", "ruby": "とど" },
+                { "text": "くよきっと" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "うよもっと" }
+            ],
+            "translation": "pasti sampai, lalu merambat lebih jauh."
+        },
+        {
+            "segments": [
+                { "text": "さあ" }
+            ],
+            "translation": "Ayo."
+        },
+        {
+            "segments": [
+                { "text": "生", "ruby": "い" },
+                { "text": "き" },
+                { "text": "急", "ruby": "いそ" },
+                { "text": "いで" },
+                { "text": "搾", "ruby": "しぼ" },
+                { "text": "り" },
+                { "text": "取", "ruby": "と" },
+                { "text": "って" }
+            ],
+            "translation": "Kujalani hidup dengan tergesa, kuperas sampai habis."
+        },
+        {
+            "segments": [
+                { "text": "縺", "ruby": "もつ" },
+                { "text": "れる" },
+                { "text": "足", "ruby": "あし" },
+                { "text": "だけど" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "より" }
+            ],
+            "translation": "Meski langkahku tersandung, aku tetap melaju"
+        },
+        {
+            "segments": [
+                { "text": "ずっとそう、" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "くへ" }
+            ],
+            "translation": "jauh, lebih jauh dari sebelumnya."
+        },
+        {
+            "segments": [
+                { "text": "奪", "ruby": "うば" },
+                { "text": "い" },
+                { "text": "取", "ruby": "と" },
+                { "text": "って" },
+                { "text": "掴", "ruby": "つか" },
+                { "text": "んだって" }
+            ],
+            "translation": "Sekalipun berhasil kurebut dan kugenggam,"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "じゃないなら" }
+            ],
+            "translation": "kalau itu bukan dirimu,"
+        },
+        {
+            "segments": [
+                { "text": "意味", "ruby": "いみ" },
+                { "text": "は" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いのさ" }
+            ],
+            "translation": "semua itu tiada artinya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "だから、" },
+                { "text": "嗚呼", "ruby": "ああ" },
+                { "text": "、" },
+                { "text": "遥", "ruby": "はる" },
+                { "text": "か" },
+                { "text": "彼方", "ruby": "かなた" }
+            ],
+            "translation": "Maka, ah, jauh di seberang sana."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "偽", "ruby": "いつわ" },
+                { "text": "る" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "に" },
+                { "text": "慣", "ruby": "な" },
+                { "text": "れた" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "を" }
+            ],
+            "translation": "Duniamu yang terbiasa dengan kepura-puraan"
+        },
+        {
+            "segments": [
+                { "text": "塗", "ruby": "ぬ" },
+                { "text": "り" },
+                { "text": "潰", "ruby": "つぶ" },
+                { "text": "すのさ、" },
+                { "text": "白", "ruby": "しろ" },
+                { "text": "く…" }
+            ],
+            "translation": "akan kucat putih hingga tertutup seluruhnya…"
+        }
+    ]
+}

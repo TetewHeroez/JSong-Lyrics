@@ -1,0 +1,344 @@
+{
+    "id": "naruto-shippuden-op-08",
+    "title": "Diver",
+    "artist": "NICO Touches the Walls",
+    "lines": [
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "水平線", "ruby": "すいへいせん" },
+                { "text": "が" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "ざかっていく" }
+            ],
+            "translation": "Cakrawala itu makin menjauh."
+        },
+        {
+            "segments": [
+                { "text": "青", "ruby": "あお" },
+                { "text": "すぎた" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "には" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "すら" },
+                { "text": "描", "ruby": "えが" },
+                { "text": "けなくて" }
+            ],
+            "translation": "Di langit yang terlalu biru, aku bahkan tak bisa membayangkan hari esok."
+        },
+        {
+            "segments": [
+                { "text": "息", "ruby": "いき" },
+                { "text": "もできないくらい" },
+                { "text": "澱", "ruby": "よど" },
+                { "text": "んだ" },
+                { "text": "人", "ruby": "ひと" },
+                { "text": "の" },
+                { "text": "群", "ruby": "む" },
+                { "text": "れ" }
+            ],
+            "translation": "Kerumunan ini begitu pengap sampai aku nyaris tak bisa bernapas."
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "はいつからここに" },
+                { "text": "潜", "ruby": "もぐ" },
+                { "text": "り" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んだんだ?" }
+            ],
+            "translation": "Sejak kapan aku menyelusup masuk ke sini?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみなんて" },
+                { "text": "吐", "ruby": "は" },
+                { "text": "きだして　" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "だけ" },
+                { "text": "見", "ruby": "み" },
+                { "text": "てればいいんだっけ" }
+            ],
+            "translation": "Apa cukup kumuntahkan kesedihan lalu menatap lurus ke depan?"
+        },
+        {
+            "segments": [
+                { "text": "それじゃとてもまともでいられない" }
+            ],
+            "translation": "Kalau begitu, aku tak mungkin sanggup tetap waras."
+        },
+        {
+            "segments": [
+                { "text": "すべてを" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "が" },
+                { "text": "敵", "ruby": "てき" },
+                { "text": "にまわしても　" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "をかすかに" },
+                { "text": "感", "ruby": "かん" },
+                { "text": "じてるんだ" }
+            ],
+            "translation": "Sekalipun kujadikan segalanya musuh, aku masih merasakan secercah cahaya."
+        },
+        {
+            "segments": [
+                { "text": "そこまで" },
+                { "text": "行", "ruby": "い" },
+                { "text": "けそうなら" }
+            ],
+            "translation": "Kalau rasanya aku sanggup sampai ke sana…"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "息", "ruby": "いき" },
+                { "text": "をしたくて　ここは" },
+                { "text": "苦", "ruby": "くる" },
+                { "text": "しくて" }
+            ],
+            "translation": "Aku ingin bernapas. Di sini rasanya sesak."
+        },
+        {
+            "segments": [
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "を" },
+                { "text": "見上", "ruby": "みあ" },
+                { "text": "げるだけの" },
+                { "text": "夜", "ruby": "よる" },
+                { "text": "は　もがく" },
+                { "text": "減圧症", "ruby": "げんあつしょう" },
+                { "text": "のダイバー" }
+            ],
+            "translation": "Pada malam saat yang bisa kutatap hanya gelap, aku meronta bagai penyelam yang terkena dekompresi."
+        },
+        {
+            "segments": [
+                { "text": "生", "ruby": "い" },
+                { "text": "きているんだって　" },
+                { "text": "確", "ruby": "たし" },
+                { "text": "かめたくて" }
+            ],
+            "translation": "Aku ingin memastikan bahwa aku masih hidup."
+        },
+        {
+            "segments": [
+                { "text": "深", "ruby": "ふか" },
+                { "text": "い" },
+                { "text": "海底", "ruby": "かいてい" },
+                { "text": "を" },
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "してもう" },
+                { "text": "一度", "ruby": "いちど" },
+                { "text": "　" },
+                { "text": "呼吸", "ruby": "こきゅう" },
+                { "text": "をしよう" }
+            ],
+            "translation": "Menuju dasar laut yang dalam, mari bernapas sekali lagi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "頭", "ruby": "あたま" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "の" },
+                { "text": "地図", "ruby": "ちず" },
+                { "text": "をひっくり" },
+                { "text": "返", "ruby": "かえ" },
+                { "text": "したら" }
+            ],
+            "translation": "Saat kubalik peta yang ada di kepalaku,"
+        },
+        {
+            "segments": [
+                { "text": "足", "ruby": "た" },
+                { "text": "りないものだらけで　" },
+                { "text": "独", "ruby": "ひと" },
+                { "text": "り" },
+                { "text": "怯", "ruby": "おび" },
+                { "text": "えた" },
+                { "text": "昨夜", "ruby": "ゆうべ" }
+            ],
+            "translation": "ternyata begitu banyak yang kurang. Semalam aku ketakutan sendirian."
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "いんだってずっと" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "ってた" }
+            ],
+            "translation": "Selama ini kupikir aku kuat."
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "よりも" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "いってずっと" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "ってた" }
+            ],
+            "translation": "Selama ini kupikir aku lebih kuat dari siapa pun."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "迷子", "ruby": "まいご" },
+                { "text": "になった" },
+                { "text": "白鳥", "ruby": "はくちょう" },
+                { "text": "が　" },
+                { "text": "星", "ruby": "ほし" },
+                { "text": "の" },
+                { "text": "夜空", "ruby": "よぞら" },
+                { "text": "に" },
+                { "text": "浮", "ruby": "う" },
+                { "text": "かんでいた" }
+            ],
+            "translation": "Angsa yang tersesat mengambang di langit malam berbintang."
+        },
+        {
+            "segments": [
+                { "text": "慰", "ruby": "なぐさ" },
+                { "text": "めのように" },
+                { "text": "降", "ruby": "ふ" },
+                { "text": "り" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "した" },
+                { "text": "雨", "ruby": "あめ" }
+            ],
+            "translation": "Hujan mulai turun seakan hendak menghiburku."
+        },
+        {
+            "segments": [
+                { "text": "だけどどうやら" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らはなれそうもない　" },
+                { "text": "星", "ruby": "ほし" },
+                { "text": "が" },
+                { "text": "星", "ruby": "ほし" },
+                { "text": "なら" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "さ" }
+            ],
+            "translation": "Rupanya kita tak bisa jadi seperti bintang. Bintang tetap bintang, aku tetap aku."
+        },
+        {
+            "segments": [
+                { "text": "どこまで" },
+                { "text": "行", "ruby": "い" },
+                { "text": "けそうかな" }
+            ],
+            "translation": "Kira-kira sejauh mana aku bisa pergi?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "重", "ruby": "おも" },
+                { "text": "たい" },
+                { "text": "錨", "ruby": "いかり" },
+                { "text": "を" },
+                { "text": "背負", "ruby": "せお" },
+                { "text": "い" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んで　ほんの" },
+                { "text": "少", "ruby": "すこ" },
+                { "text": "し" },
+                { "text": "祈", "ruby": "いの" },
+                { "text": "りを" },
+                { "text": "吐", "ruby": "は" },
+                { "text": "きだして" }
+            ],
+            "translation": "Kupikul jangkar berat dan kuembuskan sedikit doa."
+        },
+        {
+            "segments": [
+                { "text": "まるで" },
+                { "text": "合図", "ruby": "あいず" },
+                { "text": "のように" },
+                { "text": "降", "ruby": "ふ" },
+                { "text": "り" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "した" },
+                { "text": "雨", "ruby": "あめ" }
+            ],
+            "translation": "Hujan pun mulai turun, seakan memberi aba-aba."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "息", "ruby": "いき" },
+                { "text": "をしたくて　ここは" },
+                { "text": "苦", "ruby": "くる" },
+                { "text": "しくて" }
+            ],
+            "translation": "Aku ingin bernapas. Di sini rasanya sesak."
+        },
+        {
+            "segments": [
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "を" },
+                { "text": "見上", "ruby": "みあ" },
+                { "text": "げるだけの" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "じゃ　" },
+                { "text": "浮", "ruby": "う" },
+                { "text": "かぶ" },
+                { "text": "方法", "ruby": "ほうほう" },
+                { "text": "もないダイバー" }
+            ],
+            "translation": "Kalau cuma menatap gelap di atas, aku penyelam yang tak tahu cara muncul ke permukaan."
+        },
+        {
+            "segments": [
+                { "text": "生", "ruby": "い" },
+                { "text": "きているんだって　" },
+                { "text": "確", "ruby": "たし" },
+                { "text": "かめたいならそう" }
+            ],
+            "translation": "Kalau ingin memastikan bahwa kau hidup,"
+        },
+        {
+            "segments": [
+                { "text": "深", "ruby": "ふか" },
+                { "text": "い" },
+                { "text": "海底", "ruby": "かいてい" },
+                { "text": "を" },
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "してもう" },
+                { "text": "一度", "ruby": "いちど" },
+                { "text": "だけ" }
+            ],
+            "translation": "menujulah sekali lagi ke dasar laut yang dalam,"
+        },
+        {
+            "segments": [
+                { "text": "息", "ruby": "いき" },
+                { "text": "をしてみて" }
+            ],
+            "translation": "lalu cobalah bernapas."
+        },
+        {
+            "segments": [
+                { "text": "ただの" },
+                { "text": "幸", "ruby": "しあわ" },
+                { "text": "せに" },
+                { "text": "気", "ruby": "き" },
+                { "text": "づいたら　もう" },
+                { "text": "二度", "ruby": "にど" },
+                { "text": "と" },
+                { "text": "溺", "ruby": "おぼ" },
+                { "text": "れないよ" }
+            ],
+            "translation": "Saat kau menyadari kebahagiaan sederhana itu, kau tak akan tenggelam lagi."
+        }
+    ]
+}

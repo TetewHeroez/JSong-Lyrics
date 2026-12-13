@@ -1,0 +1,245 @@
+{
+    "id": "naruto-op-01",
+    "title": "R★O★C★K★S",
+    "artist": "HOUND DOG",
+    "lines": [
+        {
+            "segments": [
+                { "text": "追", "ruby": "お" },
+                { "text": "われるように " },
+                { "text": "急", "ruby": "いそ" },
+                { "text": "いでいる" }
+            ],
+            "translation": "Aku bergegas seolah sedang dikejar."
+        },
+        {
+            "segments": [
+                { "text": "乾", "ruby": "かわ" },
+                { "text": "いた" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "が かりたてるのさ" }
+            ],
+            "translation": "Dahaga di dadaku terus memacuku."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ひときわ" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "く" },
+                { "text": "輝", "ruby": "かがや" },
+                { "text": "く" },
+                { "text": "星", "ruby": "ほし" },
+                { "text": "は" }
+            ],
+            "translation": "Bintang yang bersinar paling terang itu"
+        },
+        {
+            "segments": [
+                { "text": "いまも" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "くにある" }
+            ],
+            "translation": "masih jauh hingga kini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "失", "ruby": "うしな" },
+                { "text": "ってゆく " },
+                { "text": "求", "ruby": "もと" },
+                { "text": "めながら" }
+            ],
+            "translation": "Kita terus kehilangan sambil terus mencari."
+        },
+        {
+            "segments": [
+                { "text": "奪", "ruby": "うば" },
+                { "text": "われてゆく " },
+                { "text": "与", "ruby": "あた" },
+                { "text": "えながら" }
+            ],
+            "translation": "Saat kita terus memberi, apa yang kita punya terus dirampas."
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "のためでなく " },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "のものでなく" }
+            ],
+            "translation": "Bukan demi siapa pun, bukan milik siapa pun."
+        },
+        {
+            "segments": [
+                { "text": "俺", "ruby": "おれ" },
+                { "text": "たちのいまが" }
+            ],
+            "translation": "Saat ini yang kita jalani…"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "思", "ruby": "おも" },
+                { "text": "いかさね " },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "をかさね " },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "をかさね" }
+            ],
+            "translation": "Menghimpun perasaan, menumpuk mimpi, menjalani hari demi hari."
+        },
+        {
+            "segments": [
+                { "text": "汗", "ruby": "あせ" },
+                { "text": "にまみれ " },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "こらえ " },
+                { "text": "血", "ruby": "ち" },
+                { "text": "をたぎらせ" }
+            ],
+            "translation": "Bersimbah keringat, menahan air mata, membiarkan darah bergolak."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "闘", "ruby": "たたか" },
+                { "text": "うことも " },
+                { "text": "愛", "ruby": "あい" },
+                { "text": "しあうことも" }
+            ],
+            "translation": "Berjuang dan saling mencintai,"
+        },
+        {
+            "segments": [
+                { "text": "遙", "ruby": "はる" },
+                { "text": "か" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "の On the way" }
+            ],
+            "translation": "di jalan menuju cahaya yang jauh."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "裏切", "ruby": "うらぎ" },
+                { "text": "ってきた " },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じながら" }
+            ],
+            "translation": "Kita telah berkhianat sambil tetap percaya."
+        },
+        {
+            "segments": [
+                { "text": "傷", "ruby": "きず" },
+                { "text": "つけてきた " },
+                { "text": "祈", "ruby": "いの" },
+                { "text": "りながら" }
+            ],
+            "translation": "Kita telah melukai sambil tetap berdoa."
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "のことでなく " },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "のせいでなく " },
+                { "text": "俺", "ruby": "おれ" },
+                { "text": "たちのいまを" }
+            ],
+            "translation": "Ini tentang kita hari ini, tanpa menyalahkan siapa pun."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みほどき " },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "ほどき " },
+                { "text": "影", "ruby": "かげ" },
+                { "text": "をほどき" }
+            ],
+            "translation": "Lepaskan rasa sakit, buka hati, lepaskan bayang-bayang."
+        },
+        {
+            "segments": [
+                { "text": "息", "ruby": "いき" },
+                { "text": "をつめて " },
+                { "text": "走", "ruby": "はし" },
+                { "text": "りぬけろ " },
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "を" },
+                { "text": "裂", "ruby": "さ" },
+                { "text": "いて" }
+            ],
+            "translation": "Tahan napas, teruslah berlari membelah gelap."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しむことも " },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "をみることも" }
+            ],
+            "translation": "Rasa duka dan mimpi"
+        },
+        {
+            "segments": [
+                { "text": "終", "ruby": "お" },
+                { "text": "わりはしない On the way" }
+            ],
+            "translation": "akan terus menyertai kita sepanjang perjalanan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "思", "ruby": "おも" },
+                { "text": "いかさね " },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "をかさね " },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "をかさね" }
+            ],
+            "translation": "Menghimpun perasaan, menumpuk mimpi, menjalani hari demi hari."
+        },
+        {
+            "segments": [
+                { "text": "汗", "ruby": "あせ" },
+                { "text": "にまみれ " },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "こらえ " },
+                { "text": "血", "ruby": "ち" },
+                { "text": "をたぎらせ" }
+            ],
+            "translation": "Bersimbah keringat, menahan air mata, membiarkan darah bergolak."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "I wanna rocks" }
+            ],
+            "translation": "Aku ingin rock."
+        },
+        {
+            "segments": [
+                { "text": "胸", "ruby": "むね" },
+                { "text": "に Rocks" }
+            ],
+            "translation": "Rock di dadaku."
+        },
+        {
+            "segments": [
+                { "text": "I wanna rocks" }
+            ],
+            "translation": "Aku ingin rock."
+        },
+        {
+            "segments": [
+                { "text": "胸", "ruby": "むね" },
+                { "text": "に Rocks" }
+            ],
+            "translation": "Rock di dadaku."
+        }
+    ]
+}

@@ -1,0 +1,536 @@
+{
+    "id": "naruto-shippuden-op-20",
+    "title": "Kara no Kokoro",
+    "artist": "Anly",
+    "lines": [
+        {
+            "segments": [
+                { "text": "カラノココロを" },
+                { "text": "照", "ruby": "て" },
+                { "text": "らすものは" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "？" }
+            ],
+            "translation": "Apa yang bisa menerangi hati yang kosong?"
+        },
+        {
+            "segments": [
+                { "text": "叫", "ruby": "さけ" },
+                { "text": "び" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "ける　" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "　" },
+                { "text": "届", "ruby": "とど" },
+                { "text": "くまで" }
+            ],
+            "translation": "Aku akan terus berseru sampai cahaya itu tiba."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Falling through the cracks" }
+            ],
+            "translation": "Jatuh menembus celah,"
+        },
+        {
+            "segments": [
+                { "text": "暗闇", "ruby": "くらやみ" },
+                { "text": "へ" },
+                { "text": "落", "ruby": "お" },
+                { "text": "ちてく" }
+            ],
+            "translation": "aku jatuh ke dalam gelap."
+        },
+        {
+            "segments": [
+                { "text": "あなたのその" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を　" },
+                { "text": "絶対", "ruby": "ぜったい" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "さない" }
+            ],
+            "translation": "Tanganmu itu takkan pernah kulepas."
+        },
+        {
+            "segments": [
+                { "text": "Tell me the story of your life" }
+            ],
+            "translation": "Ceritakan kisah hidupmu padaku."
+        },
+        {
+            "segments": [
+                { "text": "まだ" },
+                { "text": "道", "ruby": "みち" },
+                { "text": "の" },
+                { "text": "途中", "ruby": "とちゅう" }
+            ],
+            "translation": "Perjalananmu masih belum selesai."
+        },
+        {
+            "segments": [
+                { "text": "あなたをわたしは　" },
+                { "text": "絶対", "ruby": "ぜったい" },
+                { "text": "諦", "ruby": "あきら" },
+                { "text": "めない" }
+            ],
+            "translation": "Aku takkan pernah berhenti memperjuangkanmu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "抑", "ruby": "おさ" },
+                { "text": "えられない" },
+                { "text": "衝動", "ruby": "しょうどう" }
+            ],
+            "translation": "Dorongan yang tak bisa kutahan."
+        },
+        {
+            "segments": [
+                { "text": "何気", "ruby": "なにげ" },
+                { "text": "ない" },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "は" },
+                { "text": "愛情", "ruby": "あいじょう" }
+            ],
+            "translation": "Hari-hari sederhana pun penuh kasih."
+        },
+        {
+            "segments": [
+                { "text": "懐", "ruby": "なつ" },
+                { "text": "かしい" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "にふりむけば" }
+            ],
+            "translation": "Saat angin yang akrab itu membuatku menoleh,"
+        },
+        {
+            "segments": [
+                { "text": "いつでもあなたの" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "がするよ" }
+            ],
+            "translation": "aku selalu bisa mendengar suaramu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Underdog は Wander around" }
+            ],
+            "translation": "Yang tak diunggulkan terus berkelana."
+        },
+        {
+            "segments": [
+                { "text": "回", "ruby": "まわ" },
+                { "text": "り" },
+                { "text": "道", "ruby": "みち" },
+                { "text": "しても" },
+                { "text": "逃", "ruby": "に" },
+                { "text": "げるよりマシよ" }
+            ],
+            "translation": "Mengambil jalan memutar lebih baik daripada kabur."
+        },
+        {
+            "segments": [
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "で" },
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "を" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じられなくちゃ" }
+            ],
+            "translation": "Kalau kau tak bisa percaya pada dirimu sendiri,"
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "を" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じるの？" }
+            ],
+            "translation": "siapa yang bisa kau percaya?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "に　その" },
+                { "text": "手", "ruby": "て" },
+                { "text": "　かざせ" }
+            ],
+            "translation": "Angkat tanganmu ke arah cahaya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Shining through the clouds" }
+            ],
+            "translation": "Bersinar menembus awan,"
+        },
+        {
+            "segments": [
+                { "text": "暗闇", "ruby": "くらやみ" },
+                { "text": "へ" },
+                { "text": "落", "ruby": "お" },
+                { "text": "ちてく" }
+            ],
+            "translation": "aku jatuh ke dalam gelap."
+        },
+        {
+            "segments": [
+                { "text": "あなたのその" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を　" },
+                { "text": "絶対", "ruby": "ぜったい" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "さない" }
+            ],
+            "translation": "Tanganmu itu takkan pernah kulepas."
+        },
+        {
+            "segments": [
+                { "text": "Tell me what is on your mind" }
+            ],
+            "translation": "Ceritakan apa yang ada di pikiranmu."
+        },
+        {
+            "segments": [
+                { "text": "果", "ruby": "は" },
+                { "text": "てしない" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "を" }
+            ],
+            "translation": "Mimpi yang tak berujung itu"
+        },
+        {
+            "segments": [
+                { "text": "追", "ruby": "お" },
+                { "text": "いかけ　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らは　" },
+                { "text": "絶対", "ruby": "ぜったい" },
+                { "text": "諦", "ruby": "あきら" },
+                { "text": "めない" }
+            ],
+            "translation": "akan terus kita kejar. Kita takkan pernah menyerah."
+        },
+        {
+            "segments": [
+                { "text": "答", "ruby": "こた" },
+                { "text": "えのない" },
+                { "text": "人生", "ruby": "じんせい" },
+                { "text": "にくじけそうになるけど" }
+            ],
+            "translation": "Meski dalam hidup tanpa jawaban ini kita nyaris patah semangat,"
+        },
+        {
+            "segments": [
+                { "text": "Don't give it up！ Keep it up！ Turn it upside down！" }
+            ],
+            "translation": "Jangan menyerah! Teruskan! Jungkirbalikkan keadaan!"
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "は" },
+                { "text": "繋", "ruby": "つな" },
+                { "text": "がってるよ　たとえ" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "く" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "れても" }
+            ],
+            "translation": "Hati kita tetap terhubung, meski kita berjauhan."
+        },
+        {
+            "segments": [
+                { "text": "共", "ruby": "とも" },
+                { "text": "に　" },
+                { "text": "共", "ruby": "とも" },
+                { "text": "に　" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きてゆこう" }
+            ],
+            "translation": "Bersama, bersama, mari jalani hidup ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "いつも" },
+                { "text": "全力疾走", "ruby": "ぜんりょくしっそう" }
+            ],
+            "translation": "Selalu berlari sepenuh tenaga."
+        },
+        {
+            "segments": [
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "すのはあの" },
+                { "text": "頂上", "ruby": "ちょうじょう" }
+            ],
+            "translation": "Puncak itu yang kita tuju."
+        },
+        {
+            "segments": [
+                { "text": "探", "ruby": "さが" },
+                { "text": "し" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けてる" },
+                { "text": "居場所", "ruby": "いばしょ" },
+                { "text": "は" }
+            ],
+            "translation": "Tempat yang selama ini terus kau cari"
+        },
+        {
+            "segments": [
+                { "text": "いつでもあなたを" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "っているよ" }
+            ],
+            "translation": "akan selalu menunggumu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Our lives は Winding road" }
+            ],
+            "translation": "Hidup kita adalah jalan yang berkelok."
+        },
+        {
+            "segments": [
+                { "text": "寄", "ruby": "よ" },
+                { "text": "り" },
+                { "text": "道", "ruby": "みち" },
+                { "text": "しても" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "るよりマシよ" }
+            ],
+            "translation": "Menyimpang sebentar lebih baik daripada berbalik."
+        },
+        {
+            "segments": [
+                { "text": "たとえ" },
+                { "text": "間違", "ruby": "まちが" },
+                { "text": "えても　" },
+                { "text": "無駄", "ruby": "むだ" },
+                { "text": "じゃないから" }
+            ],
+            "translation": "Kalaupun salah, itu tak akan sia-sia."
+        },
+        {
+            "segments": [
+                { "text": "迷", "ruby": "まよ" },
+                { "text": "わずに" },
+                { "text": "進", "ruby": "すす" },
+                { "text": "め" }
+            ],
+            "translation": "Terus melangkah tanpa ragu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "その" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を　" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "に　かざせ" }
+            ],
+            "translation": "Angkat tanganmu ke langit."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Falling through the cracks" }
+            ],
+            "translation": "Jatuh menembus celah,"
+        },
+        {
+            "segments": [
+                { "text": "暗闇", "ruby": "くらやみ" },
+                { "text": "へ" },
+                { "text": "落", "ruby": "お" },
+                { "text": "ちてく" }
+            ],
+            "translation": "aku jatuh ke dalam gelap."
+        },
+        {
+            "segments": [
+                { "text": "あなたのその" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を　" },
+                { "text": "絶対", "ruby": "ぜったい" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "さない" }
+            ],
+            "translation": "Tanganmu itu takkan pernah kulepas."
+        },
+        {
+            "segments": [
+                { "text": "Tell me the story of your life" }
+            ],
+            "translation": "Ceritakan kisah hidupmu padaku."
+        },
+        {
+            "segments": [
+                { "text": "まだ" },
+                { "text": "道", "ruby": "みち" },
+                { "text": "の" },
+                { "text": "途中", "ruby": "とちゅう" }
+            ],
+            "translation": "Perjalananmu masih belum selesai."
+        },
+        {
+            "segments": [
+                { "text": "あなたをわたしは　" },
+                { "text": "絶対", "ruby": "ぜったい" },
+                { "text": "諦", "ruby": "あきら" },
+                { "text": "めない" }
+            ],
+            "translation": "Aku takkan pernah berhenti memperjuangkanmu."
+        },
+        {
+            "segments": [
+                { "text": "答", "ruby": "こた" },
+                { "text": "えのない" },
+                { "text": "人生", "ruby": "じんせい" },
+                { "text": "に" },
+                { "text": "迷", "ruby": "まよ" },
+                { "text": "ってばかりだけど" }
+            ],
+            "translation": "Walau kita terus tersesat dalam hidup yang tak memberi jawaban,"
+        },
+        {
+            "segments": [
+                { "text": "Don't give it up！ Keep it up！ Turn it upside down！" }
+            ],
+            "translation": "Jangan menyerah! Teruskan! Jungkirbalikkan keadaan!"
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "は" },
+                { "text": "繋", "ruby": "つな" },
+                { "text": "がってるよ　たとえ" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "く" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "れても" }
+            ],
+            "translation": "Hati kita tetap terhubung, meski kita berjauhan."
+        },
+        {
+            "segments": [
+                { "text": "共", "ruby": "とも" },
+                { "text": "に　" },
+                { "text": "共", "ruby": "とも" },
+                { "text": "に　" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きてゆこう" }
+            ],
+            "translation": "Bersama, bersama, mari jalani hidup ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "に　その" },
+                { "text": "手", "ruby": "て" },
+                { "text": "　かざせ" }
+            ],
+            "translation": "Angkat tanganmu ke arah cahaya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "Shining through the clouds" }
+            ],
+            "translation": "Bersinar menembus awan,"
+        },
+        {
+            "segments": [
+                { "text": "暗闇", "ruby": "くらやみ" },
+                { "text": "へ" },
+                { "text": "落", "ruby": "お" },
+                { "text": "ちてく" }
+            ],
+            "translation": "aku jatuh ke dalam gelap."
+        },
+        {
+            "segments": [
+                { "text": "あなたのその" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を　" },
+                { "text": "絶対", "ruby": "ぜったい" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "さない" }
+            ],
+            "translation": "Tanganmu itu takkan pernah kulepas."
+        },
+        {
+            "segments": [
+                { "text": "Tell me what is on your mind" }
+            ],
+            "translation": "Ceritakan apa yang ada di pikiranmu."
+        },
+        {
+            "segments": [
+                { "text": "果", "ruby": "は" },
+                { "text": "てしない" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "を" }
+            ],
+            "translation": "Mimpi yang tak berujung itu"
+        },
+        {
+            "segments": [
+                { "text": "追", "ruby": "お" },
+                { "text": "いかけ　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らは　" },
+                { "text": "絶対", "ruby": "ぜったい" },
+                { "text": "諦", "ruby": "あきら" },
+                { "text": "めない" }
+            ],
+            "translation": "akan terus kita kejar. Kita takkan pernah menyerah."
+        },
+        {
+            "segments": [
+                { "text": "答", "ruby": "こた" },
+                { "text": "えのない" },
+                { "text": "人生", "ruby": "じんせい" },
+                { "text": "にくじけそうになるけど" }
+            ],
+            "translation": "Meski dalam hidup tanpa jawaban ini kita nyaris patah semangat,"
+        },
+        {
+            "segments": [
+                { "text": "Don't give it up！ Keep it up！ Turn it upside down！" }
+            ],
+            "translation": "Jangan menyerah! Teruskan! Jungkirbalikkan keadaan!"
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "は" },
+                { "text": "繋", "ruby": "つな" },
+                { "text": "がってるよ　たとえ" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "く" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "れても" }
+            ],
+            "translation": "Hati kita tetap terhubung, meski kita berjauhan."
+        },
+        {
+            "segments": [
+                { "text": "共", "ruby": "とも" },
+                { "text": "に　" },
+                { "text": "共", "ruby": "とも" },
+                { "text": "に　" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きてゆこう" }
+            ],
+            "translation": "Bersama, bersama, mari jalani hidup ini."
+        }
+    ]
+}

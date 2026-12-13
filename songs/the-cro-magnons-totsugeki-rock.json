@@ -1,0 +1,236 @@
+{
+    "id": "naruto-shippuden-op-11",
+    "title": "Totsugeki Rock",
+    "artist": "The Cro-Magnons",
+    "lines": [
+        {
+            "segments": [
+                { "text": "永遠", "ruby": "えいえん" },
+                { "text": "です" }
+            ],
+            "translation": "Ini abadi."
+        },
+        {
+            "segments": [
+                { "text": "永遠", "ruby": "えいえん" },
+                { "text": "です" }
+            ],
+            "translation": "Ini abadi."
+        },
+        {
+            "segments": [
+                { "text": "永遠", "ruby": "えいえん" },
+                { "text": "です" }
+            ],
+            "translation": "Ini abadi."
+        },
+        {
+            "segments": [
+                { "text": "突撃", "ruby": "とつげき" },
+                { "text": "ロック" }
+            ],
+            "translation": "Serbuan rock!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ずっと" },
+                { "text": "眠", "ruby": "ねむ" },
+                { "text": "ってた" }
+            ],
+            "translation": "Selama ini aku tertidur."
+        },
+        {
+            "segments": [
+                { "text": "ずっと" },
+                { "text": "黙", "ruby": "だま" },
+                { "text": "ってた" }
+            ],
+            "translation": "Selama ini aku terdiam."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "おおい　" },
+                { "text": "呼", "ruby": "よ" },
+                { "text": "んでいる" }
+            ],
+            "translation": "Hei, ada yang memanggil."
+        },
+        {
+            "segments": [
+                { "text": "おおい　" },
+                { "text": "行", "ruby": "い" },
+                { "text": "ってみよ" }
+            ],
+            "translation": "Hei, ayo kita lihat ke sana."
+        },
+        {
+            "segments": [
+                { "text": "遠", "ruby": "とお" },
+                { "text": "くに　" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "かが　" },
+                { "text": "見", "ruby": "み" },
+                { "text": "える" }
+            ],
+            "translation": "Di kejauhan, sesuatu mulai terlihat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "勉強", "ruby": "べんきょう" },
+                { "text": "よりも　いま" }
+            ],
+            "translation": "Saat ini, lebih dari sekadar belajar,"
+        },
+        {
+            "segments": [
+                { "text": "大切", "ruby": "たいせつ" },
+                { "text": "なもの" }
+            ],
+            "translation": "ada sesuatu yang berharga."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "おおい　" },
+                { "text": "呼", "ruby": "よ" },
+                { "text": "んでいる" }
+            ],
+            "translation": "Hei, ada yang memanggil."
+        },
+        {
+            "segments": [
+                { "text": "おおい　" },
+                { "text": "行", "ruby": "い" },
+                { "text": "ってみよ" }
+            ],
+            "translation": "Hei, ayo kita lihat ke sana."
+        },
+        {
+            "segments": [
+                { "text": "見", "ruby": "み" },
+                { "text": "つかりそうなんだ" }
+            ],
+            "translation": "Rasanya sebentar lagi ketemu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "永遠", "ruby": "えいえん" },
+                { "text": "です" }
+            ],
+            "translation": "Ini abadi."
+        },
+        {
+            "segments": [
+                { "text": "永遠", "ruby": "えいえん" },
+                { "text": "です" }
+            ],
+            "translation": "Ini abadi."
+        },
+        {
+            "segments": [
+                { "text": "永遠", "ruby": "えいえん" },
+                { "text": "です" }
+            ],
+            "translation": "Ini abadi."
+        },
+        {
+            "segments": [
+                { "text": "突撃", "ruby": "とつげき" },
+                { "text": "ロック" }
+            ],
+            "translation": "Serbuan rock!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "は　ほら　" },
+                { "text": "追", "ruby": "お" },
+                { "text": "い" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "いて" }
+            ],
+            "translation": "Ayo, salip masa depan."
+        },
+        {
+            "segments": [
+                { "text": "本当", "ruby": "ほんとう" },
+                { "text": "は　そら　" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "べるふね" }
+            ],
+            "translation": "Sebenarnya, kapal itu bisa terbang di langit."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "そっと" },
+                { "text": "行", "ruby": "い" },
+                { "text": "くのか" }
+            ],
+            "translation": "Mau berangkat diam-diam?"
+        },
+        {
+            "segments": [
+                { "text": "ぱっとやるのさ" }
+            ],
+            "translation": "Ayo langsung beraksi!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "おおい　" },
+                { "text": "呼", "ruby": "よ" },
+                { "text": "んでいる" }
+            ],
+            "translation": "Hei, ada yang memanggil."
+        },
+        {
+            "segments": [
+                { "text": "おおい　" },
+                { "text": "行", "ruby": "い" },
+                { "text": "ってみよ" }
+            ],
+            "translation": "Hei, ayo kita lihat ke sana."
+        },
+        {
+            "segments": [
+                { "text": "いま　やれそうなんだ" }
+            ],
+            "translation": "Sekarang, rasanya kita bisa melakukannya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "永遠", "ruby": "えいえん" },
+                { "text": "です" }
+            ],
+            "translation": "Ini abadi."
+        },
+        {
+            "segments": [
+                { "text": "永遠", "ruby": "えいえん" },
+                { "text": "です" }
+            ],
+            "translation": "Ini abadi."
+        },
+        {
+            "segments": [
+                { "text": "永遠", "ruby": "えいえん" },
+                { "text": "です" }
+            ],
+            "translation": "Ini abadi."
+        },
+        {
+            "segments": [
+                { "text": "突撃", "ruby": "とつげき" },
+                { "text": "ロック" }
+            ],
+            "translation": "Serbuan rock!"
+        }
+    ]
+}

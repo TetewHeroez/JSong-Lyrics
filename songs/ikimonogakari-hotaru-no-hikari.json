@@ -1,0 +1,358 @@
+{
+    "id": "naruto-shippuden-op-05",
+    "title": "Hotaru no Hikari",
+    "artist": "Ikimonogakari",
+    "lines": [
+        {
+            "segments": [
+                { "text": "SHA LA LA　いつかきっと　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" },
+                { "text": "手", "ruby": "て" },
+                { "text": "にするんだ" }
+            ],
+            "translation": "Sha la la, suatu hari nanti aku pasti akan meraihnya."
+        },
+        {
+            "segments": [
+                { "text": "はかなき　" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "に　そっと　ひかり　" },
+                { "text": "燃", "ruby": "も" },
+                { "text": "えていけ" }
+            ],
+            "translation": "Wahai cahaya, teruslah menyala pelan di dada yang rapuh ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "逢", "ruby": "あ" },
+                { "text": "いたくなるの「" },
+                { "text": "衝動", "ruby": "しょうどう" },
+                { "text": "」" },
+                { "text": "哭", "ruby": "な" },
+                { "text": "きたくなるの「" },
+                { "text": "純情", "ruby": "じゅんじょう" },
+                { "text": "」" }
+            ],
+            "translation": "Ingin bertemu, itulah “dorongan”. Ingin menangis, itulah “ketulusan”."
+        },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "の" },
+                { "text": "火", "ruby": "ひ" },
+                { "text": "に" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "び" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んだ　ホタルはかえらない" }
+            ],
+            "translation": "Kunang-kunang yang terjun ke api musim panas takkan kembali."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "あなたは" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "言", "ruby": "い" },
+                { "text": "わず" },
+                { "text": "接吻", "ruby": "くちづけ" },
+                { "text": "を" },
+                { "text": "残", "ruby": "のこ" },
+                { "text": "して" }
+            ],
+            "translation": "Kau tinggalkan sebuah ciuman tanpa berkata apa-apa,"
+        },
+        {
+            "segments": [
+                { "text": "火傷", "ruby": "きず" },
+                { "text": "つくまま　うなづいたね" }
+            ],
+            "translation": "dan mengangguk dalam keadaan terluka."
+        },
+        {
+            "segments": [
+                { "text": "哀", "ruby": "かな" },
+                { "text": "しいほど" },
+                { "text": "命", "ruby": "いのち" },
+                { "text": "　" },
+                { "text": "揺", "ruby": "ゆ" },
+                { "text": "らめいていた" }
+            ],
+            "translation": "Nyawa itu berkelip begitu pilu."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "SHA LA LA　いつかきっと　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" },
+                { "text": "手", "ruby": "て" },
+                { "text": "にするんだ" }
+            ],
+            "translation": "Sha la la, suatu hari nanti aku pasti akan meraihnya."
+        },
+        {
+            "segments": [
+                { "text": "はかなき　" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "に　そっと　ひかり　" },
+                { "text": "燃", "ruby": "も" },
+                { "text": "えていけ" }
+            ],
+            "translation": "Wahai cahaya, teruslah menyala pelan di dada yang rapuh ini."
+        },
+        {
+            "segments": [
+                { "text": "SHA LA LA　" },
+                { "text": "愛", "ruby": "いと" },
+                { "text": "しきひと　" },
+                { "text": "あなたもみえているの" }
+            ],
+            "translation": "Sha la la, sayangku, apakah kau juga melihatnya?"
+        },
+        {
+            "segments": [
+                { "text": "まばゆい　" },
+                { "text": "月", "ruby": "つき" },
+                { "text": "が　そっと　" },
+                { "text": "明日", "ruby": "あす" },
+                { "text": "を" },
+                { "text": "照", "ruby": "て" },
+                { "text": "らして" }
+            ],
+            "translation": "Bulan yang cemerlang perlahan menerangi hari esok,"
+        },
+        {
+            "segments": [
+                { "text": "強", "ruby": "つよ" },
+                { "text": "く　" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "く　" },
+                { "text": "輝", "ruby": "かがや" },
+                { "text": "いて" }
+            ],
+            "translation": "bersinarlah terang, makin terang."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "に" },
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "かれるほど　" },
+                { "text": "烈", "ruby": "はげ" },
+                { "text": "しくなる" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "に" }
+            ],
+            "translation": "Di hati yang makin berkobar setiap kali diterpa angin,"
+        },
+        {
+            "segments": [
+                { "text": "はぐれそうな" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "い" },
+                { "text": "出", "ruby": "で" },
+                { "text": "が　また" },
+                { "text": "優", "ruby": "やさ" },
+                { "text": "しく" },
+                { "text": "灯", "ruby": "とも" },
+                { "text": "る" }
+            ],
+            "translation": "kenangan yang nyaris hilang kembali menyala lembut."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "夢中", "ruby": "むちゅう" },
+                { "text": "で" },
+                { "text": "駆", "ruby": "か" },
+                { "text": "けだしたら　" },
+                { "text": "触", "ruby": "ふ" },
+                { "text": "れられる" },
+                { "text": "気", "ruby": "き" },
+                { "text": "がした" }
+            ],
+            "translation": "Saat berlari tanpa memikirkan apa pun, rasanya aku bisa menyentuhnya."
+        },
+        {
+            "segments": [
+                { "text": "意志", "ruby": "おもむ" },
+                { "text": "くまま　" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を" },
+                { "text": "伸", "ruby": "の" },
+                { "text": "ばすよ" }
+            ],
+            "translation": "Kujulurkan tangan, mengikuti ke mana kehendakku membawaku."
+        },
+        {
+            "segments": [
+                { "text": "切", "ruby": "せつ" },
+                { "text": "ないほど" },
+                { "text": "命", "ruby": "いのち" },
+                { "text": "　" },
+                { "text": "揺", "ruby": "ゆ" },
+                { "text": "らめいていく" }
+            ],
+            "translation": "Nyawa terus berkelip, kian lama kian menyesakkan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "SHA LA LA　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "はずっと　" },
+                { "text": "唄", "ruby": "うた" },
+                { "text": "いつづけていくよ" }
+            ],
+            "translation": "Sha la la, aku akan terus bernyanyi."
+        },
+        {
+            "segments": [
+                { "text": "ふるえる　" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "に　そっと　ひかり　" },
+                { "text": "燃", "ruby": "も" },
+                { "text": "えていけ" }
+            ],
+            "translation": "Wahai cahaya, nyalalah perlahan di dada yang bergetar ini."
+        },
+        {
+            "segments": [
+                { "text": "SHA LA LA　" },
+                { "text": "愛", "ruby": "いと" },
+                { "text": "しきひと　" },
+                { "text": "あなたに" },
+                { "text": "届", "ruby": "とど" },
+                { "text": "くように" }
+            ],
+            "translation": "Sha la la, sayangku, semoga nyanyianku sampai padamu."
+        },
+        {
+            "segments": [
+                { "text": "はてない　" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "に　そっと　" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "い　つのらせて" }
+            ],
+            "translation": "Kubiarkan perasaan ini tumbuh perlahan di langit yang tak berujung,"
+        },
+        {
+            "segments": [
+                { "text": "強", "ruby": "つよ" },
+                { "text": "く　" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "く　" },
+                { "text": "響", "ruby": "ひび" },
+                { "text": "かせて" }
+            ],
+            "translation": "agar bergema kuat, makin kuat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "SHA LA LA　いつかきっと　ホタルは" },
+                { "text": "燃", "ruby": "も" },
+                { "text": "え" },
+                { "text": "尽", "ruby": "つ" },
+                { "text": "き" },
+                { "text": "散", "ruby": "ち" },
+                { "text": "って" }
+            ],
+            "translation": "Sha la la, suatu hari nanti kunang-kunang itu pasti padam lalu jatuh."
+        },
+        {
+            "segments": [
+                { "text": "きえゆく　" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "に　そっと　" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "よ　" },
+                { "text": "輝", "ruby": "かがや" },
+                { "text": "いて" }
+            ],
+            "translation": "Wahai mimpi, bersinarlah pelan di dada yang mulai meredup."
+        },
+        {
+            "segments": [
+                { "text": "SHA LA LA　" },
+                { "text": "愛", "ruby": "いと" },
+                { "text": "しきひと　" },
+                { "text": "あなたも" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れないで" }
+            ],
+            "translation": "Sha la la, sayangku, jangan lupakan ini."
+        },
+        {
+            "segments": [
+                { "text": "きらめく　" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "に　そっと　" },
+                { "text": "願", "ruby": "ねが" },
+                { "text": "いを" },
+                { "text": "重", "ruby": "かさ" },
+                { "text": "ねて" }
+            ],
+            "translation": "Kurangkai harapan perlahan di musim panas yang berkilau."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "SHA LA LA　いつかきっと　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" },
+                { "text": "手", "ruby": "て" },
+                { "text": "にするんだ" }
+            ],
+            "translation": "Sha la la, suatu hari nanti aku pasti akan meraihnya."
+        },
+        {
+            "segments": [
+                { "text": "はかなき　" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "に　そっと　ひかり　" },
+                { "text": "燃", "ruby": "も" },
+                { "text": "えていけ" }
+            ],
+            "translation": "Wahai cahaya, teruslah menyala pelan di dada yang rapuh ini."
+        },
+        {
+            "segments": [
+                { "text": "SHA LA LA　" },
+                { "text": "愛", "ruby": "いと" },
+                { "text": "しきひと　" },
+                { "text": "あなたもみえているの" }
+            ],
+            "translation": "Sha la la, sayangku, apakah kau juga melihatnya?"
+        },
+        {
+            "segments": [
+                { "text": "まばゆい　" },
+                { "text": "月", "ruby": "つき" },
+                { "text": "が　そっと　" },
+                { "text": "明日", "ruby": "あす" },
+                { "text": "を" },
+                { "text": "照", "ruby": "て" },
+                { "text": "らして" }
+            ],
+            "translation": "Bulan yang cemerlang perlahan menerangi hari esok,"
+        },
+        {
+            "segments": [
+                { "text": "強", "ruby": "つよ" },
+                { "text": "く　" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "く　" },
+                { "text": "輝", "ruby": "かがや" },
+                { "text": "いて" }
+            ],
+            "translation": "bersinarlah terang, makin terang."
+        }
+    ]
+}

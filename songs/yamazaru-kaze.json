@@ -1,0 +1,448 @@
+{
+    "id": "naruto-shippuden-op-17",
+    "title": "Kaze",
+    "artist": "Yamazaru",
+    "lines": [
+        {
+            "segments": [
+                { "text": "どんでんがえし　" },
+                { "text": "出", "ruby": "で" },
+                { "text": "たとこ" },
+                { "text": "勝負", "ruby": "しょうぶ" },
+                { "text": "　" },
+                { "text": "狙", "ruby": "ねら" },
+                { "text": "うは" },
+                { "text": "一等賞", "ruby": "いっとうしょう" }
+            ],
+            "translation": "Balikkan keadaan. Hadapi apa pun yang datang. Incar juara pertama."
+        },
+        {
+            "segments": [
+                { "text": "I Can Feel it　どんな" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "だって　" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "を" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じてる" }
+            ],
+            "translation": "Aku bisa merasakannya. Kapan pun, aku tetap percaya pada cahaya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "握", "ruby": "にぎ" },
+                { "text": "りしめた" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "がこぼれ" },
+                { "text": "落", "ruby": "お" },
+                { "text": "ちそうな" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "にかぎって" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "い" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "すの" }
+            ],
+            "translation": "Justru saat mimpi yang kugenggam hampir terlepas, aku teringat"
+        },
+        {
+            "segments": [
+                { "text": "あいつのあの" },
+                { "text": "優", "ruby": "やさ" },
+                { "text": "しい" },
+                { "text": "顔", "ruby": "かお" },
+                { "text": "　" },
+                { "text": "胸", "ruby": "むね" },
+                { "text": "の" },
+                { "text": "奥", "ruby": "おく" },
+                { "text": "がまた" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "くなれるの" }
+            ],
+            "translation": "wajah lembut orang itu. Jauh di dada, aku pun jadi kuat lagi."
+        },
+        {
+            "segments": [
+                { "text": "ブッキラボウの" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "に fire　グットくる" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "を" },
+                { "text": "掴", "ruby": "つか" },
+                { "text": "みたいんだ" }
+            ],
+            "translation": "Kobarkan api di hati yang kaku ini. Aku ingin meraih hari esok yang menggugah."
+        },
+        {
+            "segments": [
+                { "text": "まだ" },
+                { "text": "見", "ruby": "み" },
+                { "text": "ぬ" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "は" },
+                { "text": "怖", "ruby": "こわ" },
+                { "text": "くない　" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じた" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "でしょ　ほら Let's　try！" }
+            ],
+            "translation": "Dunia yang belum kulihat tak menakutkan. Itulah masa depan yang kau yakini, kan? Ayo, coba!"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "数", "ruby": "かぞ" },
+                { "text": "えきれないあの" },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "は　そうさ" },
+                { "text": "虹", "ruby": "にじ" },
+                { "text": "に" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わるだろう" }
+            ],
+            "translation": "Air mata yang tak terhitung itu pasti berubah jadi pelangi."
+        },
+        {
+            "segments": [
+                { "text": "抑", "ruby": "おさ" },
+                { "text": "えきれない" },
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみも　いつかは" },
+                { "text": "抱", "ruby": "だ" },
+                { "text": "きしめられるかな？" }
+            ],
+            "translation": "Mungkinkah kelak aku bisa memeluk kesedihan yang tak sanggup kutahan ini?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ヤワなハートが" },
+                { "text": "疼", "ruby": "うず" },
+                { "text": "きだしたら" }
+            ],
+            "translation": "Kalau hati yang rapuh ini mulai berdenyut nyeri,"
+        },
+        {
+            "segments": [
+                { "text": "ありったけ" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "にキスしてあげよう" }
+            ],
+            "translation": "mari cium hari esok dengan segenap hati."
+        },
+        {
+            "segments": [
+                { "text": "震", "ruby": "ふる" },
+                { "text": "えたままの" },
+                { "text": "小", "ruby": "ちい" },
+                { "text": "さな" },
+                { "text": "拳", "ruby": "こぶし" },
+                { "text": "を" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "くまた" },
+                { "text": "握", "ruby": "にぎ" },
+                { "text": "って" }
+            ],
+            "translation": "Kugenggam lagi erat kepalan kecil yang masih gemetar."
+        },
+        {
+            "segments": [
+                { "text": "どんでんがえし　" },
+                { "text": "出", "ruby": "で" },
+                { "text": "たとこ" },
+                { "text": "勝負", "ruby": "しょうぶ" },
+                { "text": "　" },
+                { "text": "狙", "ruby": "ねら" },
+                { "text": "うは" },
+                { "text": "一等賞", "ruby": "いっとうしょう" }
+            ],
+            "translation": "Balikkan keadaan. Hadapi apa pun yang datang. Incar juara pertama."
+        },
+        {
+            "segments": [
+                { "text": "I Can Feel it　どんな" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "だって　" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "を" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じてる" }
+            ],
+            "translation": "Aku bisa merasakannya. Kapan pun, aku tetap percaya pada cahaya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "メチャクチャに" },
+                { "text": "泣", "ruby": "な" },
+                { "text": "いて" },
+                { "text": "目", "ruby": "め" },
+                { "text": "を" },
+                { "text": "腫", "ruby": "は" },
+                { "text": "らした" },
+                { "text": "夜", "ruby": "よる" },
+                { "text": "が" },
+                { "text": "来", "ruby": "き" },
+                { "text": "たら　いつもみたいに" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "ってよ" }
+            ],
+            "translation": "Kalau datang malam ketika aku menangis sampai mataku bengkak, tertawalah seperti biasa."
+        },
+        {
+            "segments": [
+                { "text": "やっぱり" },
+                { "text": "一人", "ruby": "ひとり" },
+                { "text": "じゃ" },
+                { "text": "無理", "ruby": "むり" },
+                { "text": "みたい　" },
+                { "text": "負", "ruby": "ま" },
+                { "text": "けそうな" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "はまた" },
+                { "text": "叱", "ruby": "しか" },
+                { "text": "ってよ..." }
+            ],
+            "translation": "Ternyata aku memang tak bisa sendirian. Saat hampir kalah, tegur aku lagi…"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "喜怒哀楽", "ruby": "きどあいらく" },
+                { "text": "も" },
+                { "text": "上手", "ruby": "うま" },
+                { "text": "く" },
+                { "text": "使", "ruby": "つか" },
+                { "text": "い" },
+                { "text": "分", "ruby": "わ" },
+                { "text": "けられちゃいないのに" }
+            ],
+            "translation": "Aku bahkan belum pandai mengelola suka, marah, duka, dan gembira."
+        },
+        {
+            "segments": [
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "を" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "だと" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "うことはおかしいことですか？" }
+            ],
+            "translation": "Anehkah kalau aku menyanyikan mimpiku apa adanya?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ヤワなハートが" },
+                { "text": "動", "ruby": "うご" },
+                { "text": "き" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "したら" }
+            ],
+            "translation": "Begitu hati yang rapuh ini mulai bergerak,"
+        },
+        {
+            "segments": [
+                { "text": "後", "ruby": "あと" },
+                { "text": "はあたってくだけるだけだろ？" }
+            ],
+            "translation": "tinggal coba sekuat tenaga, apa pun hasilnya, kan?"
+        },
+        {
+            "segments": [
+                { "text": "ビビったままの" },
+                { "text": "小", "ruby": "ちい" },
+                { "text": "さな" },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "はポケットにしまって" }
+            ],
+            "translation": "Kusimpan air mata kecil yang masih gentar itu di saku."
+        },
+        {
+            "segments": [
+                { "text": "もしかしたら　まだやれるみたい　" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "は" },
+                { "text": "絶好調", "ruby": "ぜっこうちょう" }
+            ],
+            "translation": "Mungkin aku masih sanggup. Besok aku pasti prima."
+        },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "さない..." },
+                { "text": "決", "ruby": "けっ" },
+                { "text": "して" },
+                { "text": "譲", "ruby": "ゆず" },
+                { "text": "れない..." },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "がこの" },
+                { "text": "手", "ruby": "て" },
+                { "text": "にある" }
+            ],
+            "translation": "Tak akan kulepas lagi… tak akan kuserahkan… mimpi ini sudah dalam genggamanku."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ビー" },
+                { "text": "玉", "ruby": "だま" },
+                { "text": "くらいの" },
+                { "text": "小", "ruby": "ちい" },
+                { "text": "さなため" },
+                { "text": "息", "ruby": "いき" },
+                { "text": "は" }
+            ],
+            "translation": "Desahan sekecil kelereng ini"
+        },
+        {
+            "segments": [
+                { "text": "バケツ" },
+                { "text": "一杯", "ruby": "いっぱい" },
+                { "text": "に" },
+                { "text": "溢", "ruby": "あふ" },
+                { "text": "れてしまいそう" }
+            ],
+            "translation": "rasanya bisa memenuhi satu ember sampai meluap."
+        },
+        {
+            "segments": [
+                { "text": "ちょっとぐらいのデコボコの" },
+                { "text": "道", "ruby": "みち" },
+                { "text": "なら" }
+            ],
+            "translation": "Kalau jalannya cuma sedikit bergelombang,"
+        },
+        {
+            "segments": [
+                { "text": "目", "ruby": "め" },
+                { "text": "をつぶっちゃえば　" },
+                { "text": "歩", "ruby": "ある" },
+                { "text": "けるみたい" }
+            ],
+            "translation": "rasanya kita masih bisa berjalan meski memejamkan mata."
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らは" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "べるのさ" }
+            ],
+            "translation": "Kita bahkan bisa terbang."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ヤワなハートが" },
+                { "text": "疼", "ruby": "うず" },
+                { "text": "きだしたら" }
+            ],
+            "translation": "Kalau hati yang rapuh ini mulai berdenyut nyeri,"
+        },
+        {
+            "segments": [
+                { "text": "ありったけ" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "にキスしてあげよう" }
+            ],
+            "translation": "mari cium hari esok dengan segenap hati."
+        },
+        {
+            "segments": [
+                { "text": "震", "ruby": "ふる" },
+                { "text": "えたままの" },
+                { "text": "小", "ruby": "ちい" },
+                { "text": "さな" },
+                { "text": "拳", "ruby": "こぶし" },
+                { "text": "を" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "くまた" },
+                { "text": "握", "ruby": "にぎ" },
+                { "text": "って" }
+            ],
+            "translation": "Kugenggam lagi erat kepalan kecil yang masih gemetar."
+        },
+        {
+            "segments": [
+                { "text": "どんでんがえし　" },
+                { "text": "出", "ruby": "で" },
+                { "text": "たとこ" },
+                { "text": "勝負", "ruby": "しょうぶ" },
+                { "text": "　" },
+                { "text": "狙", "ruby": "ねら" },
+                { "text": "うは" },
+                { "text": "一等賞", "ruby": "いっとうしょう" }
+            ],
+            "translation": "Balikkan keadaan. Hadapi apa pun yang datang. Incar juara pertama."
+        },
+        {
+            "segments": [
+                { "text": "I Can Feel it　どんな" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "だって　" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "を" },
+                { "text": "信", "ruby": "しん" },
+                { "text": "じてる" }
+            ],
+            "translation": "Aku bisa merasakannya. Kapan pun, aku tetap percaya pada cahaya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ヤワなハートが" },
+                { "text": "動", "ruby": "うご" },
+                { "text": "き" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "したら" }
+            ],
+            "translation": "Begitu hati yang rapuh ini mulai bergerak,"
+        },
+        {
+            "segments": [
+                { "text": "後", "ruby": "あと" },
+                { "text": "はあたってくだけるだけだろ？" }
+            ],
+            "translation": "tinggal coba sekuat tenaga, apa pun hasilnya, kan?"
+        },
+        {
+            "segments": [
+                { "text": "ビビったままの" },
+                { "text": "小", "ruby": "ちい" },
+                { "text": "さな" },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "はポケットにしまって" }
+            ],
+            "translation": "Kusimpan air mata kecil yang masih gentar itu di saku."
+        },
+        {
+            "segments": [
+                { "text": "もしかしたら　まだやれるみたい　" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "は" },
+                { "text": "絶好調", "ruby": "ぜっこうちょう" }
+            ],
+            "translation": "Mungkin aku masih sanggup. Besok aku pasti prima."
+        },
+        {
+            "segments": [
+                { "text": "もう" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "さない..." },
+                { "text": "決", "ruby": "けっ" },
+                { "text": "して" },
+                { "text": "譲", "ruby": "ゆず" },
+                { "text": "れない..." },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "がこの" },
+                { "text": "手", "ruby": "て" },
+                { "text": "にある" }
+            ],
+            "translation": "Tak akan kulepas lagi… tak akan kuserahkan… mimpi ini sudah dalam genggamanku."
+        }
+    ]
+}

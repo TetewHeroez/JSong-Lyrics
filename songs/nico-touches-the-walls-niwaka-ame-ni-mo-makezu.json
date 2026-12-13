@@ -1,0 +1,360 @@
+{
+    "id": "naruto-shippuden-op-13",
+    "title": "Niwaka Ame ni mo Makezu",
+    "artist": "NICO Touches the Walls",
+    "lines": [
+        {
+            "segments": [
+                { "text": "柔", "ruby": "じゅう" },
+                { "text": "よく" },
+                { "text": "剛", "ruby": "ごう" },
+                { "text": "を" },
+                { "text": "制", "ruby": "せい" },
+                { "text": "しまして　" },
+                { "text": "剛", "ruby": "ごう" },
+                { "text": "よく" },
+                { "text": "柔", "ruby": "じゅう" },
+                { "text": "も" },
+                { "text": "断", "ruby": "た" },
+                { "text": "つ" }
+            ],
+            "translation": "Kelenturan bisa menundukkan kekuatan, dan kekuatan juga bisa mematahkan kelenturan."
+        },
+        {
+            "segments": [
+                { "text": "夢中", "ruby": "むちゅう" },
+                { "text": "で" },
+                { "text": "格好", "ruby": "かっこう" },
+                { "text": "つけたら" },
+                { "text": "　" },
+                { "text": "非常", "ruby": "ひじょう" },
+                { "text": "ベルが" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "る" }
+            ],
+            "translation": "Saat asyik bergaya, alarm darurat berbunyi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "五十歩", "ruby": "ごじゅっぽ" },
+                { "text": "以上", "ruby": "いじょう" },
+                { "text": "も" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "歩", "ruby": "ある" },
+                { "text": "いて　" },
+                { "text": "猪突猛進", "ruby": "ちょとつもうしん" },
+                { "text": "なスタイル" }
+            ],
+            "translation": "Berjalan lebih dari lima puluh langkah di depan. Gayanya menerjang tanpa pikir panjang."
+        },
+        {
+            "segments": [
+                { "text": "自由", "ruby": "じゆう" },
+                { "text": "で" },
+                { "text": "気分屋", "ruby": "きぶんや" },
+                { "text": "の" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "は　どうやったって" },
+                { "text": "無視", "ruby": "むし" }
+            ],
+            "translation": "Kau bebas dan gampang berubah suasana hati. Apa pun yang kulakukan, kau mengabaikanku."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "にも" },
+                { "text": "解", "ruby": "と" },
+                { "text": "けない" },
+                { "text": "謎", "ruby": "なぞ" },
+                { "text": "がある　" },
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "き" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "した" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "に" },
+                { "text": "震", "ruby": "ふる" },
+                { "text": "えてる" }
+            ],
+            "translation": "Ada teka-teki yang tak bisa dipecahkan siapa pun. Aku menggigil diterpa angin yang tiba-tiba berembus."
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "迷路", "ruby": "めいろ" },
+                { "text": "をほどいてやる" }
+            ],
+            "translation": "Akan kuurai labirin ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "が" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "った　" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "は" },
+                { "text": "雨", "ruby": "あめ" },
+                { "text": "かい？" }
+            ],
+            "translation": "Kau tertawa. Apa besok akan turun hujan?"
+        },
+        {
+            "segments": [
+                { "text": "聡明", "ruby": "そうめい" },
+                { "text": "な" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "が　チカチカヒカル" }
+            ],
+            "translation": "Cahaya jernih berkelip-kelip."
+        },
+        {
+            "segments": [
+                { "text": "目", "ruby": "め" },
+                { "text": "を" },
+                { "text": "凝", "ruby": "こ" },
+                { "text": "らさなくちゃ　" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "が" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わってしまう" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "に" }
+            ],
+            "translation": "Aku harus menatap lekat-lekat sebelum masa depan berubah."
+        },
+        {
+            "segments": [
+                { "text": "きっと　きっと" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "をさらっていく" }
+            ],
+            "translation": "Saat ini pasti, pasti akan tersapu pergi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "グーはパーに" },
+                { "text": "負", "ruby": "ま" },
+                { "text": "けまして　チョキはパーに" },
+                { "text": "勝", "ruby": "か" },
+                { "text": "つ" }
+            ],
+            "translation": "Batu kalah dari kertas, dan gunting menang melawan kertas."
+        },
+        {
+            "segments": [
+                { "text": "後出", "ruby": "あとだ" },
+                { "text": "ししようとしたら" },
+                { "text": "　" },
+                { "text": "非常", "ruby": "ひじょう" },
+                { "text": "ベルが" },
+                { "text": "鳴", "ruby": "な" },
+                { "text": "る" }
+            ],
+            "translation": "Saat aku coba menunjukkan pilihan setelah lawan, alarm darurat berbunyi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "五十手", "ruby": "ごじゅって" },
+                { "text": "以上", "ruby": "いじょう" },
+                { "text": "も" },
+                { "text": "先", "ruby": "さき" },
+                { "text": "を" },
+                { "text": "読", "ruby": "よ" },
+                { "text": "んでる　" },
+                { "text": "入念", "ruby": "にゅうねん" },
+                { "text": "なスタイル" }
+            ],
+            "translation": "Sudah kubaca lebih dari lima puluh langkah ke depan. Gayanya penuh perhitungan."
+        },
+        {
+            "segments": [
+                { "text": "地球", "ruby": "ちきゅう" },
+                { "text": "の" },
+                { "text": "異分子", "ruby": "いぶんし" },
+                { "text": "な" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "に　どう" },
+                { "text": "言", "ruby": "い" },
+                { "text": "ったって" },
+                { "text": "無理", "ruby": "むり" }
+            ],
+            "translation": "Kau seperti unsur asing di Bumi. Apa pun yang kukatakan, percuma."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "盾", "ruby": "たて" },
+                { "text": "に" },
+                { "text": "強固", "ruby": "きょうこ" },
+                { "text": "な" },
+                { "text": "錠", "ruby": "じょう" },
+                { "text": "をかけてんだ　" },
+                { "text": "矛", "ruby": "ほこ" },
+                { "text": "握", "ruby": "にぎ" },
+                { "text": "ったこの" },
+                { "text": "手", "ruby": "て" },
+                { "text": "は" },
+                { "text": "湿", "ruby": "しめ" },
+                { "text": "ってる" }
+            ],
+            "translation": "Kupasang gembok kokoh pada perisai. Tanganku yang menggenggam tombak terasa lembap."
+        },
+        {
+            "segments": [
+                { "text": "笑", "ruby": "わら" },
+                { "text": "われたって" },
+                { "text": "構", "ruby": "かま" },
+                { "text": "いやしないのさ" }
+            ],
+            "translation": "Kalau ditertawakan pun, aku tak peduli."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "罰", "ruby": "ばち" },
+                { "text": "が" },
+                { "text": "当", "ruby": "あ" },
+                { "text": "たった　やり" },
+                { "text": "直", "ruby": "なお" },
+                { "text": "せるかい？" }
+            ],
+            "translation": "Aku kena ganjarannya. Bisakah aku mulai lagi?"
+        },
+        {
+            "segments": [
+                { "text": "最後", "ruby": "さいご" },
+                { "text": "の" },
+                { "text": "切", "ruby": "き" },
+                { "text": "り" },
+                { "text": "札", "ruby": "ふだ" },
+                { "text": "　スガオヲサラセ" }
+            ],
+            "translation": "Inilah kartu truf terakhir. Tunjukkan wajah aslimu!"
+        },
+        {
+            "segments": [
+                { "text": "愛", "ruby": "あい" },
+                { "text": "を" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "わなくちゃ　" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "いが" },
+                { "text": "歪", "ruby": "ゆが" },
+                { "text": "んでしまう" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "に" }
+            ],
+            "translation": "Aku harus menyanyikan cinta sebelum perasaan ini menyimpang."
+        },
+        {
+            "segments": [
+                { "text": "ずっと　ずっと" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "を" },
+                { "text": "探", "ruby": "さが" },
+                { "text": "している" }
+            ],
+            "translation": "Selama ini, aku terus mencari saat ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "こうして" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "と" },
+                { "text": "出", "ruby": "で" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "うこと　そして" },
+                { "text": "夢中", "ruby": "むちゅう" },
+                { "text": "になること" }
+            ],
+            "translation": "Kita bertemu seperti ini, lalu jadi begitu terpikat."
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "がわかったって" },
+                { "text": "言", "ruby": "い" },
+                { "text": "うんだ" }
+            ],
+            "translation": "Siapa yang bisa bilang ia sudah tahu?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "が" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "った　" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "は" },
+                { "text": "雨", "ruby": "あめ" },
+                { "text": "かい？" }
+            ],
+            "translation": "Kau tertawa. Apa besok akan turun hujan?"
+        },
+        {
+            "segments": [
+                { "text": "聡明", "ruby": "そうめい" },
+                { "text": "な" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "が　チカチカヒカル" }
+            ],
+            "translation": "Cahaya jernih berkelip-kelip."
+        },
+        {
+            "segments": [
+                { "text": "目", "ruby": "め" },
+                { "text": "を" },
+                { "text": "凝", "ruby": "こ" },
+                { "text": "らさなくちゃ　" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "が" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わってしまう" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "に" }
+            ],
+            "translation": "Aku harus menatap lekat-lekat sebelum masa depan berubah."
+        },
+        {
+            "segments": [
+                { "text": "きっと　きっと" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "をさらっていく" }
+            ],
+            "translation": "Saat ini pasti, pasti akan tersapu pergi."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "とじゃなくちゃ" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "は" },
+                { "text": "渇", "ruby": "かわ" },
+                { "text": "いてしまうのかも" }
+            ],
+            "translation": "Kalau bukan bersamamu, masa depan mungkin akan mengering."
+        },
+        {
+            "segments": [
+                { "text": "急", "ruby": "いそ" },
+                { "text": "げ　きっと" },
+                { "text": "今", "ruby": "いま" },
+                { "text": "を" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "って" },
+                { "text": "行", "ruby": "ゆ" },
+                { "text": "く" }
+            ],
+            "translation": "Bergegaslah. Kita pasti melewati saat ini sambil tertawa."
+        }
+    ]
+}

@@ -1,0 +1,365 @@
+{
+    "id": "naruto-shippuden-op-09",
+    "title": "Lovers",
+    "artist": "7!!",
+    "lines": [
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "は" },
+                { "text": "今", "ruby": "いま" },
+                { "text": " " },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "流", "ruby": "なが" },
+                { "text": "した" }
+            ],
+            "translation": "Kini kau meneteskan air mata,"
+        },
+        {
+            "segments": [
+                { "text": "泣", "ruby": "な" },
+                { "text": "きじゃくる" },
+                { "text": "子供", "ruby": "こども" },
+                { "text": "のように" }
+            ],
+            "translation": "seperti anak kecil yang menangis tersedu-sedu."
+        },
+        {
+            "segments": [
+                { "text": "たとえ" },
+                { "text": "未来", "ruby": "あす" },
+                { "text": "が" },
+                { "text": "見", "ruby": "み" },
+                { "text": "えなくなっても" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "るよ" }
+            ],
+            "translation": "Meski hari esok tak lagi terlihat, aku akan melindungimu."
+        },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "見上", "ruby": "みあ" },
+                { "text": "げて" },
+                { "text": "ニラんだ" }
+            ],
+            "translation": "Kau mendongak menatap tajam langit musim panas."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "強", "ruby": "つよ" },
+                { "text": "がってばかりで" },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "は" },
+                { "text": "見", "ruby": "み" },
+                { "text": "せない" }
+            ],
+            "translation": "Kau selalu berpura-pura tegar dan menyembunyikan air mata,"
+        },
+        {
+            "segments": [
+                { "text": "本当", "ruby": "ほんとう" },
+                { "text": "はコワいくせに" }
+            ],
+            "translation": "padahal sebenarnya kau takut."
+        },
+        {
+            "segments": [
+                { "text": "大切", "ruby": "たいせつ" },
+                { "text": "なものを" },
+                { "text": "失", "ruby": "うしな" },
+                { "text": "わぬように" }
+            ],
+            "translation": "Agar yang berharga tak hilang,"
+        },
+        {
+            "segments": [
+                { "text": "必死", "ruby": "ひっし" },
+                { "text": "で" },
+                { "text": "走", "ruby": "はし" },
+                { "text": "り" },
+                { "text": "抜", "ruby": "ぬ" },
+                { "text": "けてきた" }
+            ],
+            "translation": "kau sudah berlari sekuat tenaga hingga sampai sejauh ini."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "いつだって" },
+                { "text": "長", "ruby": "なが" },
+                { "text": "い" },
+                { "text": "夜", "ruby": "よる" },
+                { "text": "をふたりで" },
+                { "text": "乗", "ruby": "の" },
+                { "text": "り" },
+                { "text": "越", "ruby": "こ" },
+                { "text": "えた" }
+            ],
+            "translation": "Kita selalu melewati malam-malam panjang berdua."
+        },
+        {
+            "segments": [
+                { "text": "このまま" },
+                { "text": "一緒", "ruby": "いっしょ" },
+                { "text": "にいるから" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "がってないで いいんだよ" }
+            ],
+            "translation": "Aku akan tetap bersamamu. Kau boleh berhenti berpura-pura kuat."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "は" },
+                { "text": "今", "ruby": "いま" },
+                { "text": " " },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "流", "ruby": "なが" },
+                { "text": "した" }
+            ],
+            "translation": "Kini kau meneteskan air mata,"
+        },
+        {
+            "segments": [
+                { "text": "泣", "ruby": "な" },
+                { "text": "きじゃくる" },
+                { "text": "子供", "ruby": "こども" },
+                { "text": "のように" }
+            ],
+            "translation": "seperti anak kecil yang menangis tersedu-sedu."
+        },
+        {
+            "segments": [
+                { "text": "たとえ" },
+                { "text": "未来", "ruby": "あす" },
+                { "text": "が" },
+                { "text": "見", "ruby": "み" },
+                { "text": "えなくなっても" },
+                { "text": "ススムよ" }
+            ],
+            "translation": "Meski hari esok tak lagi terlihat, aku akan tetap maju."
+        },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "見上", "ruby": "みあ" },
+                { "text": "げて" },
+                { "text": "サケんだ" }
+            ],
+            "translation": "Kau mendongak ke langit musim panas dan berteriak."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かがつぶやいた" },
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "のワナに" }
+            ],
+            "translation": "Kata-kata yang digumamkan seseorang jadi perangkap,"
+        },
+        {
+            "segments": [
+                { "text": "踊", "ruby": "おど" },
+                { "text": "るように" },
+                { "text": "惑", "ruby": "まど" },
+                { "text": "わされて" }
+            ],
+            "translation": "dan kau terombang-ambing seperti sedang menari."
+        },
+        {
+            "segments": [
+                { "text": "大切", "ruby": "たいせつ" },
+                { "text": "なものは" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "に" }
+            ],
+            "translation": "Yang berharga itu ada di dalam hati,"
+        },
+        {
+            "segments": [
+                { "text": "わかってた" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "なのに" }
+            ],
+            "translation": "padahal kau sudah mengetahuinya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "信", "ruby": "しん" },
+                { "text": "じることがコワくて" },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "を" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れた" }
+            ],
+            "translation": "Karena takut percaya, kau lupa caranya menangis."
+        },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "が" },
+                { "text": "背中", "ruby": "せなか" },
+                { "text": "を" },
+                { "text": "押", "ruby": "お" },
+                { "text": "した ふたりならきっとゆけるよ" }
+            ],
+            "translation": "Angin mendorong kita dari belakang. Kalau berdua, kita pasti bisa melangkah."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "く" },
+                { "text": "握", "ruby": "にぎ" },
+                { "text": "った" }
+            ],
+            "translation": "Kugenggam erat tanganmu,"
+        },
+        {
+            "segments": [
+                { "text": "無邪気", "ruby": "むじゃき" },
+                { "text": "な" },
+                { "text": "子供", "ruby": "こども" },
+                { "text": "のように" }
+            ],
+            "translation": "seperti anak kecil yang polos."
+        },
+        {
+            "segments": [
+                { "text": "たとえ" },
+                { "text": "時間", "ruby": "とき" },
+                { "text": "が" },
+                { "text": "現在", "ruby": "いま" },
+                { "text": "を" },
+                { "text": "奪", "ruby": "うば" },
+                { "text": "ってもススムよ" }
+            ],
+            "translation": "Sekalipun waktu merenggut saat ini, aku tetap akan maju."
+        },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "して" },
+                { "text": "走", "ruby": "はし" },
+                { "text": "った" }
+            ],
+            "translation": "Aku berlari menuju langit musim panas."
+        },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "目指", "ruby": "めざ" },
+                { "text": "して" },
+                { "text": "走", "ruby": "はし" },
+                { "text": "った" }
+            ],
+            "translation": "Aku berlari menuju langit musim panas."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "こんなにも" },
+                { "text": "広", "ruby": "ひろ" },
+                { "text": "い" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "で" }
+            ],
+            "translation": "Di dunia seluas ini,"
+        },
+        {
+            "segments": [
+                { "text": "一人", "ruby": "ひとり" },
+                { "text": "になってゆくのだろう" }
+            ],
+            "translation": "apakah pada akhirnya kita akan sendirian?"
+        },
+        {
+            "segments": [
+                { "text": "あふれそうな" },
+                { "text": "想", "ruby": "おも" },
+                { "text": "い" },
+                { "text": "受", "ruby": "う" },
+                { "text": "け" },
+                { "text": "止", "ruby": "と" },
+                { "text": "めてあげるよ" }
+            ],
+            "translation": "Perasaanmu yang hampir meluap itu akan kuterima."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "は" },
+                { "text": "今", "ruby": "いま" },
+                { "text": " " },
+                { "text": "涙", "ruby": "なみだ" },
+                { "text": "流", "ruby": "なが" },
+                { "text": "した" }
+            ],
+            "translation": "Kini kau meneteskan air mata,"
+        },
+        {
+            "segments": [
+                { "text": "泣", "ruby": "な" },
+                { "text": "きじゃくる" },
+                { "text": "子供", "ruby": "こども" },
+                { "text": "のように" }
+            ],
+            "translation": "seperti anak kecil yang menangis tersedu-sedu."
+        },
+        {
+            "segments": [
+                { "text": "たとえ" },
+                { "text": "未来", "ruby": "あす" },
+                { "text": "が" },
+                { "text": "見", "ruby": "み" },
+                { "text": "えなくなっても" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "るよ" }
+            ],
+            "translation": "Meski hari esok tak lagi terlihat, aku akan melindungimu."
+        },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "見上", "ruby": "みあ" },
+                { "text": "げて" },
+                { "text": "サケんだ" }
+            ],
+            "translation": "Kau mendongak ke langit musim panas dan berteriak."
+        },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "の" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "見上", "ruby": "みあ" },
+                { "text": "げて" },
+                { "text": "ニラんだ" }
+            ],
+            "translation": "Kau mendongak menatap tajam langit musim panas."
+        }
+    ]
+}

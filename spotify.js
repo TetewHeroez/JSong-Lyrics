@@ -7,7 +7,7 @@
     'use strict';
 
     const $ = (sel) => document.querySelector(sel);
-    const userProfile = $('#spotify-user');
+    const userProfile = $('#spotify-profile');
     const userAvatar = $('#spotify-avatar');
     const userName = $('#spotify-name');
     
@@ -30,7 +30,7 @@
             
             // 1. Tampilkan Profil
             if (data.profile) {
-                userProfile.style.display = 'flex';
+                userProfile.hidden = false;
                 userName.textContent = data.profile.name || 'Spotify User';
                 if (data.profile.avatarUrl) {
                     userAvatar.src = data.profile.avatarUrl;

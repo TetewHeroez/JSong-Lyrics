@@ -1,0 +1,330 @@
+{
+    "id": "naruto-shippuden-op-16",
+    "title": "Silhouette",
+    "artist": "KANA-BOON",
+    "lines": [
+        {
+            "segments": [
+                { "text": "いっせーのーせで" },
+                { "text": "踏", "ruby": "ふ" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "むゴーライン" }
+            ],
+            "translation": "Dalam satu aba-aba, kita melangkah ke garis awal."
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らは" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "もまだ" },
+                { "text": "知", "ruby": "し" },
+                { "text": "らぬ" }
+            ],
+            "translation": "Kita masih belum tahu, belum tahu apa-apa."
+        },
+        {
+            "segments": [
+                { "text": "一線", "ruby": "いっせん" },
+                { "text": "越", "ruby": "こ" },
+                { "text": "えて" },
+                { "text": "振", "ruby": "ふ" },
+                { "text": "り" },
+                { "text": "返", "ruby": "かえ" },
+                { "text": "るともうない" }
+            ],
+            "translation": "Begitu kulewati batas dan menoleh, garisnya sudah tak terlihat."
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らは" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "もまだ" },
+                { "text": "知", "ruby": "し" },
+                { "text": "らぬ" }
+            ],
+            "translation": "Kita masih belum tahu, belum tahu apa-apa."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "うだってうだってうだってく" }
+            ],
+            "translation": "Kita kepanasan, kepanasan, terus kepanasan."
+        },
+        {
+            "segments": [
+                { "text": "煌", "ruby": "きら" },
+                { "text": "めく" },
+                { "text": "汗", "ruby": "あせ" },
+                { "text": "がこぼれるのさ" }
+            ],
+            "translation": "Keringat yang berkilau pun menetes."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えてないこともたくさんあっただろう" }
+            ],
+            "translation": "Pasti banyak hal yang tak lagi kita ingat, kan?"
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "も" },
+                { "text": "彼", "ruby": "かれ" },
+                { "text": "もシルエット" }
+            ],
+            "translation": "Semua orang jadi siluet."
+        },
+        {
+            "segments": [
+                { "text": "大事", "ruby": "だいじ" },
+                { "text": "にしてたもの、" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れたフリをしたんだよ" }
+            ],
+            "translation": "Hal-hal yang dulu kusayangi, pura-pura kulupakan."
+        },
+        {
+            "segments": [
+                { "text": "なにもないよ、" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "えるさ" }
+            ],
+            "translation": "Tak ada apa-apa. Aku masih bisa tertawa."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "いっせーのーで、" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "い" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "す" },
+                { "text": "少年", "ruby": "しょうねん" }
+            ],
+            "translation": "Begitu aba-aba terdengar, aku teringat diriku saat masih bocah."
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らは" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "もかもを" },
+                { "text": "欲", "ruby": "ほ" },
+                { "text": "しがった" }
+            ],
+            "translation": "Dulu kita menginginkan segalanya."
+        },
+        {
+            "segments": [
+                { "text": "わかってるって、あぁ" },
+                { "text": "気", "ruby": "き" },
+                { "text": "づいてるって" }
+            ],
+            "translation": "Aku tahu kok. Ah, aku sudah sadar."
+        },
+        {
+            "segments": [
+                { "text": "時計", "ruby": "とけい" },
+                { "text": "の" },
+                { "text": "針", "ruby": "はり" },
+                { "text": "は" },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "は" },
+                { "text": "止", "ruby": "と" },
+                { "text": "まらない" }
+            ],
+            "translation": "Jarum jam dan hari-hari tak berhenti."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "奪", "ruby": "うば" },
+                { "text": "って" },
+                { "text": "奪", "ruby": "うば" },
+                { "text": "って" },
+                { "text": "奪", "ruby": "うば" },
+                { "text": "ってく" }
+            ],
+            "translation": "Terus merebut, merebut, merebut,"
+        },
+        {
+            "segments": [
+                { "text": "流", "ruby": "なが" },
+                { "text": "れる" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "と" },
+                { "text": "記憶", "ruby": "きおく" }
+            ],
+            "translation": "waktu dan kenangan yang mengalir."
+        },
+        {
+            "segments": [
+                { "text": "遠", "ruby": "とお" },
+                { "text": "く" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "く　" },
+                { "text": "遠", "ruby": "とお" },
+                { "text": "くになって" }
+            ],
+            "translation": "Makin jauh, jauh, terus menjauh."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えてないこともたくさんあっただろう" }
+            ],
+            "translation": "Pasti banyak hal yang tak lagi kita ingat, kan?"
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "も" },
+                { "text": "彼", "ruby": "かれ" },
+                { "text": "もシルエット" }
+            ],
+            "translation": "Semua orang jadi siluet."
+        },
+        {
+            "segments": [
+                { "text": "恐", "ruby": "おそ" },
+                { "text": "れてやまぬこと、" },
+                { "text": "知", "ruby": "し" },
+                { "text": "らないフリをしたんだよ" }
+            ],
+            "translation": "Aku pura-pura tak tahu hal yang terus kutakuti."
+        },
+        {
+            "segments": [
+                { "text": "なにもないよ、" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "えるさ" }
+            ],
+            "translation": "Tak ada apa-apa. Aku masih bisa tertawa."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ひらりとひらりと" },
+                { "text": "舞", "ruby": "ま" },
+                { "text": "ってる" }
+            ],
+            "translation": "Melayang ringan, melayang ringan,"
+        },
+        {
+            "segments": [
+                { "text": "木", "ruby": "こ" },
+                { "text": "の" },
+                { "text": "葉", "ruby": "は" },
+                { "text": "の" },
+                { "text": "様", "ruby": "よう" },
+                { "text": "に" },
+                { "text": "憂", "ruby": "うれ" },
+                { "text": "うことなく" },
+                { "text": "焦燥", "ruby": "しょうそう" },
+                { "text": "もなく" },
+                { "text": "過", "ruby": "す" },
+                { "text": "ごしていたいよ" }
+            ],
+            "translation": "Aku ingin menjalani hari seperti daun itu, bebas dari cemas dan gelisah."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "覚", "ruby": "おぼ" },
+                { "text": "えてないこともたくさんあったけど" }
+            ],
+            "translation": "Walau banyak yang tak lagi kuingat,"
+        },
+        {
+            "segments": [
+                { "text": "きっとずっと" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わらないものがあることを" }
+            ],
+            "translation": "pasti ada hal yang takkan pernah berubah."
+        },
+        {
+            "segments": [
+                { "text": "教", "ruby": "おし" },
+                { "text": "えてくれたあなたは" },
+                { "text": "消", "ruby": "き" },
+                { "text": "えぬ" },
+                { "text": "消", "ruby": "き" },
+                { "text": "えぬシルエット" }
+            ],
+            "translation": "Kau yang mengajariku itu adalah siluet yang tak pudar, tak pudar."
+        },
+        {
+            "segments": [
+                { "text": "大事", "ruby": "だいじ" },
+                { "text": "にしたいもの" },
+                { "text": "持", "ruby": "も" },
+                { "text": "って" },
+                { "text": "大人", "ruby": "おとな" },
+                { "text": "になるんだ" }
+            ],
+            "translation": "Kita tumbuh dewasa sambil membawa hal-hal yang ingin kita jaga."
+        },
+        {
+            "segments": [
+                { "text": "どんな" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "も" },
+                { "text": "離", "ruby": "はな" },
+                { "text": "さずに" },
+                { "text": "守", "ruby": "まも" },
+                { "text": "り" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けよう" }
+            ],
+            "translation": "Apa pun yang terjadi, mari kita genggam dan terus jaga semuanya."
+        },
+        {
+            "segments": [
+                { "text": "そしたらいつの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "にか" }
+            ],
+            "translation": "Lalu suatu hari nanti,"
+        },
+        {
+            "segments": [
+                { "text": "なにもかもを" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "えるさ" }
+            ],
+            "translation": "kita akan bisa menertawakan semuanya."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ひらりとひらりと" },
+                { "text": "舞", "ruby": "ま" },
+                { "text": "ってる" }
+            ],
+            "translation": "Melayang ringan, melayang ringan,"
+        },
+        {
+            "segments": [
+                { "text": "木", "ruby": "こ" },
+                { "text": "の" },
+                { "text": "葉", "ruby": "は" },
+                { "text": "が" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "んでゆく" }
+            ],
+            "translation": "dedaunan pun terbang menjauh."
+        }
+    ]
+}
