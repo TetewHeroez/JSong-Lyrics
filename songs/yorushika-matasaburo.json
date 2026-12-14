@@ -1,0 +1,416 @@
+{
+    "id": "yorushika-matasaburo",
+    "title": "Matasaburo",
+    "artist": "Yorushika",
+    "lines": [
+        {
+            "segments": [
+                { "text": "水溜", "ruby": "みずたま" },
+                { "text": "りに" },
+                { "text": "足", "ruby": "あし" },
+                { "text": "を" },
+                { "text": "突", "ruby": "つ" },
+                { "text": "っ" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んで" }
+            ],
+            "translation": "Mencelupkan kaki ke dalam genangan air"
+        },
+        {
+            "segments": [
+                { "text": "貴方", "ruby": "あなた" },
+                { "text": "は" },
+                { "text": "大", "ruby": "おお" },
+                { "text": "きなあくびをする" }
+            ],
+            "translation": "Kau menguap dengan lebar"
+        },
+        {
+            "segments": [
+                { "text": "酷", "ruby": "ひど" },
+                { "text": "い" },
+                { "text": "嵐", "ruby": "あらし" },
+                { "text": "を" },
+                { "text": "呼", "ruby": "よ" },
+                { "text": "んで" },
+                { "text": "欲", "ruby": "ほ" },
+                { "text": "しいんだ" }
+            ],
+            "translation": "Aku ingin kau memanggil badai yang dahsyat"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "も" },
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "き" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "ばすほどの" }
+            ],
+            "translation": "Yang cukup kuat untuk meniup terbang langit ini juga"
+        },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "を" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "っていたんだ" }
+            ],
+            "translation": "Aku sudah menanti angin itu"
+        },
+        {
+            "segments": [
+                { "text": "何", "ruby": "なに" },
+                { "text": "もない" },
+                { "text": "生活", "ruby": "せいかつ" },
+                { "text": "は" }
+            ],
+            "translation": "Kehidupan yang hampa tanpa apa-apa ini"
+        },
+        {
+            "segments": [
+                { "text": "きっと" },
+                { "text": "退屈", "ruby": "たいくつ" },
+                { "text": "過", "ruby": "す" },
+                { "text": "ぎるから" }
+            ],
+            "translation": "Pasti terasa terlalu membosankan"
+        },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "を" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "っていたんだ" }
+            ],
+            "translation": "Aku sudah menanti angin itu"
+        },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "を" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "っていたんだ" }
+            ],
+            "translation": "Aku sudah menanti angin itu"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "けば" },
+                { "text": "青", "ruby": "あお" },
+                { "text": "嵐", "ruby": "あらし" }
+            ],
+            "translation": "Jika berhembus, badai musim panas yang segar"
+        },
+        {
+            "segments": [
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "も" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "ばしてしまえ" }
+            ],
+            "translation": "Tiup terbangkan saja kata-kata juga"
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "も" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "言", "ruby": "い" },
+                { "text": "えぬほど" }
+            ],
+            "translation": "Hingga tak seorang pun bisa berkata apa-apa"
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らを" },
+                { "text": "呑", "ruby": "の" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んでゆけ" }
+            ],
+            "translation": "Telanlah kami semua"
+        },
+        {
+            "segments": [
+                { "text": "どっどど　どどうど" }
+            ],
+            "translation": "Doddodo dodoudo (deru angin)"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "を" },
+                { "text": "呼", "ruby": "よ" },
+                { "text": "ぶって" },
+                { "text": "本当", "ruby": "ほんとう" },
+                { "text": "なんだね" }
+            ],
+            "translation": "Ternyata kau memang memanggil angin, ya"
+        },
+        {
+            "segments": [
+                { "text": "目", "ruby": "め" },
+                { "text": "を" },
+                { "text": "丸", "ruby": "まる" },
+                { "text": "くした" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "がそう" },
+                { "text": "聞", "ruby": "き" },
+                { "text": "いたから" }
+            ],
+            "translation": "Karena aku bertanya demikian dengan mata terbelalak"
+        },
+        {
+            "segments": [
+                { "text": "ぶっきらぼうに" },
+                { "text": "貴方", "ruby": "あなた" },
+                { "text": "は" },
+                { "text": "言", "ruby": "い" },
+                { "text": "った" }
+            ],
+            "translation": "Dengan nada ketus kau berkata"
+        },
+        {
+            "segments": [
+                { "text": "「" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "もかも" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "いのままだぜ」" }
+            ],
+            "translation": "\"Segalanya sesuai kehendakku, tahu\""
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "を" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "っていたんだ" }
+            ],
+            "translation": "Aku sudah menanti angin itu"
+        },
+        {
+            "segments": [
+                { "text": "型", "ruby": "かた" },
+                { "text": "に" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "った" },
+                { "text": "社会", "ruby": "しゃかい" },
+                { "text": "は" }
+            ],
+            "translation": "Masyarakat yang tercetak dalam cetakan kaku ini"
+        },
+        {
+            "segments": [
+                { "text": "随分", "ruby": "ずいぶん" },
+                { "text": "窮屈", "ruby": "きゅうくつ" },
+                { "text": "すぎるから" }
+            ],
+            "translation": "Karena terasa terlalu menyesakkan"
+        },
+        {
+            "segments": [
+                { "text": "「それじゃもっと" },
+                { "text": "酷", "ruby": "ひど" },
+                { "text": "い" },
+                { "text": "雨", "ruby": "あめ" },
+                { "text": "を！" }
+            ],
+            "translation": "\"Kalau begitu, hujan yang lebih deras lagi!"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "気分", "ruby": "きぶん" },
+                { "text": "も" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "ばす" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "を」" }
+            ],
+            "translation": "Angin yang meniup pergi perasaan ini juga\""
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "けば" },
+                { "text": "青", "ruby": "あお" },
+                { "text": "嵐", "ruby": "あらし" }
+            ],
+            "translation": "Jika berhembus, badai musim panas yang segar"
+        },
+        {
+            "segments": [
+                { "text": "何", "ruby": "なに" },
+                { "text": "もかも" },
+                { "text": "捨", "ruby": "す" },
+                { "text": "ててしまえ" }
+            ],
+            "translation": "Buang saja semuanya"
+        },
+        {
+            "segments": [
+                { "text": "今", "ruby": "いま" },
+                { "text": "に" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らこのままじゃ" }
+            ],
+            "translation": "Jika kita terus begini, sebentar lagi"
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かも" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れてしまう" }
+            ],
+            "translation": "Kita akan melupakan siapa diri kita"
+        },
+        {
+            "segments": [
+                { "text": "青", "ruby": "あお" },
+                { "text": "い" },
+                { "text": "胡桃", "ruby": "くるみ" },
+                { "text": "も" },
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "き" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "ばせ" }
+            ],
+            "translation": "Tiup terbangkan juga buah kenari hijau itu"
+        },
+        {
+            "segments": [
+                { "text": "酸", "ruby": "す" },
+                { "text": "っぱいかりんも" },
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "き" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "ばせ" }
+            ],
+            "translation": "Tiup terbangkan juga buah kuince yang masam itu"
+        },
+        {
+            "segments": [
+                { "text": "もっと" },
+                { "text": "大", "ruby": "おお" },
+                { "text": "きく　" },
+                { "text": "酷", "ruby": "ひど" },
+                { "text": "く" },
+                { "text": "大", "ruby": "おお" },
+                { "text": "きく" }
+            ],
+            "translation": "Lebih besar lagi, lebih dahsyat lagi"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "街", "ruby": "まち" },
+                { "text": "を" },
+                { "text": "壊", "ruby": "こわ" },
+                { "text": "す" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "を" }
+            ],
+            "translation": "Angin yang menghancurkan kota ini"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "吹", "ruby": "ふ" },
+                { "text": "けよ" },
+                { "text": "青", "ruby": "あお" },
+                { "text": "嵐", "ruby": "あらし" }
+            ],
+            "translation": "Berhembuslah, badai musim panas"
+        },
+        {
+            "segments": [
+                { "text": "何", "ruby": "なに" },
+                { "text": "もかも" },
+                { "text": "捨", "ruby": "す" },
+                { "text": "ててしまえ" }
+            ],
+            "translation": "Buang saja semuanya"
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみも" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "も" }
+            ],
+            "translation": "Kesedihan maupun mimpi"
+        },
+        {
+            "segments": [
+                { "text": "全", "ruby": "すべ" },
+                { "text": "て" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "ばしてゆけ、" },
+                { "text": "又", "ruby": "また" },
+                { "text": "三郎", "ruby": "さぶろう" }
+            ],
+            "translation": "Terbangkan semuanya pergi, Matasaburo"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "行", "ruby": "い" },
+                { "text": "けば" },
+                { "text": "永", "ruby": "なが" },
+                { "text": "い" },
+                { "text": "道", "ruby": "みち" }
+            ],
+            "translation": "Jika melangkah, jalan yang panjang terbentang"
+        },
+        {
+            "segments": [
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "が" },
+                { "text": "貴方", "ruby": "あなた" },
+                { "text": "の" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "だ" }
+            ],
+            "translation": "Kata-kata adalah anginmu"
+        },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "も" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "言", "ruby": "い" },
+                { "text": "えぬほど" }
+            ],
+            "translation": "Hingga tak seorang pun bisa berkata apa-apa"
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らを" },
+                { "text": "呑", "ruby": "の" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んでゆけ" }
+            ],
+            "translation": "Telanlah kami semua"
+        },
+        {
+            "segments": [
+                { "text": "どっどど　どどうど" }
+            ],
+            "translation": "Doddodo dodoudo (deru angin)"
+        }
+    ]
+}

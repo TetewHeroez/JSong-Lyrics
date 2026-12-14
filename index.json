@@ -247,6 +247,79 @@
         }
     },
     {
+        "id": "minami-amewomatsu",
+        "title": "Ame wo Matsu,",
+        "titleJa": "アメヲマツ、",
+        "artist": "Minami",
+        "albumId": "other",
+        "file": "songs/minami-amewomatsu.json",
+        "spotifyId": "0UtSPZyW63m5ZHODCwhakB",
+        "lyricsUrl": "https://www.uta-net.com/song/287451/",
+        "stats": {
+            "album": "アメヲマツ、",
+            "releaseDate": "2020-07-01",
+            "durationMs": 294161
+        }
+    },
+    {
+        "id": "back-number-suiheisen",
+        "title": "Suiheisen",
+        "titleJa": "水平線",
+        "artist": "back number",
+        "albumId": "other",
+        "file": "songs/back-number-suiheisen.json",
+        "spotifyId": "5m1i6hq7dmRlp3c1utE48L",
+        "stats": {
+            "album": "水平線",
+            "releaseDate": "2021-08-13",
+            "durationMs": 285396
+        }
+    },
+    {
+        "id": "tsukuyomi-ikiruyosuga",
+        "title": "Reason for existence",
+        "titleJa": "生きるよすが",
+        "artist": "Tsukuyomi",
+        "albumId": "other",
+        "file": "songs/tsukuyomi-ikiruyosuga.json",
+        "spotifyId": "6wuj7kT7v4pq9A7GhCnqhZ",
+        "stats": {
+            "album": "生きるよすが",
+            "releaseDate": "2022-01-26",
+            "durationMs": 241733
+        }
+    },
+    {
+        "id": "fantasticyouth-aonoshioriuta",
+        "title": "Ao no Shioriuta",
+        "titleJa": "青ノ栞歌",
+        "artist": "FantasticYouth, Wolpis Carter",
+        "albumId": "other",
+        "file": "songs/fantasticyouth-aonoshioriuta.json",
+        "spotifyId": "1exx3gc3XTxlD5WGELNqgy",
+        "lyricsUrl": "https://www.uta-net.com/song/370887/",
+        "stats": {
+            "album": "青ノ栞歌",
+            "releaseDate": "2022-09-02",
+            "durationMs": 212377
+        }
+    },
+    {
+        "id": "yorushika-matasaburo",
+        "title": "Matasaburo",
+        "titleJa": "又三郎",
+        "artist": "Yorushika",
+        "albumId": "other",
+        "file": "songs/yorushika-matasaburo.json",
+        "spotifyId": "3WtIXrla0ovC9MOIY78Vr8",
+        "lyricsUrl": "https://www.uta-net.com/song/302605/",
+        "stats": {
+            "album": "又三郎",
+            "releaseDate": "2021-06-07",
+            "durationMs": 227731
+        }
+    },
+    {
         "id": "naruto-op-01",
         "title": "R★O★C★K★S",
         "artist": "HOUND DOG",

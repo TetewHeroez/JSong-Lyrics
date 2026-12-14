@@ -1,0 +1,474 @@
+{
+    "id": "minami-amewomatsu",
+    "title": "Ame wo Matsu,",
+    "artist": "Minami",
+    "lines": [
+        {
+            "segments": [
+                { "text": "過去", "ruby": "かこ" },
+                { "text": "形", "ruby": "けい" },
+                { "text": "フィルムに" },
+                { "text": "縋", "ruby": "すが" },
+                { "text": "った" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "らは" }
+            ],
+            "translation": "Kami yang bergantung pada film masa lalu"
+        },
+        {
+            "segments": [
+                { "text": "舵取", "ruby": "かじと" },
+                { "text": "り" },
+                { "text": "粘土", "ruby": "ねんど" },
+                { "text": "に" },
+                { "text": "飲", "ruby": "の" },
+                { "text": "まれていつしか" },
+                { "text": "固", "ruby": "かた" },
+                { "text": "まっていくようで" }
+            ],
+            "translation": "Seolah tertelan tanah liat yang mengendalikan arah, tanpa sadar perlahan membatu"
+        },
+        {
+            "segments": [
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "税", "ruby": "ぜい" },
+                { "text": "が　" },
+                { "text": "足", "ruby": "た" },
+                { "text": "りなくなっていってさ" }
+            ],
+            "translation": "Pajak kata-kata kian terasa kurang"
+        },
+        {
+            "segments": [
+                { "text": "書", "ruby": "か" },
+                { "text": "き" },
+                { "text": "殴", "ruby": "なぐ" },
+                { "text": "り" },
+                { "text": "漁", "ruby": "あさ" },
+                { "text": "った" },
+                { "text": "下", "ruby": "した" },
+                { "text": "書", "ruby": "が" },
+                { "text": "きをそっと" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "く" },
+                { "text": "塗", "ruby": "ぬ" },
+                { "text": "りつぶす" }
+            ],
+            "translation": "Kucoret-coret penuh dan kulabur kuat draf yang kuacak-acak tadi"
+        },
+        {
+            "segments": [
+                { "text": "平気", "ruby": "へいき" },
+                { "text": "だよきっと" },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かが　" },
+                { "text": "透明", "ruby": "とうめい" },
+                { "text": "人間", "ruby": "にんげん" },
+                { "text": "あてにした" }
+            ],
+            "translation": "Tak apa kok, pasti seseorang mengandalkan si manusia transparan"
+        },
+        {
+            "segments": [
+                { "text": "ああやっぱ" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "もだめだな" }
+            ],
+            "translation": "Ah, ternyata hari ini pun aku masih tidak becus"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "ファインダー" },
+                { "text": "越", "ruby": "ご" },
+                { "text": "しのかわききってた" }
+            ],
+            "translation": "Lewat jendela bidik yang terasa kering kerontang"
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "にアメ" },
+                { "text": "降", "ruby": "ふ" },
+                { "text": "らせてくれないか" }
+            ],
+            "translation": "Maukah kau turunkan hujan untukku?"
+        },
+        {
+            "segments": [
+                { "text": "何度", "ruby": "なんど" },
+                { "text": "塗", "ruby": "ぬ" },
+                { "text": "り" },
+                { "text": "替", "ruby": "か" },
+                { "text": "えても　" },
+                { "text": "濁", "ruby": "にご" },
+                { "text": "ってしまって" }
+            ],
+            "translation": "Berapa kali pun kuulas ulang warnanya, tetap saja menjadi keruh"
+        },
+        {
+            "segments": [
+                { "text": "今", "ruby": "いま" },
+                { "text": "はもう" },
+                { "text": "届", "ruby": "とど" },
+                { "text": "かなくなったリリック" }
+            ],
+            "translation": "Lirik yang kini tak lagi mampu tersampaikan"
+        },
+        {
+            "segments": [
+                { "text": "曖昧", "ruby": "あいまい" },
+                { "text": "な" },
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "捻", "ruby": "ひね" },
+                { "text": "り" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "しては" }
+            ],
+            "translation": "Memeras kata-kata yang serba samar"
+        },
+        {
+            "segments": [
+                { "text": "固", "ruby": "かた" },
+                { "text": "まりかけながらまだ" },
+                { "text": "足", "ruby": "た" },
+                { "text": "りないとなんて" }
+            ],
+            "translation": "Sambil nyaris membeku, masih saja mengeluh belum cukup"
+        },
+        {
+            "segments": [
+                { "text": "本当", "ruby": "ほんとう" },
+                { "text": "、" },
+                { "text": "虚", "ruby": "むな" },
+                { "text": "しくなってしまったのでしょう" }
+            ],
+            "translation": "Sungguh, semuanya jadi terasa begitu hampa, bukan?"
+        },
+        {
+            "segments": [
+                { "text": "普遍", "ruby": "ふへん" },
+                { "text": "化", "ruby": "か" },
+                { "text": "には" },
+                { "text": "見", "ruby": "み" },
+                { "text": "向", "ruby": "む" },
+                { "text": "きもしないようだ" }
+            ],
+            "translation": "Sepertinya sama sekali tak melirik pada hal yang serba umum"
+        },
+        {
+            "segments": [
+                { "text": "雨", "ruby": "あめ" },
+                { "text": "に" },
+                { "text": "交", "ruby": "まじ" },
+                { "text": "えないでいて" }
+            ],
+            "translation": "Janganlah bercampur dengan hujan"
+        },
+        {
+            "segments": [
+                { "text": "使", "ruby": "つか" },
+                { "text": "いすぎてしまったエキを" },
+                { "text": "無駄", "ruby": "むだ" },
+                { "text": "にはしないで" },
+                { "text": "欲", "ruby": "ほ" },
+                { "text": "しくて" }
+            ],
+            "translation": "Karena aku tak ingin cairan yang sudah terlalu banyak kupakai ini terbuang sia-sia"
+        },
+        {
+            "segments": [
+                { "text": "好", "ruby": "す" },
+                { "text": "きなものが" },
+                { "text": "青", "ruby": "あお" },
+                { "text": "に" },
+                { "text": "飲", "ruby": "の" },
+                { "text": "まれて" },
+                { "text": "消", "ruby": "き" },
+                { "text": "えてった" }
+            ],
+            "translation": "Hal-hal yang kusukai tertelan warna biru lalu menghilang"
+        },
+        {
+            "segments": [
+                { "text": "安価", "ruby": "あんか" },
+                { "text": "推理", "ruby": "すいり" },
+                { "text": "自称", "ruby": "じしょう" },
+                { "text": "名探偵", "ruby": "めいたんてい" },
+                { "text": "いなくなれ" }
+            ],
+            "translation": "Enyahlah para detektif gadungan dengan deduksi murahan"
+        },
+        {
+            "segments": [
+                { "text": "ショーウィンドウ" },
+                { "text": "伝", "ruby": "つた" },
+                { "text": "うアメがかわき" }
+            ],
+            "translation": "Hujan yang menetes di etalase kaca mengering"
+        },
+        {
+            "segments": [
+                { "text": "やがてやみ" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "がってしまう" },
+                { "text": "前", "ruby": "まえ" },
+                { "text": "に" }
+            ],
+            "translation": "Sebelum akhirnya reda dan berhenti sepenuhnya"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "USBにそっと　" },
+                { "text": "閉", "ruby": "しま" },
+                { "text": "っておくよ" }
+            ],
+            "translation": "Kusimpan diam-diam di dalam USB"
+        },
+        {
+            "segments": [
+                { "text": "いつかあの" },
+                { "text": "日", "ruby": "ひ" },
+                { "text": "の" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "、" },
+                { "text": "愛", "ruby": "あい" },
+                { "text": "してね。" }
+            ],
+            "translation": "Suatu hari nanti, cintailah diriku di hari itu, ya."
+        },
+        {
+            "segments": [
+                { "text": "誤魔化", "ruby": "ごまか" },
+                { "text": "してはアメのせいに" }
+            ],
+            "translation": "Berusaha berkelit dan menyalahkan hujan"
+        },
+        {
+            "segments": [
+                { "text": "少", "ruby": "すこ" },
+                { "text": "しゼロがさみしくなった" }
+            ],
+            "translation": "Angka nol terasa sedikit lebih sepi"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "はもう" },
+                { "text": "二度", "ruby": "にど" },
+                { "text": "と" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "らない　" },
+                { "text": "戻", "ruby": "もど" },
+                { "text": "れない　" },
+                { "text": "帰", "ruby": "かえ" },
+                { "text": "れないよ" }
+            ],
+            "translation": "Kau takkan pernah kembali lagi, tak bisa kembali, tak bisa pulang"
+        },
+        {
+            "segments": [
+                { "text": "はやくはやくはやくしなきゃ" }
+            ],
+            "translation": "Cepat, cepat, harus cepat!"
+        },
+        {
+            "segments": [
+                { "text": "こんなになるまで" }
+            ],
+            "translation": "Sampai jadi seperti ini"
+        },
+        {
+            "segments": [
+                { "text": "息継", "ruby": "いきつ" },
+                { "text": "ぎ" },
+                { "text": "我慢", "ruby": "がまん" },
+                { "text": "してた" },
+                { "text": "事", "ruby": "こと" }
+            ],
+            "translation": "Hal-hal yang kutahan hingga kehabisan napas"
+        },
+        {
+            "segments": [
+                { "text": "邪魔", "ruby": "じゃま" },
+                { "text": "するスクリーンセーバー" }
+            ],
+            "translation": "Screensaver yang mengganggu"
+        },
+        {
+            "segments": [
+                { "text": "絶対", "ruby": "ぜったい" },
+                { "text": "忘", "ruby": "わす" },
+                { "text": "れたくない。" }
+            ],
+            "translation": "Sama sekali tak ingin kulupakan."
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "明日", "ruby": "あした" },
+                { "text": "ファインダー" },
+                { "text": "越", "ruby": "ご" },
+                { "text": "しが　" },
+                { "text": "曇", "ruby": "くも" },
+                { "text": "っていたら" }
+            ],
+            "translation": "Jika esok pemandangan di balik lensa tampak mendung"
+        },
+        {
+            "segments": [
+                { "text": "そっと" },
+                { "text": "笑", "ruby": "わら" },
+                { "text": "い" },
+                { "text": "掛", "ruby": "か" },
+                { "text": "けてくれないか" }
+            ],
+            "translation": "Maukah kau tersenyum lembut padaku?"
+        },
+        {
+            "segments": [
+                { "text": "ピントが" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "うように　ブレないように" }
+            ],
+            "translation": "Agar fokusnya tepat, agar gambarnya tak goyah"
+        },
+        {
+            "segments": [
+                { "text": "いつか" },
+                { "text": "届", "ruby": "とど" },
+                { "text": "くといいなこのリリック" }
+            ],
+            "translation": "Kuharap suatu saat lirik ini dapat tersampaikan"
+        },
+        {
+            "segments": [
+                { "text": "比", "ruby": "くら" },
+                { "text": "べすぎた" }
+            ],
+            "translation": "Terlalu banyak membandingkan"
+        },
+        {
+            "segments": [
+                { "text": "青", "ruby": "あお" },
+                { "text": "くて" },
+                { "text": "仕方", "ruby": "しかた" },
+                { "text": "なかったんだ" }
+            ],
+            "translation": "Aku begitu muda dan polos tak tertolong"
+        },
+        {
+            "segments": [
+                { "text": "拙", "ruby": "つたな" },
+                { "text": "い" },
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "税", "ruby": "ぜい" },
+                { "text": "で" },
+                { "text": "魅", "ruby": "み" },
+                { "text": "せようとした" }
+            ],
+            "translation": "Mencoba memikat dengan pajak kata-kata yang canggung"
+        },
+        {
+            "segments": [
+                { "text": "脳内", "ruby": "のうない" },
+                { "text": "ヒエラルキーもう" }
+            ],
+            "translation": "Hierarki di dalam kepalaku ini, sudahlah"
+        },
+        {
+            "segments": [
+                { "text": "オヤスミナサイしようよ" }
+            ],
+            "translation": "Mari kita ucapkan selamat tidur saja"
+        },
+        {
+            "segments": [
+                { "text": "それが" },
+                { "text": "不確", "ruby": "ふたし" },
+                { "text": "かでもずっと" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "ら" }
+            ],
+            "translation": "Meskipun hal itu tidak pasti, selama ini kita"
+        },
+        {
+            "segments": [
+                { "text": "臆病", "ruby": "おくびょう" },
+                { "text": "と" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "ち" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けてんだ" }
+            ],
+            "translation": "Terus menunggu bersama rasa takut"
+        },
+        {
+            "segments": [
+                { "text": "針", "ruby": "はり" },
+                { "text": "は" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "をおい" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けた" }
+            ],
+            "translation": "Jarum jam terus mengejarku"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "は" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "の" },
+                { "text": "隣", "ruby": "となり" },
+                { "text": "の" },
+                { "text": "数字", "ruby": "すうじ" },
+                { "text": "で" }
+            ],
+            "translation": "Kau di angka sebelahku"
+        },
+        {
+            "segments": [
+                { "text": "待", "ruby": "ま" },
+                { "text": "ってくれるよ　な" }
+            ],
+            "translation": "Akan menungguku, kan?"
+        },
+        {
+            "segments": [
+                { "text": "メイムでいいな" }
+            ],
+            "translation": "Dengan nama samaran pun tak apa"
+        },
+        {
+            "segments": [
+                { "text": "やっぱ" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "もダメな" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "だな" }
+            ],
+            "translation": "Ah, hari ini pun aku masih saja payah"
+        },
+        {
+            "segments": [
+                { "text": "抓", "ruby": "つね" },
+                { "text": "っても" },
+                { "text": "滲", "ruby": "にじ" },
+                { "text": "むだけだろう" }
+            ],
+            "translation": "Dicubit pun hanya akan memar dan merembes, bukan?"
+        },
+        {
+            "segments": [
+                { "text": "かわいたアメ" },
+                { "text": "待", "ruby": "ま" },
+                { "text": "ち" },
+                { "text": "続", "ruby": "つづ" },
+                { "text": "けていた" }
+            ],
+            "translation": "Aku terus menanti hujan yang telah mengering"
+        }
+    ]
+}

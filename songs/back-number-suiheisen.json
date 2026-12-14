@@ -1,0 +1,343 @@
+{
+    "id": "back-number-suiheisen",
+    "title": "Suiheisen",
+    "artist": "back number",
+    "lines": [
+        {
+            "segments": [
+                { "text": "出来", "ruby": "でき" },
+                { "text": "るだけ" },
+                { "text": "嘘", "ruby": "うそ" },
+                { "text": "は" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いように　どんな" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "も" },
+                { "text": "優", "ruby": "やさ" },
+                { "text": "しくあれるように" }
+            ],
+            "translation": "Agar sebisa mungkin tak ada dusta, agar kapan pun bisa selalu bersikap lembut"
+        },
+        {
+            "segments": [
+                { "text": "人", "ruby": "ひと" },
+                { "text": "が" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みを" },
+                { "text": "感", "ruby": "かん" },
+                { "text": "じた" },
+                { "text": "時", "ruby": "とき" },
+                { "text": "には　" },
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "の" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "のように" },
+                { "text": "思", "ruby": "おも" },
+                { "text": "えるように" }
+            ],
+            "translation": "Saat orang lain merasakan sakit, agar bisa kurasakan seperti milikku sendiri"
+        },
+        {
+            "segments": [
+                { "text": "正", "ruby": "ただ" },
+                { "text": "しさを" },
+                { "text": "別", "ruby": "べつ" },
+                { "text": "の" },
+                { "text": "正", "ruby": "ただ" },
+                { "text": "しさで　" },
+                { "text": "失", "ruby": "な" },
+                { "text": "くす" },
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しみにも" },
+                { "text": "出会", "ruby": "であ" },
+                { "text": "うけれど" }
+            ],
+            "translation": "Meski akan bertemu pula kesedihan saat kehilangan satu kebenaran demi kebenaran lainnya"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "水平", "ruby": "すいへい" },
+                { "text": "線", "ruby": "せん" },
+                { "text": "が" },
+                { "text": "光", "ruby": "ひか" },
+                { "text": "る" },
+                { "text": "朝", "ruby": "あさ" },
+                { "text": "に　あなたの" },
+                { "text": "希望", "ruby": "きぼう" },
+                { "text": "が" },
+                { "text": "崩", "ruby": "くず" },
+                { "text": "れ" },
+                { "text": "落", "ruby": "お" },
+                { "text": "ちて" }
+            ],
+            "translation": "Di pagi saat garis cakrawala berkilau, harapanmu runtuh berkeping-keping"
+        },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "に" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "ばされる" },
+                { "text": "欠片", "ruby": "かけら" },
+                { "text": "に　" },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かが" },
+                { "text": "綺麗", "ruby": "きれい" },
+                { "text": "と" },
+                { "text": "呟", "ruby": "つぶや" },
+                { "text": "いてる" }
+            ],
+            "translation": "Pada serpihan yang diterbangkan angin, seseorang berbisik betapa indahnya itu"
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しい" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "で" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "いながら　いつしか" },
+                { "text": "海", "ruby": "うみ" },
+                { "text": "に" },
+                { "text": "流", "ruby": "なが" },
+                { "text": "れ" },
+                { "text": "着", "ruby": "つ" },
+                { "text": "いて　" },
+                { "text": "光", "ruby": "ひか" },
+                { "text": "って" }
+            ],
+            "translation": "Sambil bernyanyi dengan suara pilu, kelak ia hanyut tiba di laut lalu bersinar"
+        },
+        {
+            "segments": [
+                { "text": "あなたはそれを" },
+                { "text": "見", "ruby": "み" },
+                { "text": "るでしょう" }
+            ],
+            "translation": "Dan kau pun akan melihatnya, bukan?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "の" },
+                { "text": "背中", "ruby": "せなか" },
+                { "text": "は" },
+                { "text": "見", "ruby": "み" },
+                { "text": "えないのだから　" },
+                { "text": "恥", "ruby": "は" },
+                { "text": "ずかしがらず" },
+                { "text": "人", "ruby": "ひと" },
+                { "text": "に" },
+                { "text": "尋", "ruby": "たず" },
+                { "text": "ねるといい" }
+            ],
+            "translation": "Karena punggungmu sendiri tak bisa kau lihat, janganlah malu untuk bertanya pada orang lain"
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "は" },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "にも" },
+                { "text": "見", "ruby": "み" },
+                { "text": "えないのだから　" },
+                { "text": "見", "ruby": "み" },
+                { "text": "えるものよりも" },
+                { "text": "大事", "ruby": "だいじ" },
+                { "text": "にするといい" }
+            ],
+            "translation": "Karena hati tak terlihat oleh siapa pun, jagalah ia lebih dari apa yang tampak di mata"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "毎日", "ruby": "まいにち" },
+                { "text": "が" },
+                { "text": "重", "ruby": "かさ" },
+                { "text": "なる" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "で　" },
+                { "text": "会", "ruby": "あ" },
+                { "text": "えなくなる" },
+                { "text": "人", "ruby": "ひと" },
+                { "text": "も" },
+                { "text": "出来", "ruby": "でき" },
+                { "text": "るけれど" }
+            ],
+            "translation": "Seiring hari demi hari bertumpuk, ada pula orang yang tak lagi bisa ditemui"
+        },
+        {
+            "segments": [
+                { "text": "透", "ruby": "す" },
+                { "text": "き" },
+                { "text": "通", "ruby": "とお" },
+                { "text": "るほど" },
+                { "text": "淡", "ruby": "あわ" },
+                { "text": "い" },
+                { "text": "夜", "ruby": "よる" },
+                { "text": "に　あなたの" },
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "がひとつ" },
+                { "text": "叶", "ruby": "かな" },
+                { "text": "って" }
+            ],
+            "translation": "Di malam yang begitu bening hingga tembus pandang, satu mimpimu terwujud"
+        },
+        {
+            "segments": [
+                { "text": "歓声", "ruby": "かんせい" },
+                { "text": "と" },
+                { "text": "拍手", "ruby": "はくしゅ" },
+                { "text": "の" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "に　" },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かの" },
+                { "text": "悲鳴", "ruby": "ひめい" },
+                { "text": "が" },
+                { "text": "隠", "ruby": "かく" },
+                { "text": "れている" }
+            ],
+            "translation": "Di tengah sorak-sorai dan tepuk tangan, tersembunyi jeritan pilu seseorang"
+        },
+        {
+            "segments": [
+                { "text": "耐", "ruby": "た" },
+                { "text": "える" },
+                { "text": "理由", "ruby": "りゆう" },
+                { "text": "を" },
+                { "text": "探", "ruby": "さが" },
+                { "text": "しながら　いくつも" },
+                { "text": "答", "ruby": "こた" },
+                { "text": "えを" },
+                { "text": "抱", "ruby": "かか" },
+                { "text": "えながら　" },
+                { "text": "悩", "ruby": "なや" },
+                { "text": "んで" }
+            ],
+            "translation": "Sambil mencari alasan untuk bertahan, sambil memeluk banyak jawaban dan terus bimbang"
+        },
+        {
+            "segments": [
+                { "text": "あなたは" },
+                { "text": "自分", "ruby": "じぶん" },
+                { "text": "を" },
+                { "text": "知", "ruby": "し" },
+                { "text": "るでしょう" }
+            ],
+            "translation": "Kau pun akan mengenal dirimu sendiri, bukan?"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "の" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "に" },
+                { "text": "残", "ruby": "のこ" },
+                { "text": "る" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "も　" },
+                { "text": "目", "ruby": "め" },
+                { "text": "に" },
+                { "text": "焼", "ruby": "や" },
+                { "text": "き" },
+                { "text": "付", "ruby": "つ" },
+                { "text": "く" },
+                { "text": "事", "ruby": "こと" },
+                { "text": "もない" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "も" }
+            ],
+            "translation": "Hari ini pun yang tak membekas di hati siapa pun dan tak terpatri di mata"
+        },
+        {
+            "segments": [
+                { "text": "雑音", "ruby": "ざつおん" },
+                { "text": "と" },
+                { "text": "足音", "ruby": "あしおと" },
+                { "text": "の" },
+                { "text": "奥", "ruby": "おく" },
+                { "text": "で　" },
+                { "text": "私", "ruby": "わたし" },
+                { "text": "はここだと" },
+                { "text": "叫", "ruby": "さけ" },
+                { "text": "んでいる" }
+            ],
+            "translation": "Di balik kebisingan dan derap langkah kaki, berteriak bahwa aku ada di sini"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "水平", "ruby": "すいへい" },
+                { "text": "線", "ruby": "せん" },
+                { "text": "が" },
+                { "text": "光", "ruby": "ひか" },
+                { "text": "る" },
+                { "text": "朝", "ruby": "あさ" },
+                { "text": "に　あなたの" },
+                { "text": "希望", "ruby": "きぼう" },
+                { "text": "が" },
+                { "text": "崩", "ruby": "くず" },
+                { "text": "れ" },
+                { "text": "落", "ruby": "お" },
+                { "text": "ちて" }
+            ],
+            "translation": "Di pagi saat garis cakrawala berkilau, harapanmu runtuh berkeping-keping"
+        },
+        {
+            "segments": [
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "に" },
+                { "text": "飛", "ruby": "と" },
+                { "text": "ばされる" },
+                { "text": "欠片", "ruby": "かけら" },
+                { "text": "に　" },
+                { "text": "誰", "ruby": "だれ" },
+                { "text": "かが" },
+                { "text": "綺麗", "ruby": "きれい" },
+                { "text": "と" },
+                { "text": "呟", "ruby": "つぶや" },
+                { "text": "いてる" }
+            ],
+            "translation": "Pada serpihan yang diterbangkan angin, seseorang berbisik betapa indahnya itu"
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しい" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "で" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "いながら　いつしか" },
+                { "text": "海", "ruby": "うみ" },
+                { "text": "に" },
+                { "text": "流", "ruby": "なが" },
+                { "text": "れ" },
+                { "text": "着", "ruby": "つ" },
+                { "text": "いて　" },
+                { "text": "光", "ruby": "ひか" },
+                { "text": "って" }
+            ],
+            "translation": "Sambil bernyanyi dengan suara pilu, kelak ia hanyut tiba di laut lalu bersinar"
+        },
+        {
+            "segments": [
+                { "text": "あなたはそれを" },
+                { "text": "見", "ruby": "み" },
+                { "text": "るでしょう" }
+            ],
+            "translation": "Dan kau pun akan melihatnya, bukan?"
+        },
+        {
+            "segments": [
+                { "text": "あなたはそれを" },
+                { "text": "見", "ruby": "み" },
+                { "text": "るでしょう" }
+            ],
+            "translation": "Dan kau pun akan melihatnya, bukan?"
+        }
+    ]
+}

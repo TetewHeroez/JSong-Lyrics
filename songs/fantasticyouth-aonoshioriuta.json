@@ -1,0 +1,558 @@
+{
+    "id": "fantasticyouth-aonoshioriuta",
+    "title": "Ao no Shioriuta",
+    "artist": "FantasticYouth, Wolpis Carter",
+    "lines": [
+        {
+            "segments": [
+                { "text": "想像", "ruby": "そうぞう" },
+                { "text": "よりも　" },
+                { "text": "速", "ruby": "はや" },
+                { "text": "い" },
+                { "text": "鼓動", "ruby": "こどう" }
+            ],
+            "translation": "Detak jantung yang lebih cepat dari yang kubayangkan"
+        },
+        {
+            "segments": [
+                { "text": "足音", "ruby": "あしおと" },
+                { "text": "もつられて　" },
+                { "text": "速", "ruby": "はや" },
+                { "text": "くなる" }
+            ],
+            "translation": "Langkah kaki pun ikut terbawa menjadi lebih cepat"
+        },
+        {
+            "segments": [
+                { "text": "置", "ruby": "お" },
+                { "text": "いていかないでよ　その" },
+                { "text": "一言", "ruby": "ひとこと" }
+            ],
+            "translation": "\"Jangan tinggalkan aku\" — sepatah kata itu"
+        },
+        {
+            "segments": [
+                { "text": "言", "ruby": "い" },
+                { "text": "わないでただ　" },
+                { "text": "追", "ruby": "お" },
+                { "text": "いかけた" }
+            ],
+            "translation": "Tak kuucapkan, dan aku hanya terus mengejar"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "が" },
+                { "text": "持", "ruby": "も" },
+                { "text": "ち" },
+                { "text": "上", "ruby": "あ" },
+                { "text": "げた" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "は" },
+                { "text": "透明", "ruby": "とうめい" }
+            ],
+            "translation": "Langit yang kau angkat terasa begitu bening"
+        },
+        {
+            "segments": [
+                { "text": "美", "ruby": "うつく" },
+                { "text": "しかった" },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "の" },
+                { "text": "証明", "ruby": "しょうめい" }
+            ],
+            "translation": "Bukti dari hari-hari yang pernah begitu indah"
+        },
+        {
+            "segments": [
+                { "text": "どうでもいい" },
+                { "text": "様", "ruby": "よう" },
+                { "text": "なことでさえ" }
+            ],
+            "translation": "Bahkan hal-hal yang tampak sepele sekalipun"
+        },
+        {
+            "segments": [
+                { "text": "心地", "ruby": "ここち" },
+                { "text": "よい" },
+                { "text": "風", "ruby": "かぜ" },
+                { "text": "と" },
+                { "text": "流", "ruby": "なが" },
+                { "text": "れてく" }
+            ],
+            "translation": "Mengalir pergi bersama angin yang terasa nyaman"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "変", "ruby": "か" },
+                { "text": "わるダイヤ" },
+                { "text": "世界", "ruby": "せかい" },
+                { "text": "はいつの" },
+                { "text": "間", "ruby": "ま" },
+                { "text": "にか" }
+            ],
+            "translation": "Jadwal dan dunia yang berubah ini tanpa terasa"
+        },
+        {
+            "segments": [
+                { "text": "次", "ruby": "つぎ" },
+                { "text": "の" },
+                { "text": "回想", "ruby": "かいそう" },
+                { "text": "に" },
+                { "text": "移", "ruby": "うつ" },
+                { "text": "ってしまう" }
+            ],
+            "translation": "Beralih menuju kenangan yang berikutnya"
+        },
+        {
+            "segments": [
+                { "text": "思", "ruby": "おも" },
+                { "text": "い" },
+                { "text": "通", "ruby": "どお" },
+                { "text": "りにはならなかったけど" }
+            ],
+            "translation": "Meski tidak berjalan sesuai keinginanku"
+        },
+        {
+            "segments": [
+                { "text": "ここで" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きてこられてよかったよ" }
+            ],
+            "translation": "Aku bersyukur bisa terus hidup sampai di sini"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "来", "ruby": "く" },
+                { "text": "る" }
+            ],
+            "translation": "Musim panas, musim panas, musim panas datang lagi"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "を" },
+                { "text": "全部", "ruby": "ぜんぶ" },
+                { "text": "全部", "ruby": "ぜんぶ" },
+                { "text": "詰", "ruby": "つ" },
+                { "text": "め" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んだみたいな" }
+            ],
+            "translation": "Bagaikan menjejalkan seluruh hari-hari ini menjadi satu"
+        },
+        {
+            "segments": [
+                { "text": "青春", "ruby": "せいしゅん" },
+                { "text": "の" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "、" },
+                { "text": "見", "ruby": "み" },
+                { "text": "つけたなら" }
+            ],
+            "translation": "Jika kau menemukan lagu masa muda ini"
+        },
+        {
+            "segments": [
+                { "text": "泣", "ruby": "な" },
+                { "text": "きながら" },
+                { "text": "抱", "ruby": "だ" },
+                { "text": "きしめよう" }
+            ],
+            "translation": "Mari kita peluk erat sambil menangis"
+        },
+        {
+            "segments": [
+                { "text": "飽", "ruby": "あ" },
+                { "text": "きるぐらいに" },
+                { "text": "擦", "ruby": "す" },
+                { "text": "り" },
+                { "text": "切", "ruby": "き" },
+                { "text": "れるぐらいに" }
+            ],
+            "translation": "Hingga bosan, hingga usang dan terkikis"
+        },
+        {
+            "segments": [
+                { "text": "あっけなく" },
+                { "text": "終", "ruby": "お" },
+                { "text": "わる" },
+                { "text": "期待", "ruby": "きたい" },
+                { "text": "も" }
+            ],
+            "translation": "Harapan yang berakhir terlalu cepat itu pun"
+        },
+        {
+            "segments": [
+                { "text": "一番", "ruby": "いちばん" },
+                { "text": "下", "ruby": "した" },
+                { "text": "の" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "き" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "しの" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "で" }
+            ],
+            "translation": "Di dalam laci paling bawah"
+        },
+        {
+            "segments": [
+                { "text": "泣", "ruby": "な" },
+                { "text": "かないでとっておこう" }
+            ],
+            "translation": "Jangan menangis, mari kita simpan baik-baik"
+        },
+        {
+            "segments": [
+                { "text": "「ああ、これ" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "の" },
+                { "text": "匂", "ruby": "にお" },
+                { "text": "いだよね」" }
+            ],
+            "translation": "\"Ah, ini aroma musim panas, ya\""
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "一緒", "ruby": "いっしょ" },
+                { "text": "にいられるなら" },
+                { "text": "呪", "ruby": "のろ" },
+                { "text": "いでもいいなんて" }
+            ],
+            "translation": "Kalau bisa terus bersama, kutukan pun tak apa — kataku"
+        },
+        {
+            "segments": [
+                { "text": "物騒", "ruby": "ぶっそう" },
+                { "text": "なこと" },
+                { "text": "言", "ruby": "い" },
+                { "text": "って" }
+            ],
+            "translation": "Mengucapkan hal yang terdengar menyeramkan"
+        },
+        {
+            "segments": [
+                { "text": "笑", "ruby": "わら" },
+                { "text": "って" },
+                { "text": "誤魔化", "ruby": "ごまか" },
+                { "text": "したりしてた" }
+            ],
+            "translation": "Lalu menutupinya dengan tertawa"
+        },
+        {
+            "segments": [
+                { "text": "今", "ruby": "いま" },
+                { "text": "でもよみがえる" },
+                { "text": "瞬間", "ruby": "しゅんかん" }
+            ],
+            "translation": "Momen yang hingga kini masih terbayang kembali"
+        },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "来", "ruby": "く" },
+                { "text": "るのがあんなにも" }
+            ],
+            "translation": "Bahwa datangnya musim panas pernah begitu"
+        },
+        {
+            "segments": [
+                { "text": "待", "ruby": "ま" },
+                { "text": "ち" },
+                { "text": "遠", "ruby": "どお" },
+                { "text": "しかったなんてさ" }
+            ],
+            "translation": "Kunanti-nantikan dengan penuh harap"
+        },
+        {
+            "segments": [
+                { "text": "あの" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "を" },
+                { "text": "書", "ruby": "か" },
+                { "text": "き" },
+                { "text": "換", "ruby": "か" },
+                { "text": "えたくなくて" }
+            ],
+            "translation": "Karena tak ingin menulis ulang musim panas itu"
+        },
+        {
+            "segments": [
+                { "text": "日", "ruby": "ひ" },
+                { "text": "が" },
+                { "text": "伸", "ruby": "の" },
+                { "text": "びるたびに" },
+                { "text": "焦", "ruby": "あせ" },
+                { "text": "ってた" }
+            ],
+            "translation": "Aku merasa gelisah setiap kali siang terasa semakin panjang"
+        },
+        {
+            "segments": [
+                { "text": "悲", "ruby": "かな" },
+                { "text": "しいけど" },
+                { "text": "辛", "ruby": "つら" },
+                { "text": "くはないよって言った" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "笑顔", "ruby": "えがお" },
+                { "text": "の" },
+                { "text": "意味", "ruby": "いみ" },
+                { "text": "を" }
+            ],
+            "translation": "Arti di balik senyummu saat berkata \"memang sedih, tapi tak menyakitkan kok\""
+        },
+        {
+            "segments": [
+                { "text": "答", "ruby": "こた" },
+                { "text": "え" },
+                { "text": "合", "ruby": "あ" },
+                { "text": "わせはできなかったけど" }
+            ],
+            "translation": "Meski kita belum sempat mencocokkan jawabannya"
+        },
+        {
+            "segments": [
+                { "text": "いつか" },
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "で" },
+                { "text": "聞", "ruby": "き" },
+                { "text": "かせて" }
+            ],
+            "translation": "Suatu saat nanti, ceritakanlah dengan kata-katamu sendiri"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "影", "ruby": "かげ" },
+                { "text": "が" },
+                { "text": "重", "ruby": "かさ" },
+                { "text": "なるだけで" },
+                { "text": "鼓動", "ruby": "こどう" },
+                { "text": "が" }
+            ],
+            "translation": "Hanya karena bayangan kita bersinggungan, detak jantungku"
+        },
+        {
+            "segments": [
+                { "text": "早", "ruby": "はや" },
+                { "text": "まるくらいばかだった" }
+            ],
+            "translation": "Berpacu lebih cepat — sungguh bodohnya aku"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "の" },
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "の" },
+                { "text": "少", "ruby": "すく" },
+                { "text": "なさに" }
+            ],
+            "translation": "Oleh singkatnya kata-katamu"
+        },
+        {
+            "segments": [
+                { "text": "救", "ruby": "すく" },
+                { "text": "われたこともあったよね" }
+            ],
+            "translation": "Aku pernah merasa terselamatkan juga, ya"
+        },
+        {
+            "segments": [
+                { "text": "なんとなく" },
+                { "text": "筆", "ruby": "ふで" },
+                { "text": "を" },
+                { "text": "走", "ruby": "はし" },
+                { "text": "らせて" }
+            ],
+            "translation": "Menggoreskan pena begitu saja tanpa pikir panjang"
+        },
+        {
+            "segments": [
+                { "text": "丸", "ruby": "まる" },
+                { "text": "めても" },
+                { "text": "後悔", "ruby": "こうかい" },
+                { "text": "はなかった" }
+            ],
+            "translation": "Meski akhirnya kuremas, tak ada penyesalan"
+        },
+        {
+            "segments": [
+                { "text": "君", "ruby": "きみ" },
+                { "text": "が" },
+                { "text": "呼", "ruby": "よ" },
+                { "text": "んでくれる" },
+                { "text": "名前", "ruby": "なまえ" },
+                { "text": "が" }
+            ],
+            "translation": "Nama yang kau panggilkan untukku"
+        },
+        {
+            "segments": [
+                { "text": "一番", "ruby": "いちばん" },
+                { "text": "“らしかった”" }
+            ],
+            "translation": "Terasa paling menggambarkan diriku"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "あれだけ" },
+                { "text": "集", "ruby": "あつ" },
+                { "text": "めた" },
+                { "text": "栞", "ruby": "しおり" },
+                { "text": "も" }
+            ],
+            "translation": "Pembatas buku yang sudah sebanyak itu kukumpulkan pun"
+        },
+        {
+            "segments": [
+                { "text": "一", "ruby": "ひと" },
+                { "text": "つも" }
+            ],
+            "translation": "Tak satu pun"
+        },
+        {
+            "segments": [
+                { "text": "捨", "ruby": "す" },
+                { "text": "てられないんだそりゃそうだよ" }
+            ],
+            "translation": "Bisa kubuang — ya iyalah, tentu saja begitu"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "が" },
+                { "text": "来", "ruby": "く" },
+                { "text": "る" }
+            ],
+            "translation": "Musim panas, musim panas, musim panas datang lagi"
+        },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "日々", "ruby": "ひび" },
+                { "text": "を" },
+                { "text": "全部", "ruby": "ぜんぶ" },
+                { "text": "全部", "ruby": "ぜんぶ" },
+                { "text": "詰", "ruby": "つ" },
+                { "text": "め" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んだみたいな" }
+            ],
+            "translation": "Bagaikan menjejalkan seluruh hari-hari ini menjadi satu"
+        },
+        {
+            "segments": [
+                { "text": "青春", "ruby": "せいしゅん" },
+                { "text": "の" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "、" },
+                { "text": "見", "ruby": "み" },
+                { "text": "つけたなら" }
+            ],
+            "translation": "Jika kau menemukan lagu masa muda ini"
+        },
+        {
+            "segments": [
+                { "text": "泣", "ruby": "な" },
+                { "text": "きながら" },
+                { "text": "抱", "ruby": "だ" },
+                { "text": "きしめよう" }
+            ],
+            "translation": "Mari kita peluk erat sambil menangis"
+        },
+        {
+            "segments": [
+                { "text": "飽", "ruby": "あ" },
+                { "text": "きるぐらいに" },
+                { "text": "擦", "ruby": "す" },
+                { "text": "り" },
+                { "text": "切", "ruby": "き" },
+                { "text": "れるぐらいに" }
+            ],
+            "translation": "Hingga bosan, hingga usang dan terkikis"
+        },
+        {
+            "segments": [
+                { "text": "あっけなく" },
+                { "text": "終", "ruby": "お" },
+                { "text": "わる" },
+                { "text": "期待", "ruby": "きたい" },
+                { "text": "も" }
+            ],
+            "translation": "Harapan yang berakhir terlalu cepat itu pun"
+        },
+        {
+            "segments": [
+                { "text": "一番", "ruby": "いちばん" },
+                { "text": "下", "ruby": "した" },
+                { "text": "の" },
+                { "text": "引", "ruby": "ひ" },
+                { "text": "き" },
+                { "text": "出", "ruby": "だ" },
+                { "text": "しの" },
+                { "text": "中", "ruby": "なか" },
+                { "text": "で" }
+            ],
+            "translation": "Di dalam laci paling bawah"
+        },
+        {
+            "segments": [
+                { "text": "泣", "ruby": "な" },
+                { "text": "かないでとっておこう" }
+            ],
+            "translation": "Jangan menangis, mari kita simpan baik-baik"
+        },
+        {
+            "segments": [
+                { "text": "「ああ、これ" },
+                { "text": "夏", "ruby": "なつ" },
+                { "text": "の" },
+                { "text": "匂", "ruby": "にお" },
+                { "text": "いだよね」" }
+            ],
+            "translation": "\"Ah, ini aroma musim panas, ya\""
+        }
+    ]
+}

@@ -1,0 +1,528 @@
+{
+    "id": "tsukuyomi-ikiruyosuga",
+    "title": "Reason for existence",
+    "artist": "Tsukuyomi",
+    "lines": [
+        {
+            "segments": [
+                { "text": "夜", "ruby": "よる" },
+                { "text": "の" },
+                { "text": "藍", "ruby": "あい" },
+                { "text": "に" },
+                { "text": "咲", "ruby": "さ" },
+                { "text": "いて" },
+                { "text": "満", "ruby": "み" },
+                { "text": "ちていけ　" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きるよすが" }
+            ],
+            "translation": "Mekarlah di biru gelapnya malam dan penuhi segalanya, alasan untuk hidup"
+        },
+        {
+            "segments": [
+                { "text": "傷", "ruby": "きず" },
+                { "text": "も" },
+                { "text": "嘘", "ruby": "うそ" },
+                { "text": "も" },
+                { "text": "痛", "ruby": "いた" },
+                { "text": "みも" },
+                { "text": "詩", "ruby": "うた" },
+                { "text": "になれ" }
+            ],
+            "translation": "Luka, dusta, maupun rasa sakit, jadilah sebuah lagu"
+        },
+        {
+            "segments": [
+                { "text": "夢", "ruby": "ゆめ" },
+                { "text": "を、" },
+                { "text": "愛", "ruby": "あい" },
+                { "text": "を" },
+                { "text": "書", "ruby": "か" },
+                { "text": "いて" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "を" },
+                { "text": "救", "ruby": "すく" },
+                { "text": "えますか" }
+            ],
+            "translation": "Dengan menulis tentang mimpi dan cinta, apa yang bisa diselamatkan?"
+        },
+        {
+            "segments": [
+                { "text": "憂", "ruby": "うれ" },
+                { "text": "う" },
+                { "text": "空", "ruby": "そら" },
+                { "text": "を" },
+                { "text": "染", "ruby": "そ" },
+                { "text": "める" },
+                { "text": "光", "ruby": "ひかり" },
+                { "text": "になれ" }
+            ],
+            "translation": "Jadilah cahaya yang mewarnai langit yang bersedih"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "この" },
+                { "text": "世", "ruby": "よ" },
+                { "text": "にありふれた" },
+                { "text": "幸福", "ruby": "こうふく" },
+                { "text": "の" },
+                { "text": "形", "ruby": "かたち" }
+            ],
+            "translation": "Wujud kebahagiaan yang bertebaran biasa di dunia ini"
+        },
+        {
+            "segments": [
+                { "text": "それじゃ" },
+                { "text": "空", "ruby": "あ" },
+                { "text": "いた" },
+                { "text": "穴", "ruby": "あな" },
+                { "text": "は" },
+                { "text": "埋", "ruby": "う" },
+                { "text": "められない" }
+            ],
+            "translation": "Takkan sanggup menambal lubang yang menganga"
+        },
+        {
+            "segments": [
+                { "text": "嘘", "ruby": "うそ" },
+                { "text": "つきなんだ" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" }
+            ],
+            "translation": "Aku ini pembohong"
+        },
+        {
+            "segments": [
+                { "text": "生", "ruby": "い" },
+                { "text": "きているだとかこの" },
+                { "text": "機械", "ruby": "きかい" },
+                { "text": "みたいな" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "でさ" }
+            ],
+            "translation": "Mengaku hidup dengan hati yang terasa seperti mesin ini"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "出来", "ruby": "でき" },
+                { "text": "ない　" },
+                { "text": "解", "ruby": "わか" },
+                { "text": "らない　" },
+                { "text": "変", "ruby": "か" },
+                { "text": "わらない" },
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "達", "ruby": "たち" },
+                { "text": "は" },
+                { "text": "無", "ruby": "む" },
+                { "text": "価値", "ruby": "かち" },
+                { "text": "な" },
+                { "text": "音色", "ruby": "ねいろ" },
+                { "text": "と" },
+                { "text": "化", "ruby": "か" },
+                { "text": "す" }
+            ],
+            "translation": "Tak bisa, tak mengerti, tak berubah — kata-kata itu menjelma nada tak bernilai"
+        },
+        {
+            "segments": [
+                { "text": "満", "ruby": "み" },
+                { "text": "たされない　" },
+                { "text": "叶", "ruby": "かな" },
+                { "text": "わないこんな" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "じゃ" }
+            ],
+            "translation": "Dengan lagu yang tak terpuaskan dan tak terkabul seperti ini"
+        },
+        {
+            "segments": [
+                { "text": "ああ　だれの" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "も" },
+                { "text": "照", "ruby": "て" },
+                { "text": "らせない" }
+            ],
+            "translation": "Ah, takkan bisa menerangi hati siapa pun"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "夜", "ruby": "よる" },
+                { "text": "の" },
+                { "text": "哀", "ruby": "あい" },
+                { "text": "を" },
+                { "text": "裂", "ruby": "さ" },
+                { "text": "いて" },
+                { "text": "薙", "ruby": "な" },
+                { "text": "いでいけ　" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きるよすが" }
+            ],
+            "translation": "Robeklah duka malam dan tebas segalanya, alasan untuk hidup"
+        },
+        {
+            "segments": [
+                { "text": "間違", "ruby": "まちが" },
+                { "text": "いも" },
+                { "text": "答", "ruby": "こた" },
+                { "text": "えも" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "も" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "も" },
+                { "text": "詩", "ruby": "うた" },
+                { "text": "になれ" }
+            ],
+            "translation": "Kesalahan, jawaban, hari ini, maupun masa depan, jadilah sebuah lagu"
+        },
+        {
+            "segments": [
+                { "text": "奏", "ruby": "かな" },
+                { "text": "でたこの" },
+                { "text": "声", "ruby": "こえ" },
+                { "text": "が　いま" },
+                { "text": "聴", "ruby": "き" },
+                { "text": "こえますか" }
+            ],
+            "translation": "Apakah suara yang kumainkan ini terdengar sekarang?"
+        },
+        {
+            "segments": [
+                { "text": "愚", "ruby": "おろ" },
+                { "text": "かな" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "の" },
+                { "text": "馬鹿", "ruby": "ばか" },
+                { "text": "げた" },
+                { "text": "叫", "ruby": "さけ" },
+                { "text": "びを" }
+            ],
+            "translation": "Teriakan konyol dari diriku yang bodoh ini"
+        },
+        {
+            "segments": [
+                { "text": "どうか　こんな" },
+                { "text": "命", "ruby": "いのち" },
+                { "text": "に" },
+                { "text": "明日", "ruby": "あした" },
+                { "text": "を" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きる" },
+                { "text": "理由", "ruby": "りゆう" },
+                { "text": "をくれよ" }
+            ],
+            "translation": "Kumohon, berilah nyawa seperti ini alasan untuk hidup esok hari"
+        },
+        {
+            "segments": [
+                { "text": "どうか　" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "を" },
+                { "text": "見", "ruby": "み" },
+                { "text": "つけて　" },
+                { "text": "慥", "ruby": "たし" },
+                { "text": "かに" },
+                { "text": "在", "ruby": "あ" },
+                { "text": "る" },
+                { "text": "真昼", "ruby": "まひる" },
+                { "text": "の" },
+                { "text": "月", "ruby": "つき" },
+                { "text": "を" }
+            ],
+            "translation": "Kumohon temukanlah aku, sang rembulan di tengah siang yang nyata adanya"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "を" },
+                { "text": "飲", "ruby": "の" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んだ" },
+                { "text": "喉", "ruby": "のど" },
+                { "text": "が" },
+                { "text": "疼", "ruby": "うず" },
+                { "text": "いた" }
+            ],
+            "translation": "Tenggorokan yang menelan kembali kata-kata terasa perih"
+        },
+        {
+            "segments": [
+                { "text": "胸", "ruby": "むね" },
+                { "text": "に" },
+                { "text": "痞", "ruby": "つか" },
+                { "text": "える　これは" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "か" }
+            ],
+            "translation": "Apakah gerangan yang mengganjal di dada ini?"
+        },
+        {
+            "segments": [
+                { "text": "心", "ruby": "こころ" },
+                { "text": "を" },
+                { "text": "呑", "ruby": "の" },
+                { "text": "み" },
+                { "text": "込", "ruby": "こ" },
+                { "text": "んだ" },
+                { "text": "闇", "ruby": "やみ" },
+                { "text": "を" },
+                { "text": "仰", "ruby": "あお" },
+                { "text": "いだ" }
+            ],
+            "translation": "Kutatap ke atas kegelapan yang telah menelan hatiku"
+        },
+        {
+            "segments": [
+                { "text": "差", "ruby": "さ" },
+                { "text": "した" },
+                { "text": "茜", "ruby": "あかね" },
+                { "text": "に　" },
+                { "text": "手", "ruby": "て" },
+                { "text": "を" },
+                { "text": "伸", "ruby": "の" },
+                { "text": "ばす" }
+            ],
+            "translation": "Kuulurkan tangan ke arah cahaya merah senja yang menyinari"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "全", "ruby": "すべ" },
+                { "text": "てがそりゃ" },
+                { "text": "報", "ruby": "むく" },
+                { "text": "われるものじゃない" }
+            ],
+            "translation": "Memang tak semua hal akan berbuah balasan"
+        },
+        {
+            "segments": [
+                { "text": "時間", "ruby": "じかん" },
+                { "text": "も" },
+                { "text": "金", "ruby": "かね" },
+                { "text": "も" },
+                { "text": "無駄", "ruby": "むだ" },
+                { "text": "になるかもしれない" }
+            ],
+            "translation": "Waktu maupun uang mungkin saja berakhir sia-sia"
+        },
+        {
+            "segments": [
+                { "text": "いつかは" },
+                { "text": "過去", "ruby": "かこ" },
+                { "text": "に" },
+                { "text": "消", "ruby": "き" },
+                { "text": "えていく" }
+            ],
+            "translation": "Kelak semuanya akan sirna menjadi masa lalu"
+        },
+        {
+            "segments": [
+                { "text": "それでも" },
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "が" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "うのはここに" },
+                { "text": "生", "ruby": "う" },
+                { "text": "まれたから" }
+            ],
+            "translation": "Meski begitu, aku bernyanyi karena aku dilahirkan di sini"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "正", "ruby": "ただ" },
+                { "text": "しいだけじゃ" },
+                { "text": "救", "ruby": "すく" },
+                { "text": "えないものもある" }
+            ],
+            "translation": "Ada hal-hal yang tak bisa diselamatkan hanya dengan kebenaran"
+        },
+        {
+            "segments": [
+                { "text": "泣", "ruby": "な" },
+                { "text": "かないことが" },
+                { "text": "強", "ruby": "つよ" },
+                { "text": "さだってんなら" }
+            ],
+            "translation": "Jika tidak menangis itulah yang disebut kekuatan"
+        },
+        {
+            "segments": [
+                { "text": "僕", "ruby": "ぼく" },
+                { "text": "は" },
+                { "text": "弱", "ruby": "よわ" },
+                { "text": "いままでいい" }
+            ],
+            "translation": "Maka biarlah aku tetap lemah seperti ini"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "夜", "ruby": "よる" },
+                { "text": "の" },
+                { "text": "哀", "ruby": "あい" },
+                { "text": "を" },
+                { "text": "裂", "ruby": "さ" },
+                { "text": "いて" },
+                { "text": "薙", "ruby": "な" },
+                { "text": "いでいけ　" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きるよすが" }
+            ],
+            "translation": "Robeklah duka malam dan tebas segalanya, alasan untuk hidup"
+        },
+        {
+            "segments": [
+                { "text": "間違", "ruby": "まちが" },
+                { "text": "いも" },
+                { "text": "答", "ruby": "こた" },
+                { "text": "えも" },
+                { "text": "今日", "ruby": "きょう" },
+                { "text": "も" },
+                { "text": "未来", "ruby": "みらい" },
+                { "text": "も" },
+                { "text": "詩", "ruby": "うた" },
+                { "text": "になれ" }
+            ],
+            "translation": "Kesalahan, jawaban, hari ini, maupun masa depan, jadilah sebuah lagu"
+        },
+        {
+            "segments": [
+                { "text": "わからない" },
+                { "text": "才", "ruby": "さい" },
+                { "text": "も" },
+                { "text": "人生", "ruby": "じんせい" },
+                { "text": "もわかるものか" }
+            ],
+            "translation": "Tak tahu apa-apa — mana mungkin aku paham soal bakat maupun hidup"
+        },
+        {
+            "segments": [
+                { "text": "嘘", "ruby": "うそ" },
+                { "text": "だらけでも" }
+            ],
+            "translation": "Meski penuh kebohongan sekalipun"
+        },
+        {
+            "segments": [
+                { "text": "それでも、" },
+                { "text": "生", "ruby": "い" },
+                { "text": "きろ" }
+            ],
+            "translation": "Meski begitu, hiduplah"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "愛", "ruby": "あい" },
+                { "text": "も" },
+                { "text": "何", "ruby": "なに" },
+                { "text": "も" },
+                { "text": "無", "ruby": "な" },
+                { "text": "くたって" },
+                { "text": "明", "ruby": "あ" },
+                { "text": "ける" },
+                { "text": "夜", "ruby": "よる" },
+                { "text": "だ" }
+            ],
+            "translation": "Malam tetap akan beranjak pagi meski tanpa cinta atau apa pun"
+        },
+        {
+            "segments": [
+                { "text": "生", "ruby": "う" },
+                { "text": "まれた" },
+                { "text": "理由", "ruby": "りゆう" },
+                { "text": "なんて" },
+                { "text": "後", "ruby": "あと" },
+                { "text": "付", "ruby": "づ" },
+                { "text": "けだっていい" }
+            ],
+            "translation": "Alasan mengapa kita terlahir boleh saja dicari belakangan"
+        },
+        {
+            "segments": [
+                { "text": "死", "ruby": "し" },
+                { "text": "にゆく" },
+                { "text": "様", "ruby": "さま" },
+                { "text": "を　それを" },
+                { "text": "美", "ruby": "び" },
+                { "text": "と" },
+                { "text": "呼", "ruby": "よ" },
+                { "text": "ぶな" }
+            ],
+            "translation": "Jangan sebut rupa yang sedang sekarat itu sebagai keindahan"
+        },
+        {
+            "segments": [
+                { "text": "散", "ruby": "ち" },
+                { "text": "る" },
+                { "text": "為", "ruby": "ため" },
+                { "text": "に" },
+                { "text": "咲", "ruby": "さ" },
+                { "text": "く" },
+                { "text": "花", "ruby": "はな" },
+                { "text": "なんて" },
+                { "text": "無", "ruby": "な" },
+                { "text": "いだろ" }
+            ],
+            "translation": "Tak ada bunga yang mekar hanya demi berguguran, bukan?"
+        },
+        {
+            "segments": [
+                { "text": "醜", "ruby": "みにく" },
+                { "text": "い" },
+                { "text": "程", "ruby": "ほど" },
+                { "text": "に" },
+                { "text": "美", "ruby": "うつく" },
+                { "text": "しいものを" }
+            ],
+            "translation": "Sesuatu yang begitu indah hingga terasa buruk rupa"
+        },
+        { "empty": true },
+        {
+            "segments": [
+                { "text": "欠", "ruby": "か" },
+                { "text": "けた" },
+                { "text": "心", "ruby": "こころ" },
+                { "text": "を" },
+                { "text": "埋", "ruby": "う" },
+                { "text": "めてくれよ" }
+            ],
+            "translation": "Penuhilah hatiku yang cacat ini"
+        },
+        {
+            "segments": [
+                { "text": "どんな" },
+                { "text": "歌", "ruby": "うた" },
+                { "text": "で　どんな" },
+                { "text": "言葉", "ruby": "ことば" },
+                { "text": "で" }
+            ],
+            "translation": "Dengan lagu seperti apa, dengan kata-kata seperti apa"
+        },
+        {
+            "segments": [
+                { "text": "昏", "ruby": "くら" },
+                { "text": "い" },
+                { "text": "夜", "ruby": "よる" },
+                { "text": "のよすがになれる？" }
+            ],
+            "translation": "Aku bisa menjadi pegangan di malam yang gelap ini?"
+        },
+        {
+            "segments": [
+                { "text": "神様", "ruby": "かみさま" },
+                { "text": "に" },
+                { "text": "願", "ruby": "ねが" },
+                { "text": "うのは　ただ" },
+                { "text": "一", "ruby": "ひと" },
+                { "text": "つだけ" }
+            ],
+            "translation": "Yang kupanjatkan pada Tuhan hanyalah satu hal saja"
+        }
+    ]
+}
